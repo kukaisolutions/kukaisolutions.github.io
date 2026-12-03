@@ -197,6 +197,13 @@ declare module 'astro:content' {
   collection: "beiwe-help";
   data: InferEntrySchema<"beiwe-help">
 } & { render(): Render[".md"] };
+"en/quantitative-markers.md": {
+	id: "en/quantitative-markers.md";
+  slug: "en/quantitative-markers";
+  body: string;
+  collection: "beiwe-help";
+  data: InferEntrySchema<"beiwe-help">
+} & { render(): Render[".md"] };
 "en/report-with-ai-transcription.md": {
 	id: "en/report-with-ai-transcription.md";
   slug: "en/report-with-ai-transcription";
@@ -207,6 +214,13 @@ declare module 'astro:content' {
 "en/schedule-appointment.md": {
 	id: "en/schedule-appointment.md";
   slug: "en/schedule-appointment";
+  body: string;
+  collection: "beiwe-help";
+  data: InferEntrySchema<"beiwe-help">
+} & { render(): Render[".md"] };
+"en/sign-documents.md": {
+	id: "en/sign-documents.md";
+  slug: "en/sign-documents";
   body: string;
   collection: "beiwe-help";
   data: InferEntrySchema<"beiwe-help">
@@ -232,9 +246,23 @@ declare module 'astro:content' {
   collection: "beiwe-help";
   data: InferEntrySchema<"beiwe-help">
 } & { render(): Render[".md"] };
+"es/firmar-documentos.md": {
+	id: "es/firmar-documentos.md";
+  slug: "es/firmar-documentos";
+  body: string;
+  collection: "beiwe-help";
+  data: InferEntrySchema<"beiwe-help">
+} & { render(): Render[".md"] };
 "es/informe-con-transcripcion-por-ia.md": {
 	id: "es/informe-con-transcripcion-por-ia.md";
   slug: "es/informe-con-transcripcion-por-ia";
+  body: string;
+  collection: "beiwe-help";
+  data: InferEntrySchema<"beiwe-help">
+} & { render(): Render[".md"] };
+"es/marcadores-cuantitativos.md": {
+	id: "es/marcadores-cuantitativos.md";
+  slug: "es/marcadores-cuantitativos";
   body: string;
   collection: "beiwe-help";
   data: InferEntrySchema<"beiwe-help">
@@ -281,6 +309,13 @@ declare module 'astro:content' {
   collection: "beiwe-help";
   data: InferEntrySchema<"beiwe-help">
 } & { render(): Render[".md"] };
+"pt/assinar-documentos.md": {
+	id: "pt/assinar-documentos.md";
+  slug: "pt/assinar-documentos";
+  body: string;
+  collection: "beiwe-help";
+  data: InferEntrySchema<"beiwe-help">
+} & { render(): Render[".md"] };
 "pt/cadastrar-colaborador.md": {
 	id: "pt/cadastrar-colaborador.md";
   slug: "pt/cadastrar-colaborador";
@@ -319,6 +354,13 @@ declare module 'astro:content' {
 "pt/exportar-dados.md": {
 	id: "pt/exportar-dados.md";
   slug: "pt/exportar-dados";
+  body: string;
+  collection: "beiwe-help";
+  data: InferEntrySchema<"beiwe-help">
+} & { render(): Render[".md"] };
+"pt/marcadores-quantitativos.md": {
+	id: "pt/marcadores-quantitativos.md";
+  slug: "pt/marcadores-quantitativos";
   body: string;
   collection: "beiwe-help";
   data: InferEntrySchema<"beiwe-help">

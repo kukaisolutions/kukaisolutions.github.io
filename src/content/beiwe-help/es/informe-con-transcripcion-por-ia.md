@@ -22,7 +22,7 @@ Con la transcripción por IA, el profesional **dicta** el informe en lugar de es
 3. En **🎙️🤖 Llenado por voz (IA)** (*Preenchimento por voz (IA)*), marque en **Campos a completar** (*Campos a preencher*) las secciones que la IA debe completar.
 4. Grabe el dictado con **🎙️ Grabar audio** (*Gravar áudio*) y deténgalo con **⏹️ Detener** (*Parar*), o envíe un archivo de audio.
 5. Haga clic en **🧠 Transcribir y completar** (*Transcrever e preencher*) y espere unos segundos.
-6. El texto en bruto aparece en el cuadro **📝 Transcripción** (*Transcrição*), y las secciones marcadas se completan.
+6. El texto en bruto aparece en el cuadro **📝 Transcripción en bruto del audio** (*Transcrição bruta do áudio*), y las secciones marcadas se completan.
 7. **Revise siempre** el texto de cada sección y corrija lo que haga falta.
 8. Haga clic en **📄 Generar PDF** (*Gerar PDF*).
 
@@ -37,9 +37,13 @@ Puede grabar o enviar varios audios, uno a la vez. Si una sección ya tiene text
 
 Así, usted arma el informe de a poco.
 
+## Corregir mientras dicta
+
+Si se equivoca en medio del dictado, no necesita grabar de nuevo: corríjase en voz alta y siga. Por ejemplo: "fueron tres sesiones, **mejor dicho**, cuatro sesiones" o "el martes, **quiero decir**, el miércoles". La IA usa solo la versión corregida en las secciones y no menciona la corrección. El cuadro **📝 Transcripción en bruto del audio** sigue mostrando todo lo que se dijo, con la corrección. Revise siempre el resultado.
+
 ## ¿Transcripción o texto de las secciones?
 
-La IA ajusta el texto para encajarlo en las secciones, por eso el texto de las secciones puede ser distinto de la transcripción en bruto. Si la clínica prefiere conservar las palabras del profesional, copie el fragmento del cuadro **📝 Transcripción** y péguelo en la sección, editando lo que necesite. La transcripción en bruto también puede tener errores: revise nombres, fechas y términos técnicos.
+La IA ajusta el texto para encajarlo en las secciones, por eso el texto de las secciones puede ser distinto de la transcripción en bruto. Si la clínica prefiere conservar las palabras del profesional, copie el fragmento del cuadro **📝 Transcripción en bruto del audio** y péguelo en la sección, editando lo que necesite. La transcripción en bruto también puede tener errores: revise nombres, fechas y términos técnicos.
 
 ## Audios aceptados
 

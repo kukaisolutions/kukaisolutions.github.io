@@ -22,7 +22,7 @@ Com a transcrição por IA, o profissional **dita** o relatório em vez de digit
 3. Em **🎙️🤖 Preenchimento por voz (IA)**, marque em **Campos a preencher** as seções que a IA deve preencher.
 4. Grave o ditado com **🎙️ Gravar áudio** e pare com **⏹️ Parar**, ou envie um arquivo de áudio.
 5. Clique em **🧠 Transcrever e preencher** e aguarde alguns segundos.
-6. O texto bruto aparece na caixa **📝 Transcrição**, e as seções marcadas são preenchidas.
+6. O texto bruto aparece na caixa **📝 Transcrição bruta do áudio**, e as seções marcadas são preenchidas.
 7. **Revise sempre** o texto de cada seção e corrija o que for preciso.
 8. Clique em **📄 Gerar PDF**.
 
@@ -37,9 +37,13 @@ Você pode gravar ou enviar vários áudios, um de cada vez. Se uma seção já 
 
 Assim, você monta o relatório aos poucos.
 
+## Corrigir enquanto dita
+
+Se errar no meio do ditado, não precisa gravar de novo: corrija em voz alta e continue. Por exemplo: "foram três sessões, **corrigindo**, quatro sessões" ou "na terça, **quer dizer**, na quarta". Também funcionam "aliás" e "não, na verdade". A IA usa só a versão corrigida nas seções e não menciona a correção. A caixa **📝 Transcrição bruta do áudio** continua mostrando tudo o que foi dito, com a correção. Confira sempre o resultado.
+
 ## Transcrição ou texto das seções?
 
-A IA ajusta o texto para encaixá-lo nas seções, por isso o texto das seções pode ser diferente da transcrição bruta. Se a clínica preferir manter as palavras do profissional, copie o trecho da caixa **📝 Transcrição** e cole-o na seção, editando o que precisar. A transcrição bruta também pode ter erros: confira nomes, datas e termos técnicos.
+A IA ajusta o texto para encaixá-lo nas seções, por isso o texto das seções pode ser diferente da transcrição bruta. Se a clínica preferir manter as palavras do profissional, copie o trecho da caixa **📝 Transcrição bruta do áudio** e cole-o na seção, editando o que precisar. A transcrição bruta também pode ter erros: confira nomes, datas e termos técnicos.
 
 ## Áudios aceitos
 

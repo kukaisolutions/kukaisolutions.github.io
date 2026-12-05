@@ -22,7 +22,7 @@ With AI transcription, the professional **dictates** the report instead of typin
 3. Under **🎙️🤖 Voice filling (AI)** (*Preenchimento por voz (IA)*), tick in **Fields to fill** (*Campos a preencher*) the sections the AI should fill in.
 4. Record your dictation with **🎙️ Record audio** (*Gravar áudio*) and stop with **⏹️ Stop** (*Parar*), or upload an audio file.
 5. Click **🧠 Transcribe and fill** (*Transcrever e preencher*) and wait a few seconds.
-6. The raw text appears in the **📝 Transcription** (*Transcrição*) box, and the ticked sections are filled in.
+6. The raw text appears in the **📝 Raw audio transcription** (*Transcrição bruta do áudio*) box, and the ticked sections are filled in.
 7. **Always review** the text of each section and correct whatever needs it.
 8. Click **📄 Generate PDF** (*Gerar PDF*).
 
@@ -37,9 +37,13 @@ You can record or upload several audio files, one at a time. If a section alread
 
 That way, you can build the report bit by bit.
 
+## Correcting yourself while dictating
+
+If you make a mistake mid-dictation, you don't need to record again: correct yourself out loud and carry on. For example: "there were three sessions, **I mean**, four sessions" or "on Tuesday, **sorry**, on Wednesday". The AI uses only the corrected version in the sections and leaves the correction out. The **📝 Raw audio transcription** box still shows everything you said, correction included. Always check the result.
+
 ## Transcription or section text?
 
-The AI adjusts the text to fit it into the sections, so the section text may differ from the raw transcription. If the clinic prefers to keep the professional's own words, copy the passage from the **📝 Transcription** box and paste it into the section, editing as needed. The raw transcription can also contain mistakes: check names, dates and technical terms.
+The AI adjusts the text to fit it into the sections, so the section text may differ from the raw transcription. If the clinic prefers to keep the professional's own words, copy the passage from the **📝 Raw audio transcription** box and paste it into the section, editing as needed. The raw transcription can also contain mistakes: check names, dates and technical terms.
 
 ## Accepted audio
 

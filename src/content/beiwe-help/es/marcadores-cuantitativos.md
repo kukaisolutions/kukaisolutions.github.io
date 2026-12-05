@@ -38,13 +38,13 @@ Al crear un documento nuevo, la elección también aparece en el **Paso 2 de 2**
 
 ## 3. Dar las puntuaciones
 
-En **Expedientes → Creación de Documentos** (*Prontuários → Criação de Documentos*), al escribir un informe o una entrada de diario que usa marcadores, aparece el bloque **📈 Marcadores** (*Marcadores*), con un control deslizante para cada marcador:
+En **Expedientes → Creación de Documentos** (*Prontuários → Criação de Documentos*), al escribir un informe o una entrada de diario que usa marcadores, aparece el desplegable **📈 Marcadores Cuantitativos** (*Marcadores Quantitativos*), con el número de marcadores al lado. Ábralo para ver un control deslizante para cada marcador:
 
 - arrastre el control para dar la puntuación; el valor y la etiqueta aparecen a la derecha del nombre;
 - en las escalas continuas, también se puede escribir el valor exacto en el campo **Valor** (*Valor*);
 - deje marcado **No evaluado** (*Não avaliado*) en los marcadores que no evaluó: quedan fuera del historial.
 
-Las puntuaciones van al PDF, en un bloque **Marcadores**: en el informe, después de las secciones; en el diario, debajo de cada entrada.
+Las puntuaciones van al PDF, en un bloque **Marcadores Quantitativos** (*Marcadores Cuantitativos*): en el informe, después de las secciones; en el diario, debajo de cada entrada.
 
 - **Informe:** las puntuaciones se guardan cuando hace clic en **Guardar** (*Salvar*) el PDF.
 - **Diario:** las puntuaciones se guardan junto con la entrada. Al editar la entrada, también puede cambiar las puntuaciones.

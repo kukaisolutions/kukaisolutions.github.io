@@ -176,35 +176,85 @@ function handleCloseOnClick() {
 <p>🎬 Video: <a href="https://www.youtube.com/watch?v=LpNsFz1vfvo">How to set up services</a> (in Portuguese)</p>
 <h2 id="step-by-step">Step by step</h2>
 <ol>
-<li>Sign in to Beiwe as an <strong>administrator</strong> and open <strong>Settings</strong>.</li>
-<li>Go to <strong>🛠️ Services Provided</strong>.</li>
-<li>Fill in:
+<li>
+<p>Sign in to Beiwe as an <strong>administrator</strong> and open <strong>Settings</strong>.</p>
+</li>
+<li>
+<p>Go to <strong>🛠️ Services provided</strong>.</p>
+</li>
+<li>
+<p>Fill in:</p>
 <ul>
-<li><strong>Service name</strong> (<em>Nome do Serviço</em>), for example “Occupational Therapy”.</li>
-<li><strong>Ideal price adjustment interval (in months)</strong> (<em>Intervalo ideal de ajuste de Preço (em meses)</em>): after this time, Beiwe reminds you to review the service’s price (for inflation, costs, salaries). The default is 12 months.</li>
+<li><strong>Service name</strong> (<em>Nome do serviço</em>), for example “Occupational Therapy”.</li>
+<li><strong>Ideal price adjustment interval (in months)</strong> (<em>Intervalo ideal de ajuste de preço (em meses)</em>): after this time, Beiwe reminds you to review the service’s price (for inflation, costs, salaries). The default is 12 months.</li>
 <li><strong>Appointment frequency alert (months)</strong> (<em>Alerta de periodicidade de atendimento (meses)</em>): if a patient’s last appointment in this service was longer ago than this, a notice appears in their record. Useful for periodic reassessments. Leave it at 0 to turn it off.</li>
 </ul>
 </li>
-<li>Click <strong>Next: Register Statuses</strong>.</li>
-<li><strong>Step 2 of 2</strong> (<em>Passo 2 de 2</em>): Beiwe already suggests two statuses, <strong>Agendado</strong> (scheduled, not billable) and <strong>Realizado</strong> (completed, billable). Adjust the list:
-<ul>
-<li>type the status name and click <strong>Add Status</strong>;</li>
-<li>tick <strong>Billable?</strong> (<em>É cobrado?</em>) on the statuses the patient must pay for;</li>
-<li>remove the ones you don’t want with 🗑️.</li>
-</ul>
+<li>
+<p>Click <strong>Next: register statuses</strong>.</p>
 </li>
-<li>Click <strong>Save Service</strong>.</li>
+<li>
+<p><strong>Step 2 of 2</strong> (<em>Passo 2 de 2</em>): Beiwe already suggests two statuses, <strong>Agendado</strong> (scheduled, not final) and <strong>Realizado</strong> (completed, final, 100% of the price). Adjust the list. For each new status:</p>
+<ul>
+<li>type the status name;</li>
+<li>tick <strong>Final status?</strong> (<em>Status final?</em>) if the appointment ends in this status;</li>
+<li>in <strong>% of the price charged</strong> (<em>% do preço cobrado</em>), enter how much of the price it charges (100 = full price, 0 = nothing);</li>
+<li>click <strong>Add status</strong>.</li>
+</ul>
+<p>Remove the ones you don’t want with 🗑️.</p>
+</li>
+<li>
+<p>Click <strong>Save service</strong>.</p>
+</li>
 </ol>
 <p>The suggested statuses come in Portuguese. You can remove them and add your own, such as “Scheduled” and “Completed”.</p>
-<h2 id="billable-and-non-billable-statuses">Billable and non-billable statuses</h2>
-<p>This setting decides what counts as an amount receivable in <strong>Finance</strong>:</p>
+<h2 id="final-status-and--of-the-price">Final status and % of the price</h2>
+<p>Each status is <strong>final</strong> or <strong>not final</strong>:</p>
 <ul>
-<li><strong>Billable</strong> ✅: the appointment is charged, at the patient’s price for that service. Examples: Completed, No-show without notice (if the clinic charges for it).</li>
-<li><strong>Not billable</strong> ❌: the appointment is recorded but not charged. Examples: Scheduled, Cancelled by the clinic.</li>
+<li><strong>Final status</strong>: the appointment is over and goes to <strong>Finance</strong>, where it is charged at that status’s <strong>% of the price</strong>. The full price is the patient’s price for the service, set in <strong>Finance → Valores praticados → Cadastro e ajuste de valores cobrados</strong> (prices charged: register and adjust).</li>
+<li><strong>Not final</strong>: the appointment isn’t over yet (for example, Scheduled). There is nothing to charge yet.</li>
 </ul>
-<p>In practice, an appointment starts as <strong>Scheduled</strong> and, after the session, moves to <strong>Completed</strong>: from that moment it counts as an amount receivable. The video <a href="https://www.youtube.com/watch?v=R_wjvddsbJM">Cash flow as seen from the platform</a> (in Portuguese) shows what happens in Finance.</p>
+<p>An example, for a patient whose price is R$ 200:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Status</th><th>Final status?</th><th>% of the price</th><th>In Finance</th></tr></thead><tbody><tr><td>Scheduled</td><td>no</td><td>—</td><td>nothing yet</td></tr><tr><td>Completed</td><td>yes</td><td>100</td><td>R$ 200</td></tr><tr><td>No-show</td><td>yes</td><td>50</td><td>R$ 100</td></tr><tr><td>Cancelled</td><td>yes</td><td>0</td><td>R$ 0, settled automatically</td></tr></tbody></table>
+<p>In practice, an appointment starts as <strong>Scheduled</strong> and, after the session, moves to <strong>Completed</strong>: from that moment it counts as an amount receivable. The video <a href="https://www.youtube.com/watch?v=R_wjvddsbJM">Cash flow as seen from the platform</a> (in Portuguese) shows what happens in Finance. Agreements, discounts and overpayments are covered in <a href="/products/beiwe/en/final-status-discount-and-credit/">Final status, discounts and patient credit</a>.</p>
 <h2 id="after-it-is-created">After it is created</h2>
-<p>Open the service in <strong>Registered Services and Statuses</strong> to change the name or the intervals, or to add and remove statuses. The service’s storage folder stays the same.</p>
+<p>Open the service in <strong>Registered services and statuses</strong> to change the name or the intervals (then <strong>Save service</strong>). The statuses are there too, one per row: change <strong>Final status</strong> (<em>Status final</em>) and <strong>% of the price</strong> (<em>% do preço</em>) and click <strong>💾 Save</strong> (<em>Salvar</em>) on the same row. To add a status, use <strong>New status</strong> (<em>Novo status</em>) below the list; to remove one, 🗑️. The service’s storage folder stays the same.</p>
+<p>Changing a status’s % <strong>doesn’t change appointments already charged</strong>: each appointment keeps the % it had when it reached the status. The new % applies to appointments that reach this status after the change.</p>
 <p>Next step: <a href="/products/beiwe/en/add-collaborator/">How to register a collaborator</a> · Back to <a href="/products/beiwe/en/getting-started/">Getting started</a></p>
 <p>Questions? Write to us at <a href="mailto:contato@kukaisolutions.com">contato@kukaisolutions.com</a>.</p> </article> </main> <button type="button" aria-label="back to top" class="fixed bottom-5 right-5 hidden rounded-full bg-black p-3 text-white shadow-md transition duration-150 ease-in-out hover:bg-orange dark:bg-orange dark:hover:bg-white dark:hover:text-black" id="btn-back-to-top"> <svg aria-hidden="true" class="h-4 w-4" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"> <path fill="currentColor" d="M34.9 289.5l-22.2-22.2c-9.4-9.4-9.4-24.6 0-33.9L207 39c9.4-9.4 24.6-9.4 33.9 0l194.3 194.3c9.4 9.4 9.4 24.6 0 33.9L413 289.4c-9.5 9.5-25 9.3-34.3-.4L264 168.6V456c0 13.3-10.7 24-24 24h-32c-13.3 0-24-10.7-24-24V168.6L69.2 289.1c-9.3 9.8-24.8 10-34.3.4z"></path> </svg> </button>   <footer class="p-6 text-center text-sm text-black dark:text-white border-t border-gray-200 dark:border-gray-800 mt-auto"> <p class="italic mb-2">We shall never allow ourselves to drift away intoxicated, in the world of shallow dreams.</p> <p>
 Copyright &copy; 2026 <span class="text-orange font-semibold">Kukai Solutions</span>.

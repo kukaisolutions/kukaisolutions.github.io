@@ -38,13 +38,13 @@ Ao criar um documento novo, a escolha também aparece no passo 2 de 2. Tirar um 
 
 ## 3. Dar as notas
 
-Em **Prontuários → Criação de Documentos**, ao escrever um relatório ou uma entrada de diário que usa marcadores, aparece o bloco **📈 Marcadores**, com um controle deslizante para cada marcador:
+Em **Prontuários → Criação de Documentos**, ao escrever um relatório ou uma entrada de diário que usa marcadores, aparece o expansor **📈 Marcadores Quantitativos** (com o número de marcadores ao lado). Abra-o para ver um controle deslizante para cada marcador:
 
 - arraste o controle para dar a nota; o valor e o rótulo aparecem à direita do nome;
 - nas escalas contínuas, também dá para digitar o valor exato no campo **Valor**;
 - deixe **Não avaliado** marcado para os marcadores que você não avaliou: eles ficam fora do histórico.
 
-As notas vão para o PDF, em um bloco **Marcadores**: no relatório, depois das seções; no diário, abaixo de cada entrada.
+As notas vão para o PDF, em um bloco **Marcadores Quantitativos**: no relatório, depois das seções; no diário, abaixo de cada entrada.
 
 - **Relatório:** as notas são guardadas quando você clica em **Salvar** o PDF.
 - **Diário:** as notas são guardadas junto com a entrada. Ao editar a entrada, você também pode mudar as notas.

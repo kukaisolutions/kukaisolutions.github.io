@@ -183,6 +183,13 @@ declare module 'astro:content' {
   collection: "beiwe-help";
   data: InferEntrySchema<"beiwe-help">
 } & { render(): Render[".md"] };
+"en/final-status-discount-and-credit.md": {
+	id: "en/final-status-discount-and-credit.md";
+  slug: "en/final-status-discount-and-credit";
+  body: string;
+  collection: "beiwe-help";
+  data: InferEntrySchema<"beiwe-help">
+} & { render(): Render[".md"] };
 "en/getting-started.md": {
 	id: "en/getting-started.md";
   slug: "en/getting-started";
@@ -235,6 +242,13 @@ declare module 'astro:content' {
 "es/crear-estructura-de-documento.md": {
 	id: "es/crear-estructura-de-documento.md";
   slug: "es/crear-estructura-de-documento";
+  body: string;
+  collection: "beiwe-help";
+  data: InferEntrySchema<"beiwe-help">
+} & { render(): Render[".md"] };
+"es/estado-final-descuento-y-credito.md": {
+	id: "es/estado-final-descuento-y-credito.md";
+  slug: "es/estado-final-descuento-y-credito";
   body: string;
   collection: "beiwe-help";
   data: InferEntrySchema<"beiwe-help">
@@ -389,6 +403,13 @@ declare module 'astro:content' {
 "pt/relatorio-com-transcricao-por-ia.md": {
 	id: "pt/relatorio-com-transcricao-por-ia.md";
   slug: "pt/relatorio-com-transcricao-por-ia";
+  body: string;
+  collection: "beiwe-help";
+  data: InferEntrySchema<"beiwe-help">
+} & { render(): Render[".md"] };
+"pt/status-final-desconto-e-credito.md": {
+	id: "pt/status-final-desconto-e-credito.md";
+  slug: "pt/status-final-desconto-e-credito";
   body: string;
   collection: "beiwe-help";
   data: InferEntrySchema<"beiwe-help">

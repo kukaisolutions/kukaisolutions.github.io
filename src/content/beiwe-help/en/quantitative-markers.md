@@ -38,13 +38,13 @@ When creating a new document, this choice also appears in **Step 2 of 2** (*Pass
 
 ## 3. Give the scores
 
-In **Patient Records → Document Creation** (*Prontuários → Criação de Documentos*), when writing a report or a diary entry that uses markers, the **📈 Markers** (*Marcadores*) block appears, with a slider for each marker:
+In **Patient Records → Document Creation** (*Prontuários → Criação de Documentos*), when writing a report or a diary entry that uses markers, the **📈 Quantitative Markers** (*Marcadores Quantitativos*) box appears, with the number of markers next to it. Open it to see a slider for each marker:
 
 - drag the slider to give the score; the value and the label appear to the right of the name;
 - on continuous scales, you can also type the exact value in the **Value** (*Valor*) field;
 - leave **Not assessed** (*Não avaliado*) ticked for the markers you did not assess: they stay out of the history.
 
-The scores go into the PDF, in a **Markers** block: in a report, after the sections; in a diary, below each entry.
+The scores go into the PDF, in a **Marcadores Quantitativos** (*Quantitative Markers*) block: in a report, after the sections; in a diary, below each entry.
 
 - **Report:** the scores are stored when you click **Save** (*Salvar*) on the PDF.
 - **Diary:** the scores are stored together with the entry. When you edit the entry, you can also change the scores.

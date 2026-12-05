@@ -19,7 +19,7 @@ Con la transcripción por IA, el profesional **dicta** el informe en lugar de es
 
 1. Abra **Expedientes** (*Prontuários*), elija al paciente y vaya a **✍️ Crear documentos → Informes de Evolución** (*Criar documentos → Relatórios de Evolução*).
 2. Complete la información básica del documento: servicio, estructura del documento, colaborador y fecha. El video [Cómo finalizar una cita y escribir un informe](https://www.youtube.com/watch?v=Vo3AN5XL-dg) (en portugués) muestra esta parte.
-3. En **🎙️🤖 Llenado por voz (IA)** (*Preenchimento por voz (IA)*), marque en **Campos a completar** (*Campos a preencher*) las secciones que la IA debe completar.
+3. Abra **🤖🎙️ Llenado del nuevo registro por voz (IA)** (*Preenchimento de Novo registro por voz (IA)*) y, en **Usar la transcripción de voz para completar los siguientes campos** (*Usar Transcrição de voz para preencher os seguintes campos*), marque las secciones que la IA debe completar.
 4. Grabe el dictado con **🎙️ Grabar audio** (*Gravar áudio*) y deténgalo con **⏹️ Detener** (*Parar*), o envíe un archivo de audio.
 5. Haga clic en **🧠 Transcribir y completar** (*Transcrever e preencher*) y espere unos segundos.
 6. El texto en bruto aparece en el cuadro **📝 Transcripción en bruto del audio** (*Transcrição bruta do áudio*), y las secciones marcadas se completan.

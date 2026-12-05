@@ -12,33 +12,47 @@ Los **servicios** son lo que ofrece la clínica: Terapia Ocupacional, Fonoaudiol
 ## Paso a paso
 
 1. Entre en Beiwe como **administrador** y abra **Configuración**.
-2. Vaya a **🛠️ Servicios Prestados**.
+2. Vaya a **🛠️ Servicios prestados**.
 3. Complete:
-   - **Nombre del servicio** (*Nome do Serviço*), por ejemplo "Terapia Ocupacional".
-   - **Intervalo ideal de ajuste de precio (en meses)** (*Intervalo ideal de ajuste de Preço (em meses)*): pasado ese tiempo, Beiwe le recuerda revisar el precio del servicio (por inflación, costos, salarios). El valor predeterminado es 12 meses.
+   - **Nombre del servicio** (*Nome do serviço*), por ejemplo "Terapia Ocupacional".
+   - **Intervalo ideal de ajuste de precio (en meses)** (*Intervalo ideal de ajuste de preço (em meses)*): pasado ese tiempo, Beiwe le recuerda revisar el precio del servicio (por inflación, costos, salarios). El valor predeterminado es 12 meses.
    - **Alerta de periodicidad de atención (meses)** (*Alerta de periodicidade de atendimento (meses)*): si la última atención de un paciente en este servicio fue hace más tiempo que eso, aparece un aviso en su expediente. Útil para reevaluaciones periódicas. Déjelo en 0 para desactivarlo.
-4. Haga clic en **Siguiente: Registrar Estados**.
-5. **Paso 2 de 2** (*Passo 2 de 2*): Beiwe ya sugiere dos estados, **Agendado** (no facturable) y **Realizado** (facturable). Ajuste la lista:
-   - escriba el nombre del estado y haga clic en **Agregar Estado**;
-   - marque **¿Es facturable?** (*É cobrado?*) en los estados en que el paciente debe pagar;
-   - quite con 🗑️ los que no quiera.
-6. Haga clic en **Guardar Servicio**.
+4. Haga clic en **Siguiente: registrar estados**.
+5. **Paso 2 de 2** (*Passo 2 de 2*): Beiwe ya sugiere dos estados, **Agendado** (no final) y **Realizado** (final, 100% del precio). Ajuste la lista. Para cada estado nuevo:
+   - escriba el nombre del estado;
+   - marque **¿Estado final?** (*Status final?*) si la cita termina en ese estado;
+   - en **% del precio cobrado** (*% do preço cobrado*), indique cuánto del precio cobra (100 = precio completo, 0 = nada);
+   - haga clic en **Agregar estado**.
+
+   Quite con 🗑️ los que no quiera.
+6. Haga clic en **Guardar servicio**.
 
 Los estados sugeridos vienen en portugués. Puede quitarlos y agregar los suyos.
 
-## Estado facturable o no facturable
+## Estado final y % del precio
 
-Esta marca define qué entra como monto por cobrar en **Finanzas**:
+Cada estado es **final** o **no final**:
 
-- **Facturable** ✅: la cita genera un cobro, al precio del paciente para ese servicio. Ejemplos: Realizado, Inasistencia sin aviso (si la clínica la cobra).
-- **No facturable** ❌: la cita queda registrada, pero no genera cobro. Ejemplos: Agendado, Cancelado por la clínica.
+- **Estado final**: la cita terminó y pasa a **Finanzas**, donde se cobra según el **% del precio** de ese estado. El precio completo es el del paciente para el servicio, definido en **Finanzas → Valores praticados → Cadastro e ajuste de valores cobrados** (registro y ajuste de valores cobrados).
+- **No final**: la cita aún no terminó (por ejemplo, Agendado). Todavía no hay nada que cobrar.
 
-En la práctica, una cita nace como **Agendado** y, después de la atención, pasa a **Realizado**: en ese momento empieza a contar como monto por cobrar. El video [El flujo de caja visto desde la plataforma](https://www.youtube.com/watch?v=R_wjvddsbJM) (en portugués) muestra lo que pasa en Finanzas.
+Un ejemplo, para un paciente cuyo precio es R$ 200:
 
-## Después de crearlo
+| Estado | ¿Estado final? | % del precio | En Finanzas |
+|---|---|---|---|
+| Agendado | no | — | nada todavía |
+| Realizado | sí | 100 | R$ 200 |
+| Inasistencia | sí | 50 | R$ 100 |
+| Cancelado | sí | 0 | R$ 0, saldado automáticamente |
 
-Abra el servicio en **Servicios y Estados Registrados** para cambiar el nombre o los intervalos, o para agregar y quitar estados. La carpeta del servicio en el almacenamiento no cambia.
+En la práctica, una cita nace **Agendado** y, después de la atención, pasa a **Realizado**: en ese momento empieza a contar como valor por cobrar. El video [Flujo de caja visto desde la plataforma](https://www.youtube.com/watch?v=R_wjvddsbJM) (en portugués) muestra lo que pasa en Finanzas. Los acuerdos, descuentos y pagos de más están en [Estado final, descuentos y crédito del paciente](/products/beiwe/es/estado-final-descuento-y-credito/).
 
-Siguiente paso: [Cómo registrar a un colaborador](/products/beiwe/es/registrar-colaborador/) · Volver a [Primeros pasos](/products/beiwe/es/primeros-pasos/)
+## Después de creado
+
+Abra el servicio en **Servicios y estados registrados** para cambiar el nombre o los intervalos (después, **Guardar servicio**). Allí están también los estados, uno por fila: cambie **Estado final** (*Status final*) y **% del precio** (*% do preço*) y haga clic en **💾 Guardar** (*Salvar*) en la misma fila. Para incluir un estado, use **Nuevo estado** (*Novo status*) debajo de la lista; para quitarlo, 🗑️. La carpeta del servicio en el almacenamiento es fija.
+
+Cambiar el % de un estado **no altera las citas ya cobradas**: cada cita guarda el % que tenía cuando llegó al estado. El nuevo % vale para las citas que lleguen a ese estado después del cambio.
+
+Próximo paso: [Cómo registrar un colaborador](/products/beiwe/es/registrar-colaborador/) · Volver a [Primeros pasos](/products/beiwe/es/primeros-pasos/)
 
 ¿Dudas? Escríbanos a contato@kukaisolutions.com.

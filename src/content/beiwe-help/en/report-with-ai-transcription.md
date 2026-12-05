@@ -19,7 +19,7 @@ With AI transcription, the professional **dictates** the report instead of typin
 
 1. Open **Patient Records** (*Prontuários*), choose the patient and go to **✍️ Create documents → Evolution Reports** (*Criar documentos → Relatórios de Evolução*).
 2. Fill in the document's basic details: service, document structure, collaborator and date. The video [How to finish an appointment and write a report](https://www.youtube.com/watch?v=Vo3AN5XL-dg) (in Portuguese) shows this part.
-3. Under **🎙️🤖 Voice filling (AI)** (*Preenchimento por voz (IA)*), tick in **Fields to fill** (*Campos a preencher*) the sections the AI should fill in.
+3. Open **🤖🎙️ Voice filling of the new entry (AI)** (*Preenchimento de Novo registro por voz (IA)*) and, under **Use the voice transcription to fill these fields** (*Usar Transcrição de voz para preencher os seguintes campos*), tick the sections the AI should fill in.
 4. Record your dictation with **🎙️ Record audio** (*Gravar áudio*) and stop with **⏹️ Stop** (*Parar*), or upload an audio file.
 5. Click **🧠 Transcribe and fill** (*Transcrever e preencher*) and wait a few seconds.
 6. The raw text appears in the **📝 Raw audio transcription** (*Transcrição bruta do áudio*) box, and the ticked sections are filled in.

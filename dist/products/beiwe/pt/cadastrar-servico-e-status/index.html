@@ -176,34 +176,84 @@ function handleCloseOnClick() {
 <p>🎬 Vídeo: <a href="https://www.youtube.com/watch?v=LpNsFz1vfvo">Como parametrizar serviços</a></p>
 <h2 id="passo-a-passo">Passo a passo</h2>
 <ol>
-<li>Entre na Beiwe como <strong>administrador</strong> e abra <strong>Parametrização</strong>.</li>
-<li>Vá até <strong>🛠️ Serviços Prestados</strong>.</li>
-<li>Preencha:
+<li>
+<p>Entre na Beiwe como <strong>administrador</strong> e abra <strong>Parametrização</strong>.</p>
+</li>
+<li>
+<p>Vá até <strong>🛠️ Serviços prestados</strong>.</p>
+</li>
+<li>
+<p>Preencha:</p>
 <ul>
-<li><strong>Nome do Serviço</strong> (por exemplo, “Terapia Ocupacional”).</li>
+<li><strong>Nome do serviço</strong> (por exemplo, “Terapia Ocupacional”).</li>
 <li><strong>Intervalo ideal de ajuste de preço (em meses)</strong>: depois desse tempo, a Beiwe lembra de reavaliar o preço do serviço (por inflação, custos, salários). O padrão é 12 meses.</li>
 <li><strong>Alerta de periodicidade de atendimento (meses)</strong>: se o último atendimento de um paciente nesse serviço foi há mais tempo que isso, aparece um aviso no prontuário dele. Útil para reavaliações periódicas. Deixe em 0 para desativar.</li>
 </ul>
 </li>
-<li>Clique em <strong>Próximo: Registrar Status</strong>.</li>
-<li><strong>Passo 2 de 2:</strong> a Beiwe já sugere dois status, <strong>Agendado</strong> (não cobrado) e <strong>Realizado</strong> (cobrado). Ajuste a lista:
-<ul>
-<li>escreva o nome do status e clique em <strong>Adicionar Status</strong>;</li>
-<li>marque <strong>É cobrado?</strong> nos status em que o paciente deve pagar;</li>
-<li>remova com 🗑️ os que não quiser.</li>
-</ul>
+<li>
+<p>Clique em <strong>Próximo: registrar status</strong>.</p>
 </li>
-<li>Clique em <strong>Salvar Serviço</strong>.</li>
-</ol>
-<h2 id="status-cobrado-ou-não-cobrado">Status cobrado ou não cobrado</h2>
-<p>Essa marcação define o que entra como valor a receber no <strong>Financeiro</strong>:</p>
+<li>
+<p><strong>Passo 2 de 2:</strong> a Beiwe já sugere dois status, <strong>Agendado</strong> (não final) e <strong>Realizado</strong> (final, 100% do preço). Ajuste a lista. Para cada status novo:</p>
 <ul>
-<li><strong>Cobrado</strong> ✅: a consulta gera cobrança, pelo preço do paciente para aquele serviço. Exemplos: Realizado, Falta sem aviso (se a clínica cobra).</li>
-<li><strong>Não cobrado</strong> ❌: a consulta fica registrada, mas não gera cobrança. Exemplos: Agendado, Cancelado pela clínica.</li>
+<li>escreva o nome do status;</li>
+<li>marque <strong>Status final?</strong> se a consulta termina nesse status;</li>
+<li>em <strong>% do preço cobrado</strong>, informe quanto do preço ela cobra (100 = preço cheio, 0 = nada);</li>
+<li>clique em <strong>Adicionar status</strong>.</li>
 </ul>
-<p>Na prática, uma consulta nasce <strong>Agendado</strong> e, depois do atendimento, passa para <strong>Realizado</strong>: nesse momento ela passa a contar como valor a receber. O vídeo <a href="https://www.youtube.com/watch?v=R_wjvddsbJM">Fluxo de caixa visto a partir da plataforma</a> mostra o que acontece no Financeiro.</p>
+<p>Remova com 🗑️ os que não quiser.</p>
+</li>
+<li>
+<p>Clique em <strong>Salvar serviço</strong>.</p>
+</li>
+</ol>
+<h2 id="status-final-e--do-preço">Status final e % do preço</h2>
+<p>Cada status é <strong>final</strong> ou <strong>não final</strong>:</p>
+<ul>
+<li><strong>Status final</strong>: a consulta terminou e vai para o <strong>Financeiro</strong>, onde é cobrada pela <strong>% do preço</strong> daquele status. O preço cheio é o do paciente para o serviço, definido em <strong>Financeiro → Valores praticados → Cadastro e ajuste de valores cobrados</strong>.</li>
+<li><strong>Não final</strong>: a consulta ainda não terminou (por exemplo, Agendado). Ainda não há o que cobrar.</li>
+</ul>
+<p>Um exemplo, para um paciente cujo preço é R$ 200:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Status</th><th>Status final?</th><th>% do preço</th><th>No Financeiro</th></tr></thead><tbody><tr><td>Agendado</td><td>não</td><td>—</td><td>nada ainda</td></tr><tr><td>Realizado</td><td>sim</td><td>100</td><td>R$ 200</td></tr><tr><td>Falta</td><td>sim</td><td>50</td><td>R$ 100</td></tr><tr><td>Cancelado</td><td>sim</td><td>0</td><td>R$ 0, quitado sozinho</td></tr></tbody></table>
+<p>Na prática, uma consulta nasce <strong>Agendado</strong> e, depois do atendimento, passa para <strong>Realizado</strong>: nesse momento ela passa a contar como valor a receber. O vídeo <a href="https://www.youtube.com/watch?v=R_wjvddsbJM">Fluxo de caixa visto a partir da plataforma</a> mostra o que acontece no Financeiro. Acordos, descontos e pagamentos a mais estão em <a href="/products/beiwe/pt/status-final-desconto-e-credito/">Status final, descontos e crédito do paciente</a>.</p>
 <h2 id="depois-de-criado">Depois de criado</h2>
-<p>Abra o serviço em <strong>Serviços e Status Cadastrados</strong> para mudar o nome, os intervalos, ou adicionar e remover status. A pasta do serviço no armazenamento é fixa.</p>
+<p>Abra o serviço em <strong>Serviços e status cadastrados</strong> para mudar o nome e os intervalos (depois, <strong>Salvar serviço</strong>). Ali também ficam os status, um por linha: mude <strong>Status final</strong> e <strong>% do preço</strong> e clique em <strong>💾 Salvar</strong> na mesma linha. Para incluir um status, use <strong>Novo status</strong>, abaixo da lista; para remover, 🗑️. A pasta do serviço no armazenamento é fixa.</p>
+<p>Mudar a % de um status <strong>não altera as consultas já cobradas</strong>: cada consulta guarda a % de quando chegou ao status. A nova % vale para as consultas que chegarem a esse status depois da mudança.</p>
 <p>Próximo passo: <a href="/products/beiwe/pt/cadastrar-colaborador/">Como cadastrar um colaborador</a> · Voltar para <a href="/products/beiwe/pt/primeiros-passos/">Primeiros passos</a></p>
 <p>Dúvidas? Fale com a gente em <a href="mailto:contato@kukaisolutions.com">contato@kukaisolutions.com</a>.</p> </article> </main> <button type="button" aria-label="back to top" class="fixed bottom-5 right-5 hidden rounded-full bg-black p-3 text-white shadow-md transition duration-150 ease-in-out hover:bg-orange dark:bg-orange dark:hover:bg-white dark:hover:text-black" id="btn-back-to-top"> <svg aria-hidden="true" class="h-4 w-4" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"> <path fill="currentColor" d="M34.9 289.5l-22.2-22.2c-9.4-9.4-9.4-24.6 0-33.9L207 39c9.4-9.4 24.6-9.4 33.9 0l194.3 194.3c9.4 9.4 9.4 24.6 0 33.9L413 289.4c-9.5 9.5-25 9.3-34.3-.4L264 168.6V456c0 13.3-10.7 24-24 24h-32c-13.3 0-24-10.7-24-24V168.6L69.2 289.1c-9.3 9.8-24.8 10-34.3.4z"></path> </svg> </button>   <footer class="p-6 text-center text-sm text-black dark:text-white border-t border-gray-200 dark:border-gray-800 mt-auto"> <p class="italic mb-2">We shall never allow ourselves to drift away intoxicated, in the world of shallow dreams.</p> <p>
 Copyright &copy; 2026 <span class="text-orange font-semibold">Kukai Solutions</span>.

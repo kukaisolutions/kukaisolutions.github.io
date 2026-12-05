@@ -176,36 +176,86 @@ function handleCloseOnClick() {
 <p>🎬 Video: <a href="https://www.youtube.com/watch?v=LpNsFz1vfvo">Cómo configurar servicios</a> (en portugués)</p>
 <h2 id="paso-a-paso">Paso a paso</h2>
 <ol>
-<li>Entre en Beiwe como <strong>administrador</strong> y abra <strong>Configuración</strong>.</li>
-<li>Vaya a <strong>🛠️ Servicios Prestados</strong>.</li>
-<li>Complete:
+<li>
+<p>Entre en Beiwe como <strong>administrador</strong> y abra <strong>Configuración</strong>.</p>
+</li>
+<li>
+<p>Vaya a <strong>🛠️ Servicios prestados</strong>.</p>
+</li>
+<li>
+<p>Complete:</p>
 <ul>
-<li><strong>Nombre del servicio</strong> (<em>Nome do Serviço</em>), por ejemplo “Terapia Ocupacional”.</li>
-<li><strong>Intervalo ideal de ajuste de precio (en meses)</strong> (<em>Intervalo ideal de ajuste de Preço (em meses)</em>): pasado ese tiempo, Beiwe le recuerda revisar el precio del servicio (por inflación, costos, salarios). El valor predeterminado es 12 meses.</li>
+<li><strong>Nombre del servicio</strong> (<em>Nome do serviço</em>), por ejemplo “Terapia Ocupacional”.</li>
+<li><strong>Intervalo ideal de ajuste de precio (en meses)</strong> (<em>Intervalo ideal de ajuste de preço (em meses)</em>): pasado ese tiempo, Beiwe le recuerda revisar el precio del servicio (por inflación, costos, salarios). El valor predeterminado es 12 meses.</li>
 <li><strong>Alerta de periodicidad de atención (meses)</strong> (<em>Alerta de periodicidade de atendimento (meses)</em>): si la última atención de un paciente en este servicio fue hace más tiempo que eso, aparece un aviso en su expediente. Útil para reevaluaciones periódicas. Déjelo en 0 para desactivarlo.</li>
 </ul>
 </li>
-<li>Haga clic en <strong>Siguiente: Registrar Estados</strong>.</li>
-<li><strong>Paso 2 de 2</strong> (<em>Passo 2 de 2</em>): Beiwe ya sugiere dos estados, <strong>Agendado</strong> (no facturable) y <strong>Realizado</strong> (facturable). Ajuste la lista:
-<ul>
-<li>escriba el nombre del estado y haga clic en <strong>Agregar Estado</strong>;</li>
-<li>marque <strong>¿Es facturable?</strong> (<em>É cobrado?</em>) en los estados en que el paciente debe pagar;</li>
-<li>quite con 🗑️ los que no quiera.</li>
-</ul>
+<li>
+<p>Haga clic en <strong>Siguiente: registrar estados</strong>.</p>
 </li>
-<li>Haga clic en <strong>Guardar Servicio</strong>.</li>
+<li>
+<p><strong>Paso 2 de 2</strong> (<em>Passo 2 de 2</em>): Beiwe ya sugiere dos estados, <strong>Agendado</strong> (no final) y <strong>Realizado</strong> (final, 100% del precio). Ajuste la lista. Para cada estado nuevo:</p>
+<ul>
+<li>escriba el nombre del estado;</li>
+<li>marque <strong>¿Estado final?</strong> (<em>Status final?</em>) si la cita termina en ese estado;</li>
+<li>en <strong>% del precio cobrado</strong> (<em>% do preço cobrado</em>), indique cuánto del precio cobra (100 = precio completo, 0 = nada);</li>
+<li>haga clic en <strong>Agregar estado</strong>.</li>
+</ul>
+<p>Quite con 🗑️ los que no quiera.</p>
+</li>
+<li>
+<p>Haga clic en <strong>Guardar servicio</strong>.</p>
+</li>
 </ol>
 <p>Los estados sugeridos vienen en portugués. Puede quitarlos y agregar los suyos.</p>
-<h2 id="estado-facturable-o-no-facturable">Estado facturable o no facturable</h2>
-<p>Esta marca define qué entra como monto por cobrar en <strong>Finanzas</strong>:</p>
+<h2 id="estado-final-y--del-precio">Estado final y % del precio</h2>
+<p>Cada estado es <strong>final</strong> o <strong>no final</strong>:</p>
 <ul>
-<li><strong>Facturable</strong> ✅: la cita genera un cobro, al precio del paciente para ese servicio. Ejemplos: Realizado, Inasistencia sin aviso (si la clínica la cobra).</li>
-<li><strong>No facturable</strong> ❌: la cita queda registrada, pero no genera cobro. Ejemplos: Agendado, Cancelado por la clínica.</li>
+<li><strong>Estado final</strong>: la cita terminó y pasa a <strong>Finanzas</strong>, donde se cobra según el <strong>% del precio</strong> de ese estado. El precio completo es el del paciente para el servicio, definido en <strong>Finanzas → Valores praticados → Cadastro e ajuste de valores cobrados</strong> (registro y ajuste de valores cobrados).</li>
+<li><strong>No final</strong>: la cita aún no terminó (por ejemplo, Agendado). Todavía no hay nada que cobrar.</li>
 </ul>
-<p>En la práctica, una cita nace como <strong>Agendado</strong> y, después de la atención, pasa a <strong>Realizado</strong>: en ese momento empieza a contar como monto por cobrar. El video <a href="https://www.youtube.com/watch?v=R_wjvddsbJM">El flujo de caja visto desde la plataforma</a> (en portugués) muestra lo que pasa en Finanzas.</p>
-<h2 id="después-de-crearlo">Después de crearlo</h2>
-<p>Abra el servicio en <strong>Servicios y Estados Registrados</strong> para cambiar el nombre o los intervalos, o para agregar y quitar estados. La carpeta del servicio en el almacenamiento no cambia.</p>
-<p>Siguiente paso: <a href="/products/beiwe/es/registrar-colaborador/">Cómo registrar a un colaborador</a> · Volver a <a href="/products/beiwe/es/primeros-pasos/">Primeros pasos</a></p>
+<p>Un ejemplo, para un paciente cuyo precio es R$ 200:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Estado</th><th>¿Estado final?</th><th>% del precio</th><th>En Finanzas</th></tr></thead><tbody><tr><td>Agendado</td><td>no</td><td>—</td><td>nada todavía</td></tr><tr><td>Realizado</td><td>sí</td><td>100</td><td>R$ 200</td></tr><tr><td>Inasistencia</td><td>sí</td><td>50</td><td>R$ 100</td></tr><tr><td>Cancelado</td><td>sí</td><td>0</td><td>R$ 0, saldado automáticamente</td></tr></tbody></table>
+<p>En la práctica, una cita nace <strong>Agendado</strong> y, después de la atención, pasa a <strong>Realizado</strong>: en ese momento empieza a contar como valor por cobrar. El video <a href="https://www.youtube.com/watch?v=R_wjvddsbJM">Flujo de caja visto desde la plataforma</a> (en portugués) muestra lo que pasa en Finanzas. Los acuerdos, descuentos y pagos de más están en <a href="/products/beiwe/es/estado-final-descuento-y-credito/">Estado final, descuentos y crédito del paciente</a>.</p>
+<h2 id="después-de-creado">Después de creado</h2>
+<p>Abra el servicio en <strong>Servicios y estados registrados</strong> para cambiar el nombre o los intervalos (después, <strong>Guardar servicio</strong>). Allí están también los estados, uno por fila: cambie <strong>Estado final</strong> (<em>Status final</em>) y <strong>% del precio</strong> (<em>% do preço</em>) y haga clic en <strong>💾 Guardar</strong> (<em>Salvar</em>) en la misma fila. Para incluir un estado, use <strong>Nuevo estado</strong> (<em>Novo status</em>) debajo de la lista; para quitarlo, 🗑️. La carpeta del servicio en el almacenamiento es fija.</p>
+<p>Cambiar el % de un estado <strong>no altera las citas ya cobradas</strong>: cada cita guarda el % que tenía cuando llegó al estado. El nuevo % vale para las citas que lleguen a ese estado después del cambio.</p>
+<p>Próximo paso: <a href="/products/beiwe/es/registrar-colaborador/">Cómo registrar un colaborador</a> · Volver a <a href="/products/beiwe/es/primeros-pasos/">Primeros pasos</a></p>
 <p>¿Dudas? Escríbanos a <a href="mailto:contato@kukaisolutions.com">contato@kukaisolutions.com</a>.</p> </article> </main> <button type="button" aria-label="back to top" class="fixed bottom-5 right-5 hidden rounded-full bg-black p-3 text-white shadow-md transition duration-150 ease-in-out hover:bg-orange dark:bg-orange dark:hover:bg-white dark:hover:text-black" id="btn-back-to-top"> <svg aria-hidden="true" class="h-4 w-4" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"> <path fill="currentColor" d="M34.9 289.5l-22.2-22.2c-9.4-9.4-9.4-24.6 0-33.9L207 39c9.4-9.4 24.6-9.4 33.9 0l194.3 194.3c9.4 9.4 9.4 24.6 0 33.9L413 289.4c-9.5 9.5-25 9.3-34.3-.4L264 168.6V456c0 13.3-10.7 24-24 24h-32c-13.3 0-24-10.7-24-24V168.6L69.2 289.1c-9.3 9.8-24.8 10-34.3.4z"></path> </svg> </button>   <footer class="p-6 text-center text-sm text-black dark:text-white border-t border-gray-200 dark:border-gray-800 mt-auto"> <p class="italic mb-2">We shall never allow ourselves to drift away intoxicated, in the world of shallow dreams.</p> <p>
 Copyright &copy; 2026 <span class="text-orange font-semibold">Kukai Solutions</span>.
 Todos los derechos reservados. </p> </footer>   </body> </html>

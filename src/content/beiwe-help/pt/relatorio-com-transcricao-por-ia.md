@@ -19,7 +19,7 @@ Com a transcrição por IA, o profissional **dita** o relatório em vez de digit
 
 1. Abra **Prontuários**, escolha o paciente e vá até **✍️ Criar documentos → Relatórios de Evolução**.
 2. Preencha as informações básicas do documento: serviço, estrutura do documento, colaborador e data. O vídeo [Como finalizar uma consulta e escrever um relatório](https://www.youtube.com/watch?v=Vo3AN5XL-dg) mostra essa parte.
-3. Em **🎙️🤖 Preenchimento por voz (IA)**, marque em **Campos a preencher** as seções que a IA deve preencher.
+3. Abra **🤖🎙️ Preenchimento de Novo registro por voz (IA)** e marque, em **Usar Transcrição de voz para preencher os seguintes campos**, as seções que a IA deve preencher.
 4. Grave o ditado com **🎙️ Gravar áudio** e pare com **⏹️ Parar**, ou envie um arquivo de áudio.
 5. Clique em **🧠 Transcrever e preencher** e aguarde alguns segundos.
 6. O texto bruto aparece na caixa **📝 Transcrição bruta do áudio**, e as seções marcadas são preenchidas.

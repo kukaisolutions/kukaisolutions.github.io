@@ -23,7 +23,7 @@ O cadastro reúne os dados do paciente, os seus **responsáveis** e o **preço**
    - Para cada um, marque o que se aplica:
      - **Contato de urgência**: é acionado em emergências;
      - **Receber comunicados de evolução e convites de agendamentos**: recebe por e-mail os relatórios e os convites das consultas;
-     - **Acesso ao prontuário**: pode entrar na Beiwe e ver o prontuário do paciente. Para isso, o responsável precisa já ter criado uma conta com esse e-mail. Esse acesso ocupa um **assento** do plano, e a tela mostra quanto será debitado.
+     - **Acesso ao prontuário**: pode entrar na Beiwe e ver o prontuário do paciente. Para isso, o responsável precisa já ter criado uma conta com esse e-mail. Esse acesso é **gratuito** para a clínica.
 4. Em **Valores cobrados**, informe para cada serviço o **Valor** e a **Data de vigência** (a partir de quando esse preço vale).
 5. Clique em **Cadastrar Paciente**.
 

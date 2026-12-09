@@ -41,6 +41,15 @@ That way, you can build the report bit by bit.
 
 If you make a mistake mid-dictation, you don't need to record again: correct yourself out loud and carry on. For example: "there were three sessions, **I mean**, four sessions" or "on Tuesday, **sorry**, on Wednesday". The AI uses only the corrected version in the sections and leaves the correction out. The **📝 Raw audio transcription** box still shows everything you said, correction included. Always check the result.
 
+## Privacy: what is sent to the AI
+
+Transcription uses OpenAI's services in two steps: first the **audio** becomes text; then that **text** is organised into the document's sections.
+
+- **Dictations are not used to train AI models.** OpenAI doesn't keep the audio; it may keep the text for up to 30 days, only for abuse monitoring.
+- Before the second step, Beiwe **replaces the names of the patient and the guardians** with tags (such as `[PACIENTE]`) and puts the names back when the text returns. That step therefore receives less personal data.
+- This is **minimisation, not anonymisation**: the audio in the first step contains everything that was said, names included; a name transcribed with a different spelling may not be replaced; and other details said aloud (CPF, address, school) are not replaced.
+- So **avoid dictating the full name, CPF, address or other details that identify the patient**. Say "the patient" or "the child" instead.
+
 ## Transcription or section text?
 
 The AI adjusts the text to fit it into the sections, so the section text may differ from the raw transcription. If the clinic prefers to keep the professional's own words, copy the passage from the **📝 Raw audio transcription** box and paste it into the section, editing as needed. The raw transcription can also contain mistakes: check names, dates and technical terms.

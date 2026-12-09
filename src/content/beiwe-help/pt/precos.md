@@ -6,7 +6,7 @@ group: account
 description: "Quanto custa a Beiwe: preço por assento, transcrição por IA, período de teste e como funciona o pagamento."
 ---
 
-*Valores em vigor em 24 de novembro de 2026.*
+*Valores em vigor em 9 de dezembro de 2026.*
 
 Na Beiwe, a clínica paga por **assento**: cada pessoa que usa a plataforma ocupa um assento, e o preço depende do perfil dela.
 
@@ -16,9 +16,9 @@ Na Beiwe, a clínica paga por **assento**: cada pessoa que usa a plataforma ocup
 |---|---|---|
 | **Administrador**: configura a clínica, cadastra a equipe e os pacientes, acessa o Financeiro | R$ 70,00 | R$ 80,00 |
 | **Colaborador**: terapeutas e demais profissionais que atendem e escrevem relatórios | R$ 20,00 | R$ 25,00 |
-| **Responsável com acesso ao prontuário**: paciente ou familiar que entra na Beiwe para ver o prontuário | R$ 3,00 | R$ 3,00 |
+| **Responsável com acesso ao prontuário**: paciente ou familiar que entra na Beiwe para ver o prontuário | **Gratuito** | **Gratuito** |
 
-Responsáveis que só recebem relatórios e convites por e-mail, sem entrar na Beiwe, **não ocupam assento**.
+O acesso de pacientes e responsáveis é **gratuito**, sem limite: a clínica pode liberar o prontuário a quantos quiser. Responsáveis que só recebem relatórios e convites por e-mail também não pagam nada.
 
 ### Exemplo
 
@@ -28,8 +28,8 @@ Uma clínica com 1 administrador, 3 colaboradores e 10 responsáveis com acesso 
 |---|---|---|
 | 1 administrador | R$ 70,00 | R$ 80,00 |
 | 3 colaboradores | R$ 60,00 | R$ 75,00 |
-| 10 responsáveis | R$ 30,00 | R$ 30,00 |
-| **Total** | **R$ 160,00** | **R$ 185,00** |
+| 10 responsáveis | Gratuito | Gratuito |
+| **Total** | **R$ 130,00** | **R$ 155,00** |
 
 ## Transcrição por IA
 

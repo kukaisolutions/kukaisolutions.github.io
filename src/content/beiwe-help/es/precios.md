@@ -6,7 +6,7 @@ group: account
 description: "Cuánto cuesta Beiwe: precio por asiento, transcripción por IA, período de prueba y cómo funciona el pago."
 ---
 
-*Valores vigentes al 24 de noviembre de 2026. Los montos están en reales brasileños (R$).*
+*Valores vigentes al 9 de diciembre de 2026. Los montos están en reales brasileños (R$).*
 
 En Beiwe, la clínica paga por **asiento**: cada persona que usa la plataforma ocupa un asiento, y el precio depende de su perfil.
 
@@ -16,9 +16,9 @@ En Beiwe, la clínica paga por **asiento**: cada persona que usa la plataforma o
 |---|---|---|
 | **Administrador**: configura la clínica, registra al equipo y a los pacientes, accede a Finanzas | R$ 70,00 | R$ 80,00 |
 | **Colaborador**: terapeutas y demás profesionales que atienden y escriben informes | R$ 20,00 | R$ 25,00 |
-| **Responsable con acceso al expediente**: paciente o familiar que entra en Beiwe para ver el expediente | R$ 3,00 | R$ 3,00 |
+| **Responsable con acceso al expediente**: paciente o familiar que entra en Beiwe para ver el expediente | **Gratis** | **Gratis** |
 
-Los responsables que solo reciben informes e invitaciones por correo, sin entrar en Beiwe, **no ocupan asiento**.
+El acceso de pacientes y responsables es **gratis**, sin límite: la clínica puede abrir el expediente a cuantos quiera. Los responsables que solo reciben informes e invitaciones por correo tampoco pagan nada.
 
 ### Ejemplo
 
@@ -28,8 +28,8 @@ Una clínica con 1 administrador, 3 colaboradores y 10 responsables con acceso a
 |---|---|---|
 | 1 administrador | R$ 70,00 | R$ 80,00 |
 | 3 colaboradores | R$ 60,00 | R$ 75,00 |
-| 10 responsables | R$ 30,00 | R$ 30,00 |
-| **Total** | **R$ 160,00** | **R$ 185,00** |
+| 10 responsables | Gratis | Gratis |
+| **Total** | **R$ 130,00** | **R$ 155,00** |
 
 ## Transcripción por IA
 

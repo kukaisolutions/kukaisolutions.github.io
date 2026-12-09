@@ -23,7 +23,7 @@ The registration brings together the patient's details, their **guardians** and 
    - For each one, tick what applies:
      - **Emergency contact** (*Contato de urgência*): called in emergencies;
      - **Receive progress updates and appointment invitations** (*Receber comunicados de evolução e convites de agendamentos*): receives the reports and the appointment invitations by email;
-     - **Access to the patient record** (*Acesso ao prontuário*): can sign in to Beiwe and see the patient's record. For this, the guardian must already have created an account with that email address. This access takes up one **seat** in the plan, and the screen shows how much will be debited.
+     - **Access to the patient record** (*Acesso ao prontuário*): can sign in to Beiwe and see the patient's record. For this, the guardian must already have created an account with that email address. This access is **free** for the clinic.
 4. Under **Prices charged** (*Valores cobrados*), enter the **Amount** (*Valor*) and the **Effective date** (*Data de vigência*, the date from which the price applies) for each service.
 5. Click **Register Patient**.
 

@@ -41,6 +41,15 @@ Assim, você monta o relatório aos poucos.
 
 Se errar no meio do ditado, não precisa gravar de novo: corrija em voz alta e continue. Por exemplo: "foram três sessões, **corrigindo**, quatro sessões" ou "na terça, **quer dizer**, na quarta". Também funcionam "aliás" e "não, na verdade". A IA usa só a versão corrigida nas seções e não menciona a correção. A caixa **📝 Transcrição bruta do áudio** continua mostrando tudo o que foi dito, com a correção. Confira sempre o resultado.
 
+## Privacidade: o que é enviado à IA
+
+A transcrição usa os serviços da OpenAI em duas etapas: primeiro o **áudio** vira texto; depois esse **texto** é organizado nas seções do documento.
+
+- **Os ditados não são usados para treinar modelos de IA.** A OpenAI não guarda o áudio; o texto pode ser guardado por ela por até 30 dias, só para monitoramento de abuso.
+- Antes da segunda etapa, a Beiwe **troca o nome do paciente e dos responsáveis** por marcadores (como `[PACIENTE]`) e devolve os nomes quando o texto volta. Assim, essa etapa recebe menos dados pessoais.
+- Isso é uma **minimização, não uma anonimização**: o áudio da primeira etapa contém tudo o que foi dito, inclusive os nomes; um nome transcrito com outra grafia pode não ser trocado; e outros dados ditos em voz alta (CPF, endereço, escola) não são trocados.
+- Por isso, **evite ditar o nome completo, o CPF, o endereço e outros dados que identifiquem o paciente**. Prefira "o paciente" ou "a criança".
+
 ## Transcrição ou texto das seções?
 
 A IA ajusta o texto para encaixá-lo nas seções, por isso o texto das seções pode ser diferente da transcrição bruta. Se a clínica preferir manter as palavras do profissional, copie o trecho da caixa **📝 Transcrição bruta do áudio** e cole-o na seção, editando o que precisar. A transcrição bruta também pode ter erros: confira nomes, datas e termos técnicos.

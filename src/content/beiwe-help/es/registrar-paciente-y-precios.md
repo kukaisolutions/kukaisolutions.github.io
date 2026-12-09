@@ -23,7 +23,7 @@ El registro reúne los datos del paciente, sus **responsables** y el **precio** 
    - Para cada uno, marque lo que corresponda:
      - **Contacto de urgencia** (*Contato de urgência*): se le llama en emergencias;
      - **Recibir comunicados de evolución e invitaciones a citas** (*Receber comunicados de evolução e convites de agendamentos*): recibe por correo los informes y las invitaciones a las citas;
-     - **Acceso al expediente** (*Acesso ao prontuário*): puede entrar en Beiwe y ver el expediente del paciente. Para eso, el responsable ya debe haber creado una cuenta con ese correo. Este acceso ocupa un **asiento** del plan, y la pantalla muestra cuánto se debitará.
+     - **Acceso al expediente** (*Acesso ao prontuário*): puede entrar en Beiwe y ver el expediente del paciente. Para eso, el responsable ya debe haber creado una cuenta con ese correo. Este acceso es **gratis** para la clínica.
 4. En **Valores cobrados** (*Valores cobrados*), indique para cada servicio el **Monto** (*Valor*) y la **Fecha de vigencia** (*Data de vigência*, desde cuándo vale ese precio).
 5. Haga clic en **Registrar Paciente**.
 

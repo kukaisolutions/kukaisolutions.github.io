@@ -41,6 +41,15 @@ Así, usted arma el informe de a poco.
 
 Si se equivoca en medio del dictado, no necesita grabar de nuevo: corríjase en voz alta y siga. Por ejemplo: "fueron tres sesiones, **mejor dicho**, cuatro sesiones" o "el martes, **quiero decir**, el miércoles". La IA usa solo la versión corregida en las secciones y no menciona la corrección. El cuadro **📝 Transcripción en bruto del audio** sigue mostrando todo lo que se dijo, con la corrección. Revise siempre el resultado.
 
+## Privacidad: qué se envía a la IA
+
+La transcripción usa los servicios de OpenAI en dos etapas: primero el **audio** se convierte en texto; después ese **texto** se organiza en las secciones del documento.
+
+- **Los dictados no se usan para entrenar modelos de IA.** OpenAI no guarda el audio; puede guardar el texto hasta 30 días, solo para monitoreo de abuso.
+- Antes de la segunda etapa, Beiwe **reemplaza el nombre del paciente y de los responsables** por marcadores (como `[PACIENTE]`) y devuelve los nombres cuando el texto regresa. Así, esa etapa recibe menos datos personales.
+- Esto es una **minimización, no una anonimización**: el audio de la primera etapa contiene todo lo que se dijo, incluidos los nombres; un nombre transcrito con otra grafía puede no reemplazarse; y otros datos dichos en voz alta (CPF, dirección, escuela) no se reemplazan.
+- Por eso, **evite dictar el nombre completo, el CPF, la dirección y otros datos que identifiquen al paciente**. Prefiera "el paciente" o "el niño".
+
 ## ¿Transcripción o texto de las secciones?
 
 La IA ajusta el texto para encajarlo en las secciones, por eso el texto de las secciones puede ser distinto de la transcripción en bruto. Si la clínica prefiere conservar las palabras del profesional, copie el fragmento del cuadro **📝 Transcripción en bruto del audio** y péguelo en la sección, editando lo que necesite. La transcripción en bruto también puede tener errores: revise nombres, fechas y términos técnicos.

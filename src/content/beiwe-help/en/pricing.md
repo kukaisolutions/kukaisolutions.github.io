@@ -6,7 +6,7 @@ group: account
 description: "What Beiwe costs: price per seat, AI transcription, the trial period and how payment works."
 ---
 
-*Prices in effect on November 24, 2026. Amounts are in Brazilian reais (R$).*
+*Prices in effect on December 9, 2026. Amounts are in Brazilian reais (R$).*
 
 With Beiwe, the clinic pays per **seat**: each person who uses the platform takes up one seat, and the price depends on their profile.
 
@@ -16,9 +16,9 @@ With Beiwe, the clinic pays per **seat**: each person who uses the platform take
 |---|---|---|
 | **Administrator**: sets up the clinic, registers the team and the patients, uses Finance | R$ 70.00 | R$ 80.00 |
 | **Collaborator**: therapists and other professionals who see patients and write reports | R$ 20.00 | R$ 25.00 |
-| **Guardian with access to the patient record**: a patient or family member who signs in to Beiwe to see the record | R$ 3.00 | R$ 3.00 |
+| **Guardian with access to the patient record**: a patient or family member who signs in to Beiwe to see the record | **Free** | **Free** |
 
-Guardians who only receive reports and invitations by email, without signing in to Beiwe, **don't take up a seat**.
+Access for patients and guardians is **free**, with no limit: the clinic can open the record to as many as it wants. Guardians who only receive reports and invitations by email don't pay anything either.
 
 ### Example
 
@@ -28,8 +28,8 @@ A clinic with 1 administrator, 3 collaborators and 10 guardians with access to t
 |---|---|---|
 | 1 administrator | R$ 70.00 | R$ 80.00 |
 | 3 collaborators | R$ 60.00 | R$ 75.00 |
-| 10 guardians | R$ 30.00 | R$ 30.00 |
-| **Total** | **R$ 160.00** | **R$ 185.00** |
+| 10 guardians | Free | Free |
+| **Total** | **R$ 130.00** | **R$ 155.00** |
 
 ## AI transcription
 

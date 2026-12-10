@@ -6,17 +6,17 @@ group: account
 description: "Quanto custa a Beiwe: preço por assento, transcrição por IA, período de teste e como funciona o pagamento."
 ---
 
-*Valores em vigor em 9 de dezembro de 2026.*
+*Valores em vigor em 10 de dezembro de 2026.*
 
 Na Beiwe, a clínica paga por **assento**: cada pessoa que usa a plataforma ocupa um assento, e o preço depende do perfil dela.
 
 ## Preço por assento, por mês
 
-| Perfil | Plano inicial | Plano normal |
-|---|---|---|
-| **Administrador**: configura a clínica, cadastra a equipe e os pacientes, acessa o Financeiro | R$ 70,00 | R$ 80,00 |
-| **Colaborador**: terapeutas e demais profissionais que atendem e escrevem relatórios | R$ 20,00 | R$ 25,00 |
-| **Responsável com acesso ao prontuário**: paciente ou familiar que entra na Beiwe para ver o prontuário | **Gratuito** | **Gratuito** |
+| Perfil | Plano normal |
+|---|---|
+| **Administrador**: configura a clínica, cadastra a equipe e os pacientes, acessa o Financeiro | R$ 49,90 |
+| **Colaborador**: terapeutas e demais profissionais que atendem e escrevem relatórios | R$ 16,90 |
+| **Responsável com acesso ao prontuário**: paciente ou familiar que entra na Beiwe para ver o prontuário | **Gratuito** |
 
 O acesso de pacientes e responsáveis é **gratuito**, sem limite: a clínica pode liberar o prontuário a quantos quiser. Responsáveis que só recebem relatórios e convites por e-mail também não pagam nada.
 
@@ -24,12 +24,12 @@ O acesso de pacientes e responsáveis é **gratuito**, sem limite: a clínica po
 
 Uma clínica com 1 administrador, 3 colaboradores e 10 responsáveis com acesso ao prontuário paga por mês:
 
-| | Plano inicial | Plano normal |
-|---|---|---|
-| 1 administrador | R$ 70,00 | R$ 80,00 |
-| 3 colaboradores | R$ 60,00 | R$ 75,00 |
-| 10 responsáveis | Gratuito | Gratuito |
-| **Total** | **R$ 130,00** | **R$ 155,00** |
+| | Plano normal |
+|---|---|
+| 1 administrador | R$ 49,90 |
+| 3 colaboradores | R$ 50,70 |
+| 10 responsáveis | Gratuito |
+| **Total** | **R$ 100,60** |
 
 ## Transcrição por IA
 
@@ -41,7 +41,7 @@ A transcrição por voz transforma o ditado do profissional em texto, já distri
 
 ## Período de teste
 
-A Beiwe pode ser experimentada **gratuitamente por 2 meses**, sem cobrança de assentos nem de transcrição.
+A Beiwe pode ser experimentada **gratuitamente por 1 mês**, sem cobrança de assentos nem de transcrição.
 
 ## Como funciona o pagamento
 

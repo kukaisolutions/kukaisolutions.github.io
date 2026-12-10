@@ -53,10 +53,10 @@ const aiUsageRows = [
 
 const money = (value: number) =>
   `R$ ${value.toFixed(2).replace('.', lang === 'en' ? '.' : ',')}`;
-const seatRows = (admin: number, collaborator: number, guardian: number) => [
+const seatRows = (admin: number, collaborator: number) => [
   [t('products.beiwe.pricing.userCost.admin'), money(admin)],
   [t('products.beiwe.pricing.userCost.collaborator'), money(collaborator)],
-  [t('products.beiwe.pricing.userCost.patient'), money(guardian)],
+  [t('products.beiwe.pricing.userCost.patient'), t('products.beiwe.pricing.free')],
 ];
 
 const pricingPlans = [
@@ -71,16 +71,9 @@ const pricingPlans = [
     ],
   },
   {
-    title: t('products.beiwe.pricing.starter.title'),
-    body: null,
-    userCost: seatRows(70, 20, 3),
-    aiUsage: aiUsageRows,
-    summaryRows: [],
-  },
-  {
     title: t('products.beiwe.pricing.regular.title'),
     body: null,
-    userCost: seatRows(80, 25, 3),
+    userCost: seatRows(49.9, 16.9),
     aiUsage: aiUsageRows,
     summaryRows: [],
   },

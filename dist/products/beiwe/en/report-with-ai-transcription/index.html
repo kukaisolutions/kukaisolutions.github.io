@@ -201,6 +201,14 @@ function handleCloseOnClick() {
 <p>That way, you can build the report bit by bit.</p>
 <h2 id="correcting-yourself-while-dictating">Correcting yourself while dictating</h2>
 <p>If you make a mistake mid-dictation, you don’t need to record again: correct yourself out loud and carry on. For example: “there were three sessions, <strong>I mean</strong>, four sessions” or “on Tuesday, <strong>sorry</strong>, on Wednesday”. The AI uses only the corrected version in the sections and leaves the correction out. The <strong>📝 Raw audio transcription</strong> box still shows everything you said, correction included. Always check the result.</p>
+<h2 id="privacy-what-is-sent-to-the-ai">Privacy: what is sent to the AI</h2>
+<p>Transcription uses OpenAI’s services in two steps: first the <strong>audio</strong> becomes text; then that <strong>text</strong> is organised into the document’s sections.</p>
+<ul>
+<li><strong>Dictations are not used to train AI models.</strong> OpenAI doesn’t keep the audio; it may keep the text for up to 30 days, only for abuse monitoring.</li>
+<li>Before the second step, Beiwe <strong>replaces the names of the patient and the guardians</strong> with tags (such as <code>[PACIENTE]</code>) and puts the names back when the text returns. That step therefore receives less personal data.</li>
+<li>This is <strong>minimisation, not anonymisation</strong>: the audio in the first step contains everything that was said, names included; a name transcribed with a different spelling may not be replaced; and other details said aloud (CPF, address, school) are not replaced.</li>
+<li>So <strong>avoid dictating the full name, CPF, address or other details that identify the patient</strong>. Say “the patient” or “the child” instead.</li>
+</ul>
 <h2 id="transcription-or-section-text">Transcription or section text?</h2>
 <p>The AI adjusts the text to fit it into the sections, so the section text may differ from the raw transcription. If the clinic prefers to keep the professional’s own words, copy the passage from the <strong>📝 Raw audio transcription</strong> box and paste it into the section, editing as needed. The raw transcription can also contain mistakes: check names, dates and technical terms.</p>
 <h2 id="accepted-audio">Accepted audio</h2>

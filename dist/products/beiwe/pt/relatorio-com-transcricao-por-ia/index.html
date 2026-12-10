@@ -201,6 +201,14 @@ function handleCloseOnClick() {
 <p>Assim, você monta o relatório aos poucos.</p>
 <h2 id="corrigir-enquanto-dita">Corrigir enquanto dita</h2>
 <p>Se errar no meio do ditado, não precisa gravar de novo: corrija em voz alta e continue. Por exemplo: “foram três sessões, <strong>corrigindo</strong>, quatro sessões” ou “na terça, <strong>quer dizer</strong>, na quarta”. Também funcionam “aliás” e “não, na verdade”. A IA usa só a versão corrigida nas seções e não menciona a correção. A caixa <strong>📝 Transcrição bruta do áudio</strong> continua mostrando tudo o que foi dito, com a correção. Confira sempre o resultado.</p>
+<h2 id="privacidade-o-que-é-enviado-à-ia">Privacidade: o que é enviado à IA</h2>
+<p>A transcrição usa os serviços da OpenAI em duas etapas: primeiro o <strong>áudio</strong> vira texto; depois esse <strong>texto</strong> é organizado nas seções do documento.</p>
+<ul>
+<li><strong>Os ditados não são usados para treinar modelos de IA.</strong> A OpenAI não guarda o áudio; o texto pode ser guardado por ela por até 30 dias, só para monitoramento de abuso.</li>
+<li>Antes da segunda etapa, a Beiwe <strong>troca o nome do paciente e dos responsáveis</strong> por marcadores (como <code>[PACIENTE]</code>) e devolve os nomes quando o texto volta. Assim, essa etapa recebe menos dados pessoais.</li>
+<li>Isso é uma <strong>minimização, não uma anonimização</strong>: o áudio da primeira etapa contém tudo o que foi dito, inclusive os nomes; um nome transcrito com outra grafia pode não ser trocado; e outros dados ditos em voz alta (CPF, endereço, escola) não são trocados.</li>
+<li>Por isso, <strong>evite ditar o nome completo, o CPF, o endereço e outros dados que identifiquem o paciente</strong>. Prefira “o paciente” ou “a criança”.</li>
+</ul>
 <h2 id="transcrição-ou-texto-das-seções">Transcrição ou texto das seções?</h2>
 <p>A IA ajusta o texto para encaixá-lo nas seções, por isso o texto das seções pode ser diferente da transcrição bruta. Se a clínica preferir manter as palavras do profissional, copie o trecho da caixa <strong>📝 Transcrição bruta do áudio</strong> e cole-o na seção, editando o que precisar. A transcrição bruta também pode ter erros: confira nomes, datas e termos técnicos.</p>
 <h2 id="áudios-aceitos">Áudios aceitos</h2>

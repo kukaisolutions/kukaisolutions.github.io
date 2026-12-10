@@ -36,7 +36,7 @@ Una clínica con 1 administrador, 3 colaboradores y 10 responsables con acceso a
 La transcripción por voz convierte el dictado del profesional en texto, ya distribuido en las secciones del informe. Vea [Cómo hacer informes con transcripción de voz por IA](/products/beiwe/es/informe-con-transcripcion-por-ia/).
 
 - **120 minutos por mes incluidos** para la clínica, sin costo adicional.
-- Por encima de eso: **R$ 0,08 por minuto**, cobrado por el tiempo exacto usado (2,4 minutos cuestan 2,4 minutos, sin redondear hacia arriba).
+- Por encima de eso: **R$ 0,06 por minuto**, cobrado por el tiempo exacto usado (2,4 minutos cuestan 2,4 minutos, sin redondear hacia arriba).
 - El uso está limitado a **240 minutos por mes** por clínica. En Configuración, el administrador elige el límite de la clínica, entre 120 y 240 minutos.
 
 ## Período de prueba

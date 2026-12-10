@@ -36,7 +36,7 @@ A clinic with 1 administrator, 3 collaborators and 10 guardians with access to t
 Voice transcription turns the professional's dictation into text, already split into the report's sections. See [How to write reports with AI voice transcription](/products/beiwe/en/report-with-ai-transcription/).
 
 - **120 minutes per month included** for the clinic, at no extra cost.
-- Beyond that: **R$ 0.08 per minute**, charged for the exact time used (2.4 minutes cost 2.4 minutes, with no rounding up).
+- Beyond that: **R$ 0.06 per minute**, charged for the exact time used (2.4 minutes cost 2.4 minutes, with no rounding up).
 - Usage is capped at **240 minutes per month** per clinic. In Settings, the administrator chooses the clinic's cap, between 120 and 240 minutes.
 
 ## Trial period

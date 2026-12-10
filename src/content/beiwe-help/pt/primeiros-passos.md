@@ -7,7 +7,7 @@ group: setup
 
 Este guia mostra o que configurar antes de começar a usar a Beiwe no dia a dia da clínica. A configuração é feita por um **administrador**, e cada passo leva poucos minutos.
 
-🎬 Comece pelo vídeo [Apresentação da Beiwe: os fios condutores da plataforma](https://www.youtube.com/watch?v=hTIwWpbMZ7w). Ele mostra como as peças se encaixam.
+🎬 Comece pelo vídeo [Apresentação da Beiwe: os fios condutores da plataforma](https://www.youtube.com/watch?v=EGmpIjmh1Hw). Ele mostra como as peças se encaixam.
 
 ## Como as peças se encaixam
 
@@ -36,7 +36,7 @@ Depois, a equipe já pode escrever os relatórios nos prontuários, inclusive di
 
 Quando a conta da clínica é criada, o administrador aparece como colaborador com o nome provisório "ADMIN". No primeiro acesso, a página **Início** mostra um aviso com o link para completar o seu nome, cargo e demais dados em **Cadastro → Colaboradores**.
 
-🎬 Vídeo: [Primeiro acesso e cadastro de administradores](https://www.youtube.com/watch?v=dHRN0TTfIHQ)
+🎬 Vídeo: [Primeiro acesso e cadastro de administradores](https://www.youtube.com/watch?v=qSQYy8WGFfI)
 
 ## A página Início avisa o que falta
 
@@ -49,7 +49,7 @@ Não impedem o uso da Beiwe, mas deixam tudo com a cara da clínica:
 - **Nome de exibição** (Parametrização → Informações da Empresa): o nome que aparece no topo das páginas.
 - **Logo da empresa** (Parametrização → Logo da Empresa): aparece no menu e nos documentos, faturas e relatórios. Formatos JPG ou PNG.
 - **Dados bancários e Pix** (Parametrização → Informações da Empresa): usados nas faturas e boletos do Financeiro.
-- **Pastas de armazenamento de documentos** (Parametrização): onde ficam os arquivos enviados em "Upload de Novas Informações" nos prontuários, e com quem cada pasta é compartilhada.
+- **Pastas de armazenamento de documentos** (Parametrização): onde ficam os arquivos enviados em "Upload de Novas Informações" nos prontuários, e com quem cada pasta é compartilhada. 🎬 Vídeo: [Como criar pastas compartilhadas com colaboradores e/ou pacientes](https://www.youtube.com/watch?v=6qbVtDDDqx4)
 - **Acessos** (Parametrização → Acessos): mostra o que cada perfil (administrador, colaborador, paciente/responsável) vê na Beiwe. Acessos extras a um colaborador são liberados em Cadastro → Colaboradores → Editar Colaborador.
 
 ## Todos os vídeos

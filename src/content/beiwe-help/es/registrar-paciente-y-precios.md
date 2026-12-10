@@ -7,7 +7,7 @@ group: setup
 
 El registro reúne los datos del paciente, sus **responsables** y el **precio** de cada servicio. Registre antes los servicios (vea [Cómo registrar un servicio y sus estados](/products/beiwe/es/registrar-servicio-y-estados/)), porque los precios se definen por servicio.
 
-🎬 Video: [Cómo agregar pacientes y configurar precios](https://www.youtube.com/watch?v=Zc8wkCIsI2I) (en portugués)
+🎬 Video: [Cómo agregar pacientes, responsables y configurar precios](https://www.youtube.com/watch?v=7MpmiEWU9iU) (en portugués)
 
 ## Paso a paso
 
@@ -28,6 +28,8 @@ El registro reúne los datos del paciente, sus **responsables** y el **precio** 
 5. Haga clic en **Registrar Paciente**.
 
 ## Ajustar los precios después
+
+🎬 Video: [Cómo actualizar los precios de los servicios](https://www.youtube.com/watch?v=p6rNTz2ebWM) (en portugués)
 
 Los precios están en **Finanzas**, en **🪙 Valores practicados** (*Valores Praticados*) → **Registro y ajuste de valores cobrados** (*Cadastro e Ajuste de Valores Cobrados*):
 

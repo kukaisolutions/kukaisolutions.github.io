@@ -49,7 +49,7 @@ Changes take effect within a minute. The full table of what each profile sees is
 
 Under **Edit Collaborator**, choose the person to change their name, phone, council, signature and certifications. This is also where the administrator completes their own profile on the first sign-in, replacing the temporary name "ADMIN" with their own name.
 
-🎬 Video: [First sign-in and registering administrators](https://www.youtube.com/watch?v=dHRN0TTfIHQ) (in Portuguese)
+🎬 Video: [First sign-in and registering administrators](https://www.youtube.com/watch?v=qSQYy8WGFfI) (in Portuguese)
 
 Next step: [How to register a patient and their prices](/products/beiwe/en/add-patient-and-prices/) · Back to [Getting started](/products/beiwe/en/getting-started/)
 

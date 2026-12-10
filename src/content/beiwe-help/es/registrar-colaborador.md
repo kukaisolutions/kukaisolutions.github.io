@@ -49,7 +49,7 @@ Los cambios se aplican en menos de un minuto. La tabla completa de lo que ve cad
 
 En **Editar Colaborador**, elija a la persona para cambiar el nombre, el teléfono, el consejo, la firma y las certificaciones. Aquí también el administrador completa su propio registro en el primer acceso, cambiando el nombre provisional "ADMIN" por su nombre.
 
-🎬 Video: [Primer acceso y registro de administradores](https://www.youtube.com/watch?v=dHRN0TTfIHQ) (en portugués)
+🎬 Video: [Primer acceso y registro de administradores](https://www.youtube.com/watch?v=qSQYy8WGFfI) (en portugués)
 
 Siguiente paso: [Cómo registrar a un paciente y sus precios](/products/beiwe/es/registrar-paciente-y-precios/) · Volver a [Primeros pasos](/products/beiwe/es/primeros-pasos/)
 

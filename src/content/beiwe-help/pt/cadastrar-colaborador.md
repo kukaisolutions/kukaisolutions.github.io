@@ -49,7 +49,7 @@ As mudanças valem em até um minuto. A tabela completa do que cada perfil vê e
 
 Em **Editar Colaborador**, escolha a pessoa para mudar nome, telefone, conselho, assinatura e certificações. É também aqui que o administrador completa o próprio cadastro no primeiro acesso, trocando o nome provisório "ADMIN" pelo seu nome.
 
-🎬 Vídeo: [Primeiro acesso e cadastro de administradores](https://www.youtube.com/watch?v=dHRN0TTfIHQ)
+🎬 Vídeo: [Primeiro acesso e cadastro de administradores](https://www.youtube.com/watch?v=qSQYy8WGFfI)
 
 Próximo passo: [Como cadastrar um paciente e os preços](/products/beiwe/pt/cadastrar-paciente-e-precos/) · Voltar para [Primeiros passos](/products/beiwe/pt/primeiros-passos/)
 

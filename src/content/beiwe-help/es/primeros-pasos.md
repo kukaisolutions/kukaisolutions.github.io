@@ -7,7 +7,7 @@ group: setup
 
 Esta guía muestra qué configurar antes de empezar a usar Beiwe en el día a día de la clínica. La configuración la hace un **administrador**, y cada paso lleva pocos minutos.
 
-🎬 Empiece por el video [Presentación de Beiwe: los hilos conductores de la plataforma](https://www.youtube.com/watch?v=hTIwWpbMZ7w) (en portugués). Muestra cómo encajan las piezas.
+🎬 Empiece por el video [Presentación de Beiwe: los hilos conductores de la plataforma](https://www.youtube.com/watch?v=EGmpIjmh1Hw) (en portugués). Muestra cómo encajan las piezas.
 
 Algunas pantallas de Beiwe todavía están solo en portugués. Cuando un texto de la pantalla está en portugués, esta guía lo muestra entre paréntesis, así: **Nombre del servicio** (*Nome do Serviço*).
 
@@ -38,7 +38,7 @@ Después, el equipo ya puede escribir los informes en los expedientes, e incluso
 
 Cuando se crea la cuenta de la clínica, el administrador aparece como colaborador con el nombre provisional "ADMIN". En el primer acceso, la página **Inicio** muestra un aviso con el enlace para completar su nombre, cargo y demás datos en **Registro → Colaboradores**.
 
-🎬 Video: [Primer acceso y registro de administradores](https://www.youtube.com/watch?v=dHRN0TTfIHQ) (en portugués)
+🎬 Video: [Primer acceso y registro de administradores](https://www.youtube.com/watch?v=qSQYy8WGFfI) (en portugués)
 
 ## La página Inicio avisa lo que falta
 
@@ -51,7 +51,7 @@ No impiden usar Beiwe, pero dejan todo con la identidad de la clínica:
 - **Nombre de visualización** (*Nome de Exibição na Beiwe*, en Configuración → Información de la Empresa): el nombre que aparece en la parte superior de las páginas.
 - **Logo de la empresa** (Configuración → Logo de la Empresa): aparece en el menú y en los documentos, facturas e informes. Formatos JPG o PNG.
 - **Datos bancarios y Pix** (*Dados Bancários*, en Configuración → Información de la Empresa): se usan en las facturas y boletos de Finanzas.
-- **Carpetas de almacenamiento de documentos** (*Pastas de armazenamento de documentos*, en Configuración): dónde quedan los archivos enviados en "Cargar Nuevos Archivos" (*Upload de Novas Informações*) en los expedientes, y con quién se comparte cada carpeta.
+- **Carpetas de almacenamiento de documentos** (*Pastas de armazenamento de documentos*, en Configuración): dónde quedan los archivos enviados en "Cargar Nuevos Archivos" (*Upload de Novas Informações*) en los expedientes, y con quién se comparte cada carpeta. 🎬 Video: [Cómo crear carpetas compartidas con colaboradores y/o pacientes](https://www.youtube.com/watch?v=6qbVtDDDqx4) (en portugués)
 - **Accesos** (*Acessos*, en Configuración): muestra qué ve cada perfil (administrador, colaborador, paciente/responsable) en Beiwe. Los accesos adicionales de un colaborador se otorgan en Registro → Colaboradores → Editar Colaborador.
 
 ## Todos los videos

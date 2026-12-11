@@ -7,7 +7,7 @@ group: setup
 
 **Services** are what the clinic offers: Occupational Therapy, Speech Therapy, Psychotherapy, Assessment. Each service has **statuses**, which tell you where each appointment stands: scheduled, completed, cancelled, no-show. The schedule and the finances depend on the services.
 
-🎬 Video: [How to set up services](https://www.youtube.com/watch?v=LpNsFz1vfvo) (in Portuguese)
+🎬 Video: [How to set up services](https://www.youtube.com/watch?v=xIgpcRgh0qw) (in Portuguese)
 
 ## Step by step
 

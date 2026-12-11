@@ -7,7 +7,7 @@ group: setup
 
 Los **servicios** son lo que ofrece la clínica: Terapia Ocupacional, Fonoaudiología, Psicoterapia, Evaluación. Cada servicio tiene **estados**, que indican en qué situación está cada cita: agendada, realizada, cancelada, inasistencia. La agenda y las finanzas dependen de los servicios.
 
-🎬 Video: [Cómo configurar servicios](https://www.youtube.com/watch?v=LpNsFz1vfvo) (en portugués)
+🎬 Video: [Cómo configurar servicios](https://www.youtube.com/watch?v=xIgpcRgh0qw) (en portugués)
 
 ## Paso a paso
 

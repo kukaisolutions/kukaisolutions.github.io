@@ -6,42 +6,42 @@ group: account
 description: "What Beiwe costs: price per seat, AI transcription, the trial period and how payment works."
 ---
 
-*Prices in effect on November 24, 2026. Amounts are in Brazilian reais (R$).*
+*Prices in effect on December 10, 2026. Amounts are in Brazilian reais (R$).*
 
 With Beiwe, the clinic pays per **seat**: each person who uses the platform takes up one seat, and the price depends on their profile.
 
 ## Price per seat, per month
 
-| Profile | Starter plan | Regular plan |
-|---|---|---|
-| **Administrator**: sets up the clinic, registers the team and the patients, uses Finance | R$ 70.00 | R$ 80.00 |
-| **Collaborator**: therapists and other professionals who see patients and write reports | R$ 20.00 | R$ 25.00 |
-| **Guardian with access to the patient record**: a patient or family member who signs in to Beiwe to see the record | R$ 3.00 | R$ 3.00 |
+| Profile | Regular plan |
+|---|---|
+| **Administrator**: sets up the clinic, registers the team and the patients, uses Finance | R$ 49.90 |
+| **Collaborator**: therapists and other professionals who see patients and write reports | R$ 16.90 |
+| **Guardian with access to the patient record**: a patient or family member who signs in to Beiwe to see the record | **Free** |
 
-Guardians who only receive reports and invitations by email, without signing in to Beiwe, **don't take up a seat**.
+Access for patients and guardians is **free**, with no limit: the clinic can open the record to as many as it wants. Guardians who only receive reports and invitations by email don't pay anything either.
 
 ### Example
 
 A clinic with 1 administrator, 3 collaborators and 10 guardians with access to the patient record pays, per month:
 
-| | Starter plan | Regular plan |
-|---|---|---|
-| 1 administrator | R$ 70.00 | R$ 80.00 |
-| 3 collaborators | R$ 60.00 | R$ 75.00 |
-| 10 guardians | R$ 30.00 | R$ 30.00 |
-| **Total** | **R$ 160.00** | **R$ 185.00** |
+| | Regular plan |
+|---|---|
+| 1 administrator | R$ 49.90 |
+| 3 collaborators | R$ 50.70 |
+| 10 guardians | Free |
+| **Total** | **R$ 100.60** |
 
 ## AI transcription
 
 Voice transcription turns the professional's dictation into text, already split into the report's sections. See [How to write reports with AI voice transcription](/products/beiwe/en/report-with-ai-transcription/).
 
 - **120 minutes per month included** for the clinic, at no extra cost.
-- Beyond that: **R$ 0.08 per minute**, charged for the exact time used (2.4 minutes cost 2.4 minutes, with no rounding up).
+- Beyond that: **R$ 0.06 per minute**, charged for the exact time used (2.4 minutes cost 2.4 minutes, with no rounding up).
 - Usage is capped at **240 minutes per month** per clinic. In Settings, the administrator chooses the clinic's cap, between 120 and 240 minutes.
 
 ## Trial period
 
-You can try Beiwe **free for 2 months**, with no charge for seats or transcription.
+You can try Beiwe **free for 1 month**, with no charge for seats or transcription.
 
 ## How payment works
 

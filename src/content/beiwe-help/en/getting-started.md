@@ -7,7 +7,7 @@ group: setup
 
 This guide shows what to set up before you start using Beiwe in your clinic's day-to-day work. Setup is done by an **administrator**, and each step takes a few minutes.
 
-🎬 Start with the video [Introducing Beiwe: the platform's guiding threads](https://www.youtube.com/watch?v=hTIwWpbMZ7w) (in Portuguese). It shows how the pieces fit together.
+🎬 Start with the video [Introducing Beiwe: the platform's guiding threads](https://www.youtube.com/watch?v=EGmpIjmh1Hw) (in Portuguese). It shows how the pieces fit together.
 
 Some Beiwe screens are still only in Portuguese. When a label on screen is in Portuguese, this guide shows it in brackets, like this: **Service name** (*Nome do Serviço*).
 
@@ -38,7 +38,7 @@ After that, the team can write reports in the patient records, and can even dict
 
 When the clinic's account is created, the administrator appears as a collaborator with the temporary name "ADMIN". On the first sign-in, the **Home** page shows a notice with a link to complete your name, role and other details in **Registration → Collaborators**.
 
-🎬 Video: [First sign-in and registering administrators](https://www.youtube.com/watch?v=dHRN0TTfIHQ) (in Portuguese)
+🎬 Video: [First sign-in and registering administrators](https://www.youtube.com/watch?v=qSQYy8WGFfI) (in Portuguese)
 
 ## The Home page tells you what is missing
 
@@ -51,7 +51,7 @@ They don't stop you from using Beiwe, but they make it look like your clinic:
 - **Display name** (*Nome de Exibição na Beiwe*, in Settings → Company Information): the name shown at the top of the pages.
 - **Company logo** (Settings → Company Logo): shown in the menu and on documents, invoices and reports. JPG or PNG.
 - **Bank details and Pix** (*Dados Bancários*, in Settings → Company Information): used on the invoices and payment slips in Finance.
-- **Document storage folders** (*Pastas de armazenamento de documentos*, in Settings): where the files sent through "Upload New Files" (*Upload de Novas Informações*) in the patient records are kept, and who each folder is shared with.
+- **Document storage folders** (*Pastas de armazenamento de documentos*, in Settings): where the files sent through "Upload New Files" (*Upload de Novas Informações*) in the patient records are kept, and who each folder is shared with. 🎬 Video: [How to create folders shared with collaborators and/or patients](https://www.youtube.com/watch?v=6qbVtDDDqx4) (in Portuguese)
 - **Access** (*Acessos*, in Settings): shows what each profile (administrator, collaborator, patient/guardian) sees in Beiwe. Extra access for a collaborator is granted in Registration → Collaborators → Edit Collaborator.
 
 ## All the videos

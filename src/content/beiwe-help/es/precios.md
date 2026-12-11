@@ -6,42 +6,42 @@ group: account
 description: "Cuánto cuesta Beiwe: precio por asiento, transcripción por IA, período de prueba y cómo funciona el pago."
 ---
 
-*Valores vigentes al 24 de noviembre de 2026. Los montos están en reales brasileños (R$).*
+*Valores vigentes al 10 de diciembre de 2026. Los montos están en reales brasileños (R$).*
 
 En Beiwe, la clínica paga por **asiento**: cada persona que usa la plataforma ocupa un asiento, y el precio depende de su perfil.
 
 ## Precio por asiento, por mes
 
-| Perfil | Plan inicial | Plan normal |
-|---|---|---|
-| **Administrador**: configura la clínica, registra al equipo y a los pacientes, accede a Finanzas | R$ 70,00 | R$ 80,00 |
-| **Colaborador**: terapeutas y demás profesionales que atienden y escriben informes | R$ 20,00 | R$ 25,00 |
-| **Responsable con acceso al expediente**: paciente o familiar que entra en Beiwe para ver el expediente | R$ 3,00 | R$ 3,00 |
+| Perfil | Plan normal |
+|---|---|
+| **Administrador**: configura la clínica, registra al equipo y a los pacientes, accede a Finanzas | R$ 49,90 |
+| **Colaborador**: terapeutas y demás profesionales que atienden y escriben informes | R$ 16,90 |
+| **Responsable con acceso al expediente**: paciente o familiar que entra en Beiwe para ver el expediente | **Gratis** |
 
-Los responsables que solo reciben informes e invitaciones por correo, sin entrar en Beiwe, **no ocupan asiento**.
+El acceso de pacientes y responsables es **gratis**, sin límite: la clínica puede abrir el expediente a cuantos quiera. Los responsables que solo reciben informes e invitaciones por correo tampoco pagan nada.
 
 ### Ejemplo
 
 Una clínica con 1 administrador, 3 colaboradores y 10 responsables con acceso al expediente paga por mes:
 
-| | Plan inicial | Plan normal |
-|---|---|---|
-| 1 administrador | R$ 70,00 | R$ 80,00 |
-| 3 colaboradores | R$ 60,00 | R$ 75,00 |
-| 10 responsables | R$ 30,00 | R$ 30,00 |
-| **Total** | **R$ 160,00** | **R$ 185,00** |
+| | Plan normal |
+|---|---|
+| 1 administrador | R$ 49,90 |
+| 3 colaboradores | R$ 50,70 |
+| 10 responsables | Gratis |
+| **Total** | **R$ 100,60** |
 
 ## Transcripción por IA
 
 La transcripción por voz convierte el dictado del profesional en texto, ya distribuido en las secciones del informe. Vea [Cómo hacer informes con transcripción de voz por IA](/products/beiwe/es/informe-con-transcripcion-por-ia/).
 
 - **120 minutos por mes incluidos** para la clínica, sin costo adicional.
-- Por encima de eso: **R$ 0,08 por minuto**, cobrado por el tiempo exacto usado (2,4 minutos cuestan 2,4 minutos, sin redondear hacia arriba).
+- Por encima de eso: **R$ 0,06 por minuto**, cobrado por el tiempo exacto usado (2,4 minutos cuestan 2,4 minutos, sin redondear hacia arriba).
 - El uso está limitado a **240 minutos por mes** por clínica. En Configuración, el administrador elige el límite de la clínica, entre 120 y 240 minutos.
 
 ## Período de prueba
 
-Beiwe se puede probar **gratis durante 2 meses**, sin cobro de asientos ni de transcripción.
+Beiwe se puede probar **gratis durante 1 mes**, sin cobro de asientos ni de transcripción.
 
 ## Cómo funciona el pago
 

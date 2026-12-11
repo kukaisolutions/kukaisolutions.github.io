@@ -7,7 +7,7 @@ group: setup
 
 El registro reúne los datos del paciente, sus **responsables** y el **precio** de cada servicio. Registre antes los servicios (vea [Cómo registrar un servicio y sus estados](/products/beiwe/es/registrar-servicio-y-estados/)), porque los precios se definen por servicio.
 
-🎬 Video: [Cómo agregar pacientes y configurar precios](https://www.youtube.com/watch?v=Zc8wkCIsI2I) (en portugués)
+🎬 Video: [Cómo agregar pacientes, responsables y configurar precios](https://www.youtube.com/watch?v=7MpmiEWU9iU) (en portugués)
 
 ## Paso a paso
 
@@ -23,11 +23,13 @@ El registro reúne los datos del paciente, sus **responsables** y el **precio** 
    - Para cada uno, marque lo que corresponda:
      - **Contacto de urgencia** (*Contato de urgência*): se le llama en emergencias;
      - **Recibir comunicados de evolución e invitaciones a citas** (*Receber comunicados de evolução e convites de agendamentos*): recibe por correo los informes y las invitaciones a las citas;
-     - **Acceso al expediente** (*Acesso ao prontuário*): puede entrar en Beiwe y ver el expediente del paciente. Para eso, el responsable ya debe haber creado una cuenta con ese correo. Este acceso ocupa un **asiento** del plan, y la pantalla muestra cuánto se debitará.
+     - **Acceso al expediente** (*Acesso ao prontuário*): puede entrar en Beiwe y ver el expediente del paciente. Para eso, el responsable ya debe haber creado una cuenta con ese correo. Este acceso es **gratis** para la clínica.
 4. En **Valores cobrados** (*Valores cobrados*), indique para cada servicio el **Monto** (*Valor*) y la **Fecha de vigencia** (*Data de vigência*, desde cuándo vale ese precio).
 5. Haga clic en **Registrar Paciente**.
 
 ## Ajustar los precios después
+
+🎬 Video: [Cómo actualizar los precios de los servicios](https://www.youtube.com/watch?v=p6rNTz2ebWM) (en portugués)
 
 Los precios están en **Finanzas**, en **🪙 Valores practicados** (*Valores Praticados*) → **Registro y ajuste de valores cobrados** (*Cadastro e Ajuste de Valores Cobrados*):
 

@@ -7,7 +7,7 @@ group: setup
 
 The registration brings together the patient's details, their **guardians** and the **price** of each service. Add the services first (see [How to add a service and its statuses](/products/beiwe/en/add-service-and-statuses/)), because prices are set per service.
 
-🎬 Video: [How to add patients and set up prices](https://www.youtube.com/watch?v=Zc8wkCIsI2I) (in Portuguese)
+🎬 Video: [How to add patients, guardians and set up prices](https://www.youtube.com/watch?v=7MpmiEWU9iU) (in Portuguese)
 
 ## Step by step
 
@@ -23,11 +23,13 @@ The registration brings together the patient's details, their **guardians** and 
    - For each one, tick what applies:
      - **Emergency contact** (*Contato de urgência*): called in emergencies;
      - **Receive progress updates and appointment invitations** (*Receber comunicados de evolução e convites de agendamentos*): receives the reports and the appointment invitations by email;
-     - **Access to the patient record** (*Acesso ao prontuário*): can sign in to Beiwe and see the patient's record. For this, the guardian must already have created an account with that email address. This access takes up one **seat** in the plan, and the screen shows how much will be debited.
+     - **Access to the patient record** (*Acesso ao prontuário*): can sign in to Beiwe and see the patient's record. For this, the guardian must already have created an account with that email address. This access is **free** for the clinic.
 4. Under **Prices charged** (*Valores cobrados*), enter the **Amount** (*Valor*) and the **Effective date** (*Data de vigência*, the date from which the price applies) for each service.
 5. Click **Register Patient**.
 
 ## Adjusting prices later
+
+🎬 Video: [How to update service prices](https://www.youtube.com/watch?v=p6rNTz2ebWM) (in Portuguese)
 
 Prices are kept in **Finance**, under **🪙 Prices charged** (*Valores Praticados*) → **Register and adjust prices** (*Cadastro e Ajuste de Valores Cobrados*):
 

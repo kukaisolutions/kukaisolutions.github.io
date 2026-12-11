@@ -7,7 +7,7 @@ group: setup
 
 O cadastro reúne os dados do paciente, os seus **responsáveis** e o **preço** de cada serviço. Cadastre os serviços antes (veja [Como cadastrar um serviço e os seus status](/products/beiwe/pt/cadastrar-servico-e-status/)), porque os preços são definidos por serviço.
 
-🎬 Vídeo: [Como adicionar pacientes e parametrizar preços](https://www.youtube.com/watch?v=Zc8wkCIsI2I)
+🎬 Vídeo: [Como adicionar pacientes, responsáveis e parametrizar preços](https://www.youtube.com/watch?v=7MpmiEWU9iU)
 
 ## Passo a passo
 
@@ -23,11 +23,13 @@ O cadastro reúne os dados do paciente, os seus **responsáveis** e o **preço**
    - Para cada um, marque o que se aplica:
      - **Contato de urgência**: é acionado em emergências;
      - **Receber comunicados de evolução e convites de agendamentos**: recebe por e-mail os relatórios e os convites das consultas;
-     - **Acesso ao prontuário**: pode entrar na Beiwe e ver o prontuário do paciente. Para isso, o responsável precisa já ter criado uma conta com esse e-mail. Esse acesso ocupa um **assento** do plano, e a tela mostra quanto será debitado.
+     - **Acesso ao prontuário**: pode entrar na Beiwe e ver o prontuário do paciente. Para isso, o responsável precisa já ter criado uma conta com esse e-mail. Esse acesso é **gratuito** para a clínica.
 4. Em **Valores cobrados**, informe para cada serviço o **Valor** e a **Data de vigência** (a partir de quando esse preço vale).
 5. Clique em **Cadastrar Paciente**.
 
 ## Ajustar os preços depois
+
+🎬 Vídeo: [Como fazer update nos preços de serviços](https://www.youtube.com/watch?v=p6rNTz2ebWM)
 
 Os preços ficam no **Financeiro**, em **🪙 Valores Praticados → Cadastro e Ajuste de Valores Cobrados**:
 

@@ -33,7 +33,7 @@ Para marcar uma série de consultas de uma vez, abra **🔁 Agendar consultas pe
 
 ## Convite do Google Agenda
 
-- **Enviar convite do Google Agenda ao colaborador**: manda um convite de calendário ao e-mail do colaborador.
+- **Enviar convite para o colaborador adicionar o evento ao próprio calendário**: o Google Agenda manda um convite ao e-mail do colaborador; aceitando, o evento entra no calendário dele.
 - **Aviso do Google Agenda ao colaborador convidado**: o Google Agenda avisa o colaborador convidado antes da consulta (10 min, 30 min ou 1 hora).
 
 O convite não é o lembrete por e-mail da Beiwe. Os lembretes aos responsáveis e aos colaboradores são configurados em **Parametrização → Lembretes de consulta**.

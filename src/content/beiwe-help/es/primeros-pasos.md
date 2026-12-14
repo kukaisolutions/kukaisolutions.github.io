@@ -9,7 +9,7 @@ Esta guía muestra qué configurar antes de empezar a usar Beiwe en el día a d�
 
 🎬 Empiece por el video [Presentación de Beiwe: los hilos conductores de la plataforma](https://www.youtube.com/watch?v=EGmpIjmh1Hw) (en portugués). Muestra cómo encajan las piezas.
 
-Algunas pantallas de Beiwe todavía están solo en portugués. Cuando un texto de la pantalla está en portugués, esta guía lo muestra entre paréntesis, así: **Nombre del servicio** (*Nome do Serviço*).
+Algunas pantallas de Beiwe todavía están solo en portugués. Cuando un texto de la pantalla está en portugués, esta guía lo muestra entre paréntesis, así: **Nombre del servicio** (*Nome do serviço*).
 
 ## Cómo encajan las piezas
 
@@ -23,9 +23,9 @@ Algunas pantallas de Beiwe todavía están solo en portugués. Cuando un texto d
 
 | Paso | Dónde | Guía |
 |---|---|---|
-| 1. Registrar las ubicaciones de atención | Configuración → Ubicaciones de Atención | [Cómo registrar una ubicación](/products/beiwe/es/registrar-ubicacion/) |
-| 2. Crear las estructuras de documentos (informes y diarios) | Configuración → Estructuras de Documentos | [Cómo crear la estructura de un informe](/products/beiwe/es/crear-estructura-de-documento/) |
-| 3. Registrar los servicios y sus estados | Configuración → Servicios Prestados | [Cómo registrar un servicio y sus estados](/products/beiwe/es/registrar-servicio-y-estados/) |
+| 1. Registrar las ubicaciones de atención | Configuración → Ubicaciones de atención | [Cómo registrar una ubicación](/products/beiwe/es/registrar-ubicacion/) |
+| 2. Crear las estructuras de documentos (informes y diarios) | Configuración → Estructuras de documentos | [Cómo crear la estructura de un informe](/products/beiwe/es/crear-estructura-de-documento/) |
+| 3. Registrar los servicios y sus estados | Configuración → Servicios prestados | [Cómo registrar un servicio y sus estados](/products/beiwe/es/registrar-servicio-y-estados/) |
 | 4. Registrar al equipo | Registro → Colaboradores | [Cómo registrar a un colaborador](/products/beiwe/es/registrar-colaborador/) |
 | 5. Registrar a los pacientes y los precios | Registro → Pacientes | [Cómo registrar a un paciente y sus precios](/products/beiwe/es/registrar-paciente-y-precios/) |
 | 6. Agendar las citas | Agenda | [Cómo agendar una cita](/products/beiwe/es/agendar-cita/) |
@@ -48,11 +48,11 @@ Mientras falte alguna configuración esencial, la página **Inicio** muestra avi
 
 No impiden usar Beiwe, pero dejan todo con la identidad de la clínica:
 
-- **Nombre de visualización** (*Nome de Exibição na Beiwe*, en Configuración → Información de la Empresa): el nombre que aparece en la parte superior de las páginas.
-- **Logo de la empresa** (Configuración → Logo de la Empresa): aparece en el menú y en los documentos, facturas e informes. Formatos JPG o PNG.
-- **Datos bancarios y Pix** (*Dados Bancários*, en Configuración → Información de la Empresa): se usan en las facturas y boletos de Finanzas.
-- **Carpetas de almacenamiento de documentos** (*Pastas de armazenamento de documentos*, en Configuración): dónde quedan los archivos enviados en "Cargar Nuevos Archivos" (*Upload de Novas Informações*) en los expedientes, y con quién se comparte cada carpeta. 🎬 Video: [Cómo crear carpetas compartidas con colaboradores y/o pacientes](https://www.youtube.com/watch?v=6qbVtDDDqx4) (en portugués)
-- **Accesos** (*Acessos*, en Configuración): muestra qué ve cada perfil (administrador, colaborador, paciente/responsable) en Beiwe. Los accesos adicionales de un colaborador se otorgan en Registro → Colaboradores → Editar Colaborador.
+- **Nombre de visualización** (*Nome de exibição na Beiwe*, en Configuración → Información de la empresa): el nombre que aparece en la parte superior de las páginas.
+- **Logo de la empresa** (Configuración → Logo de la empresa): aparece en el menú y en los documentos, facturas e informes. Formatos JPG o PNG.
+- **Datos bancarios y Pix** (*Dados bancários*, en Configuración → Información de la empresa): se usan en las facturas y boletos de Finanzas.
+- **Carpetas de almacenamiento de documentos** (*Pastas de armazenamento de documentos*, en Configuración): dónde quedan los archivos enviados en "Cargar nuevos archivos" (*Upload de novas informações*) en los expedientes, y con quién se comparte cada carpeta. 🎬 Video: [Cómo crear carpetas compartidas con colaboradores y/o pacientes](https://www.youtube.com/watch?v=6qbVtDDDqx4) (en portugués)
+- **Accesos** (*Acessos*, en Configuración): muestra qué ve cada perfil (administrador, colaborador, paciente/responsable) en Beiwe. Los accesos adicionales de un colaborador se otorgan en Registro → Colaboradores → Editar colaborador.
 
 ## Todos los videos
 

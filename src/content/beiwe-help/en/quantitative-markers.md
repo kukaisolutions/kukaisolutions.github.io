@@ -12,7 +12,7 @@ Markers are seen only by **administrators and collaborators**. Patients and guar
 ## 1. Create a marker
 
 1. Sign in to Beiwe as an **administrator** and open **Settings**.
-2. Go to **📈 Quantitative Markers** (*Marcadores Quantitativos*) and open **➕ New marker** (*Novo marcador*).
+2. Go to **📈 Quantitative markers** (*Marcadores quantitativos*) and open **➕ New marker** (*Novo marcador*).
 3. Fill in:
    - **Name** (*Nome*), for example "Anxiety (GAD-7)";
    - **Description** (*Descrição*, optional): appears as a hint in the form;
@@ -22,7 +22,7 @@ Markers are seen only by **administrators and collaborators**. Patients and guar
    - **From** and **To** (*De* and *Até*): the range of the scale;
    - **Step** (*Passo*, discrete scale only): how much the score moves at a time; the default is 1;
    - **Labels** (*Rótulos*, optional): names for some values, for example 0 = "minimal" and 21 = "severe".
-4. Click **Add Marker** (*Adicionar Marcador*).
+4. Click **Add marker** (*Adicionar marcador*).
 
 > ⚠️ **Once a marker has received scores, its scale, range and step can no longer be changed.** This keeps the history from changing meaning: an 8 on a 0 to 10 scale is not the same as an 8 on a 0 to 100 scale. The name, description and labels can still be edited. To use a different scale, **archive** the marker and create a new one.
 
@@ -30,21 +30,21 @@ Markers are **not deleted**, only archived. An archived marker no longer appears
 
 ## 2. Choose which documents the marker appears in
 
-1. Still in **Settings**, go to **📋 Document Structures** (*Estruturas de Documentos*).
+1. Still in **Settings**, go to **📋 Document structures** (*Estruturas de documentos*).
 2. Open the report or diary you want and, under **Use quantitative marker** (*Usar marcador quantitativo*), tick the markers.
-3. Click **Save Markers** (*Salvar Marcadores*).
+3. Click **Save markers** (*Salvar marcadores*).
 
 When creating a new document, this choice also appears in **Step 2 of 2** (*Passo 2 de 2*). Removing a marker from a document does not delete the scores already given.
 
 ## 3. Give the scores
 
-In **Patient Records → Document Creation** (*Prontuários → Criação de Documentos*), when writing a report or a diary entry that uses markers, the **📈 Quantitative Markers** (*Marcadores Quantitativos*) box appears, with the number of markers next to it. Open it to see a slider for each marker:
+In **Patient Records → Document creation** (*Prontuários → Criação de documentos*), when writing a report or a diary entry that uses markers, the **📈 Quantitative markers** (*Marcadores quantitativos*) box appears, with the number of markers next to it. Open it to see a slider for each marker:
 
 - drag the slider to give the score; the value and the label appear to the right of the name;
 - on continuous scales, you can also type the exact value in the **Value** (*Valor*) field;
 - leave **Not assessed** (*Não avaliado*) ticked for the markers you did not assess: they stay out of the history.
 
-The scores go into the PDF, in a **Marcadores Quantitativos** (*Quantitative Markers*) block: in a report, after the sections; in a diary, below each entry.
+The scores go into the PDF, in a **Marcadores quantitativos** (*Quantitative markers*) block: in a report, after the sections; in a diary, below each entry.
 
 - **Report:** the scores are stored when you click **Save** (*Salvar*) on the PDF.
 - **Diary:** the scores are stored together with the entry. When you edit the entry, you can also change the scores.
@@ -53,7 +53,7 @@ The date of each score is the date of the **appointment** chosen in the form. Wi
 
 ## 4. See the progress
 
-In **Patient Records → 📁 Saved Documents** (*Prontuários → Documentos Salvos*), the first part is **📈 Quantitative Markers**.
+In **Patient Records → 📁 Saved documents** (*Prontuários → Documentos salvos*), the first part is **📈 Quantitative markers**.
 
 **Chart:**
 

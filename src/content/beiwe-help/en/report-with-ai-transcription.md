@@ -13,18 +13,19 @@ With AI transcription, the professional **dictates** the report instead of typin
 
 - The administrator turns AI on for each person by ticking **Access to AI tools** (*Acesso a ferramentas de IA*) in **Registration → Collaborators** (see [How to register a collaborator](/products/beiwe/en/add-collaborator/)). Without it, the AI area shows as locked 🔒.
 - The document needs a structure with sections (see [How to create a report structure](/products/beiwe/en/create-document-structure/)).
-- **Don't record sessions without the consent of the patient or their guardian.** Transcription is meant for dictating the report.
+- **AI transcription must not be used to record or transcribe appointments**, even with the patient's authorization. It is meant for the professional to dictate the report.
 
 ## Step by step
 
-1. Open **Patient Records** (*Prontuários*), choose the patient and go to **✍️ Create documents → Evolution Reports** (*Criar documentos → Relatórios de Evolução*).
+1. Open **Patient Records** (*Prontuários*), choose the patient and go to **✍️ Create documents → Evolution reports** (*Criar documentos → Relatórios de evolução*).
 2. Fill in the document's basic details: service, document structure, collaborator and date. The video [How to finish an appointment and write a report](https://www.youtube.com/watch?v=Vo3AN5XL-dg) (in Portuguese) shows this part.
-3. Open **🤖🎙️ Voice filling of the new entry (AI)** (*Preenchimento de Novo registro por voz (IA)*) and, under **Use the voice transcription to fill these fields** (*Usar Transcrição de voz para preencher os seguintes campos*), tick the sections the AI should fill in.
+3. Open **🤖🎙️ Voice filling of the new entry (AI)** (*Preenchimento de novo registro por voz (IA)*) and, under **Use the voice transcription to fill these fields** (*Usar transcrição de voz para preencher os seguintes campos*), tick the sections the AI should fill in.
 4. Record your dictation with **🎙️ Record audio** (*Gravar áudio*) and stop with **⏹️ Stop** (*Parar*), or upload an audio file.
-5. Click **🧠 Transcribe and fill** (*Transcrever e preencher*) and wait a few seconds.
-6. The raw text appears in the **📝 Raw audio transcription** (*Transcrição bruta do áudio*) box, and the ticked sections are filled in.
-7. **Always review** the text of each section and correct whatever needs it.
-8. Click **📄 Generate PDF** (*Gerar PDF*).
+5. Tick the confirmation that the audio is your own dictation, and not a recording of an appointment.
+6. Click **🧠 Transcribe and fill** (*Transcrever e preencher*) and wait a few seconds.
+7. The raw text appears in the **📝 Raw audio transcription** (*Transcrição bruta do áudio*) box, and the ticked sections are filled in.
+8. **Always review** the text of each section and correct whatever needs it.
+9. Click **📄 Generate PDF** (*Gerar PDF*).
 
 The same AI area also appears in **diaries**.
 
@@ -57,7 +58,7 @@ The AI adjusts the text to fit it into the sections, so the section text may dif
 ## Accepted audio
 
 - Formats: MP3, M4A, WAV, OGG, FLAC, MP4 and MPGA, up to 25 MB. Audio recorded on the page itself is already in an accepted format.
-- Length: up to about 25 minutes per file for recordings made on the page, WhatsApp audio, regular MP3 and phone M4A. WAV files take up more space and fit only a few minutes. For longer dictations, split the audio into parts and use **➕ Append to the current text**.
+- Length: up to 10 minutes per audio. A recording made on the page stops by itself when it reaches that length, without losing the audio. WAV files take up more space and fit only a few minutes. For longer dictations, split the audio into parts and use **➕ Append to the current text**.
 
 ## Transcription minutes
 

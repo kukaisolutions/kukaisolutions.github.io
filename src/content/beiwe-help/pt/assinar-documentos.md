@@ -32,7 +32,7 @@ Se o programa oferecer só o formato **CAdES**, ele cria um arquivo separado `.p
 **Relatório:**
 1. Em **Prontuários**, escolha o paciente e gere o relatório com **📄 Gerar PDF**.
 2. Clique em **☁️ Salvar na nuvem**. A Beiwe assina o PDF nesse momento.
-3. Em **Documentos Salvos**, abra a data do relatório e clique em **⬇️ Baixar**.
+3. Em **Documentos salvos**, abra a data do relatório e clique em **⬇️ Baixar**.
 
 O botão **⬇️ Baixar** que aparece logo depois de **Gerar PDF**, antes de salvar, baixa um rascunho sem a assinatura da plataforma. Para assinar, baixe sempre o relatório salvo.
 
@@ -61,7 +61,7 @@ O validador conta a assinatura da Beiwe, mas mostra os detalhes apenas da sua. I
 
 ### 4. Guarde o documento assinado
 
-O PDF assinado fica no seu computador. Se a clínica quiser guardá-lo no prontuário, envie-o em **Prontuários → Upload de Novas Informações**, em uma pasta que aceite PDF.
+O PDF assinado fica no seu computador. Se a clínica quiser guardá-lo no prontuário, envie-o em **Prontuários → Upload de novas informações**, em uma pasta que aceite PDF.
 
 ## Documento gerado antes de 03/12/2026
 
@@ -76,7 +76,7 @@ Depois, siga o passo a passo acima.
 
 No PDF do diário, cada entrada traz o nome do terapeuta que a escreveu. O cabeçalho mostra quem gerou o documento. Em entradas antigas, sem esse registro, aparece "Terapeuta: não registrado".
 
-Para preencher o terapeuta dessas entradas, abra o diário em **Prontuários → Documentos Salvos** e edite cada entrada. O administrador pode também preencher todas as entradas sem registro de uma vez, em **Terapeuta das entradas sem registro**. Depois, gere o PDF do diário de novo.
+Para preencher o terapeuta dessas entradas, abra o diário em **Prontuários → Documentos salvos** e edite cada entrada. O administrador pode também preencher todas as entradas sem registro de uma vez, em **Terapeuta das entradas sem registro**. Depois, gere o PDF do diário de novo.
 
 Voltar para [Primeiros passos](/products/beiwe/pt/primeiros-passos/)
 

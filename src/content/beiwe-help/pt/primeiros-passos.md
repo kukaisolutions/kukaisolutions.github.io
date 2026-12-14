@@ -21,9 +21,9 @@ Este guia mostra o que configurar antes de começar a usar a Beiwe no dia a dia 
 
 | Passo | Onde | Guia |
 |---|---|---|
-| 1. Cadastrar os locais de atendimento | Parametrização → Locais de Atendimento | [Como cadastrar um local](/products/beiwe/pt/cadastrar-local/) |
-| 2. Criar as estruturas de documentos (relatórios e diários) | Parametrização → Estruturas de Documentos | [Como criar a estrutura de um relatório](/products/beiwe/pt/criar-estrutura-de-documento/) |
-| 3. Cadastrar os serviços e os seus status | Parametrização → Serviços Prestados | [Como cadastrar um serviço e os seus status](/products/beiwe/pt/cadastrar-servico-e-status/) |
+| 1. Cadastrar os locais de atendimento | Parametrização → Locais de atendimento | [Como cadastrar um local](/products/beiwe/pt/cadastrar-local/) |
+| 2. Criar as estruturas de documentos (relatórios e diários) | Parametrização → Estruturas de documentos | [Como criar a estrutura de um relatório](/products/beiwe/pt/criar-estrutura-de-documento/) |
+| 3. Cadastrar os serviços e os seus status | Parametrização → Serviços prestados | [Como cadastrar um serviço e os seus status](/products/beiwe/pt/cadastrar-servico-e-status/) |
 | 4. Cadastrar a equipe | Cadastro → Colaboradores | [Como cadastrar um colaborador](/products/beiwe/pt/cadastrar-colaborador/) |
 | 5. Cadastrar os pacientes e os preços | Cadastro → Pacientes | [Como cadastrar um paciente e os preços](/products/beiwe/pt/cadastrar-paciente-e-precos/) |
 | 6. Marcar as consultas | Agenda | [Como marcar uma consulta](/products/beiwe/pt/marcar-consulta/) |
@@ -46,11 +46,11 @@ Enquanto alguma configuração essencial estiver faltando, a página **Início**
 
 Não impedem o uso da Beiwe, mas deixam tudo com a cara da clínica:
 
-- **Nome de exibição** (Parametrização → Informações da Empresa): o nome que aparece no topo das páginas.
-- **Logo da empresa** (Parametrização → Logo da Empresa): aparece no menu e nos documentos, faturas e relatórios. Formatos JPG ou PNG.
-- **Dados bancários e Pix** (Parametrização → Informações da Empresa): usados nas faturas e boletos do Financeiro.
-- **Pastas de armazenamento de documentos** (Parametrização): onde ficam os arquivos enviados em "Upload de Novas Informações" nos prontuários, e com quem cada pasta é compartilhada. 🎬 Vídeo: [Como criar pastas compartilhadas com colaboradores e/ou pacientes](https://www.youtube.com/watch?v=6qbVtDDDqx4)
-- **Acessos** (Parametrização → Acessos): mostra o que cada perfil (administrador, colaborador, paciente/responsável) vê na Beiwe. Acessos extras a um colaborador são liberados em Cadastro → Colaboradores → Editar Colaborador.
+- **Nome de exibição** (Parametrização → Informações da empresa): o nome que aparece no topo das páginas.
+- **Logo da empresa** (Parametrização → Logo da empresa): aparece no menu e nos documentos, faturas e relatórios. Formatos JPG ou PNG.
+- **Dados bancários e Pix** (Parametrização → Informações da empresa): usados nas faturas e boletos do Financeiro.
+- **Pastas de armazenamento de documentos** (Parametrização): onde ficam os arquivos enviados em "Upload de novas informações" nos prontuários, e com quem cada pasta é compartilhada. 🎬 Vídeo: [Como criar pastas compartilhadas com colaboradores e/ou pacientes](https://www.youtube.com/watch?v=6qbVtDDDqx4)
+- **Acessos** (Parametrização → Acessos): mostra o que cada perfil (administrador, colaborador, paciente/responsável) vê na Beiwe. Acessos extras a um colaborador são liberados em Cadastro → Colaboradores → Editar colaborador.
 
 ## Todos os vídeos
 

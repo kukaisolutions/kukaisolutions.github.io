@@ -12,11 +12,11 @@ Locations say **where** each appointment takes place: a room, a clinic branch, t
 ## Step by step
 
 1. Sign in to Beiwe as an **administrator** and open **Settings**.
-2. Go to **📍 Service Locations**.
+2. Go to **📍 Service locations**.
 3. In **Location name** (*Nome do Local*), type the name (for example, "Room 1", "Downtown Branch" or "Online").
-4. Click **Add Location**.
+4. Click **Add location**.
 
-The location appears in the **Registered Locations** list and can now be chosen when you book an appointment in the Schedule.
+The location appears in the **Registered locations** list and can now be chosen when you book an appointment in the Schedule.
 
 ## Tips
 

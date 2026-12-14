@@ -12,7 +12,7 @@ Os marcadores são vistos apenas por **administradores e colaboradores**. Pacien
 ## 1. Criar um marcador
 
 1. Entre na Beiwe como **administrador** e abra **Parametrização**.
-2. Vá até **📈 Marcadores Quantitativos** e abra **➕ Novo marcador**.
+2. Vá até **📈 Marcadores quantitativos** e abra **➕ Novo marcador**.
 3. Preencha:
    - **Nome**, por exemplo "Ansiedade (GAD-7)";
    - **Descrição** (opcional): aparece como dica no formulário;
@@ -22,7 +22,7 @@ Os marcadores são vistos apenas por **administradores e colaboradores**. Pacien
    - **De** e **Até**: o intervalo da escala;
    - **Passo** (só na escala discreta): de quanto em quanto a nota anda; o padrão é 1;
    - **Rótulos** (opcional): nomes para alguns valores, por exemplo 0 = "mínima" e 21 = "grave".
-4. Clique em **Adicionar Marcador**.
+4. Clique em **Adicionar marcador**.
 
 > ⚠️ **Depois que um marcador recebe notas, a escala, o intervalo e o passo não podem mais ser alterados.** Isso evita que o histórico mude de sentido: uma nota 8 de 0 a 10 não é a mesma coisa que um 8 de 0 a 100. O nome, a descrição e os rótulos continuam editáveis. Para usar outra escala, **arquive** o marcador e crie um novo.
 
@@ -30,21 +30,21 @@ Marcadores **não são excluídos**, apenas arquivados. Um marcador arquivado de
 
 ## 2. Escolher em quais documentos o marcador aparece
 
-1. Ainda em **Parametrização**, vá até **📋 Estruturas de Documentos**.
+1. Ainda em **Parametrização**, vá até **📋 Estruturas de documentos**.
 2. Abra o relatório ou diário desejado e, em **Usar marcador quantitativo**, marque os marcadores.
-3. Clique em **Salvar Marcadores**.
+3. Clique em **Salvar marcadores**.
 
 Ao criar um documento novo, a escolha também aparece no passo 2 de 2. Tirar um marcador de um documento não apaga as notas já dadas.
 
 ## 3. Dar as notas
 
-Em **Prontuários → Criação de Documentos**, ao escrever um relatório ou uma entrada de diário que usa marcadores, aparece o expansor **📈 Marcadores Quantitativos** (com o número de marcadores ao lado). Abra-o para ver um controle deslizante para cada marcador:
+Em **Prontuários → Criação de documentos**, ao escrever um relatório ou uma entrada de diário que usa marcadores, aparece o expansor **📈 Marcadores quantitativos** (com o número de marcadores ao lado). Abra-o para ver um controle deslizante para cada marcador:
 
 - arraste o controle para dar a nota; o valor e o rótulo aparecem à direita do nome;
 - nas escalas contínuas, também dá para digitar o valor exato no campo **Valor**;
 - deixe **Não avaliado** marcado para os marcadores que você não avaliou: eles ficam fora do histórico.
 
-As notas vão para o PDF, em um bloco **Marcadores Quantitativos**: no relatório, depois das seções; no diário, abaixo de cada entrada.
+As notas vão para o PDF, em um bloco **Marcadores quantitativos**: no relatório, depois das seções; no diário, abaixo de cada entrada.
 
 - **Relatório:** as notas são guardadas quando você clica em **Salvar** o PDF.
 - **Diário:** as notas são guardadas junto com a entrada. Ao editar a entrada, você também pode mudar as notas.
@@ -53,7 +53,7 @@ A data de cada nota é a da **consulta** escolhida no formulário. Sem consulta,
 
 ## 4. Ver a evolução
 
-Em **Prontuários → 📁 Documentos Salvos**, a primeira parte é **📈 Marcadores Quantitativos**.
+Em **Prontuários → 📁 Documentos salvos**, a primeira parte é **📈 Marcadores quantitativos**.
 
 **Gráfico:**
 

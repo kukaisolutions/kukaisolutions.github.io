@@ -16,21 +16,21 @@ En Beiwe, cada tipo de documento que el equipo escribe en los expedientes tiene 
 | Para qué sirve | un documento completo, escrito de una vez: informe de sesión, evaluación, devolución | anotaciones cortas y frecuentes, que se acumulan con el tiempo: bitácora, registro de evolución semana a semana |
 | Cómo se guarda | cada informe se convierte en un **PDF firmado**, guardado en el expediente en la fecha en que se escribió | cada anotación es una **entrada** con fecha, que se suma a las entradas anteriores del mismo diario |
 | Secciones | usted las elige todas; se necesita al menos una | la sección **Data** (fecha) es obligatoria y fija 🔒; la sección **Análise** (análisis) viene sugerida y se puede quitar; las demás las elige usted |
-| Dónde consultarlo | Expedientes de Pacientes → Documentos Guardados, un PDF por fecha | Expedientes de Pacientes → Documentos Guardados, un diario 📔 con todas las entradas, que se pueden ver, editar y eliminar |
+| Dónde consultarlo | Expedientes de Pacientes → Documentos guardados, un PDF por fecha | Expedientes de Pacientes → Documentos guardados, un diario 📔 con todas las entradas, que se pueden ver, editar y eliminar |
 
 En resumen: use un **informe** cuando cada documento se sostiene por sí solo, y un **diario** cuando el valor está en la secuencia de anotaciones a lo largo del tiempo.
 
 ## Paso a paso
 
 1. Entre en Beiwe como **administrador** y abra **Configuración**.
-2. Vaya a **📋 Estructuras de Documentos**.
+2. Vaya a **📋 Estructuras de documentos**.
 3. En **Nombre del tipo de documento** (*Nome do tipo de documento*), escriba el nombre (por ejemplo, "Informe de Sesión" o "Evaluación de Terapia Ocupacional").
 4. Si es un diario, marque **El documento tiene estructura de diario** (*O documento tem estrutura de diário*).
-5. Haga clic en **Siguiente: Registrar Secciones**.
-6. **Paso 2 de 2** (*Passo 2 de 2*): escriba el nombre de cada sección y haga clic en **Agregar Sección**. Por ejemplo, para una evaluación: "Procesamiento Táctil", "Procesamiento Propioceptivo", "Indicaciones Terapéuticas".
-7. Cuando la lista esté lista, haga clic en **Guardar Documento**.
+5. Haga clic en **Siguiente: registrar secciones**.
+6. **Paso 2 de 2** (*Passo 2 de 2*): escriba el nombre de cada sección y haga clic en **Agregar sección**. Por ejemplo, para una evaluación: "Procesamiento Táctil", "Procesamiento Propioceptivo", "Indicaciones Terapéuticas".
+7. Cuando la lista esté lista, haga clic en **Guardar documento**.
 
-El documento aparece en **Tipos de Documento y Secciones Registrados**, y el equipo ya puede elegirlo al escribir en **Expedientes de Pacientes → Informes de Evolución**.
+El documento aparece en **Tipos de documento y secciones registrados**, y el equipo ya puede elegirlo al escribir en **Expedientes de Pacientes → Informes de evolución**.
 
 ## Después de crearlo
 

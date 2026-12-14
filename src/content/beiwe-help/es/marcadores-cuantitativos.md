@@ -12,7 +12,7 @@ Los marcadores solo los ven **administradores y colaboradores**. Los pacientes y
 ## 1. Crear un marcador
 
 1. Entre en Beiwe como **administrador** y abra **Configuración**.
-2. Vaya a **📈 Marcadores Cuantitativos** (*Marcadores Quantitativos*) y abra **➕ Nuevo marcador** (*Novo marcador*).
+2. Vaya a **📈 Marcadores cuantitativos** (*Marcadores quantitativos*) y abra **➕ Nuevo marcador** (*Novo marcador*).
 3. Complete:
    - **Nombre** (*Nome*), por ejemplo "Ansiedad (GAD-7)";
    - **Descripción** (*Descrição*, opcional): aparece como ayuda en el formulario;
@@ -22,7 +22,7 @@ Los marcadores solo los ven **administradores y colaboradores**. Los pacientes y
    - **Desde** y **Hasta** (*De* y *Até*): el intervalo de la escala;
    - **Paso** (*Passo*, solo en la escala discreta): de cuánto en cuánto avanza la puntuación; el valor predeterminado es 1;
    - **Etiquetas** (*Rótulos*, opcional): nombres para algunos valores, por ejemplo 0 = "mínima" y 21 = "grave".
-4. Haga clic en **Agregar Marcador** (*Adicionar Marcador*).
+4. Haga clic en **Agregar marcador** (*Adicionar marcador*).
 
 > ⚠️ **Una vez que un marcador recibe puntuaciones, la escala, el intervalo y el paso ya no se pueden cambiar.** Así el historial no cambia de sentido: un 8 de 0 a 10 no es lo mismo que un 8 de 0 a 100. El nombre, la descripción y las etiquetas siguen siendo editables. Para usar otra escala, **archive** el marcador y cree uno nuevo.
 
@@ -30,21 +30,21 @@ Los marcadores **no se eliminan**, solo se archivan. Un marcador archivado deja 
 
 ## 2. Elegir en qué documentos aparece el marcador
 
-1. Todavía en **Configuración**, vaya a **📋 Estructuras de Documentos** (*Estruturas de Documentos*).
+1. Todavía en **Configuración**, vaya a **📋 Estructuras de documentos** (*Estruturas de documentos*).
 2. Abra el informe o diario deseado y, en **Usar marcador cuantitativo** (*Usar marcador quantitativo*), marque los marcadores.
-3. Haga clic en **Guardar Marcadores** (*Salvar Marcadores*).
+3. Haga clic en **Guardar marcadores** (*Salvar marcadores*).
 
 Al crear un documento nuevo, la elección también aparece en el **Paso 2 de 2** (*Passo 2 de 2*). Quitar un marcador de un documento no borra las puntuaciones ya dadas.
 
 ## 3. Dar las puntuaciones
 
-En **Expedientes → Creación de Documentos** (*Prontuários → Criação de Documentos*), al escribir un informe o una entrada de diario que usa marcadores, aparece el desplegable **📈 Marcadores Cuantitativos** (*Marcadores Quantitativos*), con el número de marcadores al lado. Ábralo para ver un control deslizante para cada marcador:
+En **Expedientes → Creación de documentos** (*Prontuários → Criação de documentos*), al escribir un informe o una entrada de diario que usa marcadores, aparece el desplegable **📈 Marcadores cuantitativos** (*Marcadores quantitativos*), con el número de marcadores al lado. Ábralo para ver un control deslizante para cada marcador:
 
 - arrastre el control para dar la puntuación; el valor y la etiqueta aparecen a la derecha del nombre;
 - en las escalas continuas, también se puede escribir el valor exacto en el campo **Valor** (*Valor*);
 - deje marcado **No evaluado** (*Não avaliado*) en los marcadores que no evaluó: quedan fuera del historial.
 
-Las puntuaciones van al PDF, en un bloque **Marcadores Quantitativos** (*Marcadores Cuantitativos*): en el informe, después de las secciones; en el diario, debajo de cada entrada.
+Las puntuaciones van al PDF, en un bloque **Marcadores quantitativos** (*Marcadores cuantitativos*): en el informe, después de las secciones; en el diario, debajo de cada entrada.
 
 - **Informe:** las puntuaciones se guardan cuando hace clic en **Guardar** (*Salvar*) el PDF.
 - **Diario:** las puntuaciones se guardan junto con la entrada. Al editar la entrada, también puede cambiar las puntuaciones.
@@ -53,7 +53,7 @@ La fecha de cada puntuación es la de la **cita** elegida en el formulario. Sin 
 
 ## 4. Ver la evolución
 
-En **Expedientes → 📁 Documentos guardados** (*Prontuários → Documentos Salvos*), la primera parte es **📈 Marcadores Cuantitativos**.
+En **Expedientes → 📁 Documentos guardados** (*Prontuários → Documentos salvos*), la primera parte es **📈 Marcadores cuantitativos**.
 
 **Gráfico:**
 

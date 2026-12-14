@@ -13,18 +13,19 @@ Com a transcrição por IA, o profissional **dita** o relatório em vez de digit
 
 - O administrador libera a IA para cada pessoa, marcando **Acesso a ferramentas de IA** em **Cadastro → Colaboradores** (veja [Como cadastrar um colaborador](/products/beiwe/pt/cadastrar-colaborador/)). Sem essa marcação, a área de IA aparece bloqueada 🔒.
 - O documento precisa ter uma estrutura com seções (veja [Como criar a estrutura de um relatório](/products/beiwe/pt/criar-estrutura-de-documento/)).
-- **Não grave atendimentos sem a autorização do paciente ou do responsável.** A transcrição serve para ditar o relatório.
+- **É proibido usar a transcrição por IA para gravar ou transcrever atendimentos**, mesmo com autorização do paciente. Ela serve para o profissional ditar o relatório.
 
 ## Passo a passo
 
-1. Abra **Prontuários**, escolha o paciente e vá até **✍️ Criar documentos → Relatórios de Evolução**.
+1. Abra **Prontuários**, escolha o paciente e vá até **✍️ Criar documentos → Relatórios de evolução**.
 2. Preencha as informações básicas do documento: serviço, estrutura do documento, colaborador e data. O vídeo [Como finalizar uma consulta e escrever um relatório](https://www.youtube.com/watch?v=Vo3AN5XL-dg) mostra essa parte.
-3. Abra **🤖🎙️ Preenchimento de Novo registro por voz (IA)** e marque, em **Usar Transcrição de voz para preencher os seguintes campos**, as seções que a IA deve preencher.
+3. Abra **🤖🎙️ Preenchimento de novo registro por voz (IA)** e marque, em **Usar transcrição de voz para preencher os seguintes campos**, as seções que a IA deve preencher.
 4. Grave o ditado com **🎙️ Gravar áudio** e pare com **⏹️ Parar**, ou envie um arquivo de áudio.
-5. Clique em **🧠 Transcrever e preencher** e aguarde alguns segundos.
-6. O texto bruto aparece na caixa **📝 Transcrição bruta do áudio**, e as seções marcadas são preenchidas.
-7. **Revise sempre** o texto de cada seção e corrija o que for preciso.
-8. Clique em **📄 Gerar PDF**.
+5. Marque a confirmação de que o áudio é um ditado seu, e não a gravação de um atendimento.
+6. Clique em **🧠 Transcrever e preencher** e aguarde alguns segundos.
+7. O texto bruto aparece na caixa **📝 Transcrição bruta do áudio**, e as seções marcadas são preenchidas.
+8. **Revise sempre** o texto de cada seção e corrija o que for preciso.
+9. Clique em **📄 Gerar PDF**.
 
 A mesma área de IA aparece também nos **diários**.
 
@@ -57,7 +58,7 @@ A IA ajusta o texto para encaixá-lo nas seções, por isso o texto das seções
 ## Áudios aceitos
 
 - Formatos: MP3, M4A, WAV, OGG, FLAC, MP4 e MPGA, até 25 MB. O áudio gravado na própria página já sai em um formato aceito.
-- Duração: até cerca de 25 minutos por áudio para gravações feitas na página, áudios do WhatsApp, MP3 comum e M4A do celular. Arquivos WAV ocupam mais espaço e cabem só alguns minutos. Para ditados mais longos, divida o áudio em partes e use **➕ Acrescentar ao texto atual**.
+- Duração: até 10 minutos por áudio. A gravação feita na página para sozinha ao chegar a esse tempo, sem perder o áudio. Arquivos WAV ocupam mais espaço e cabem só alguns minutos. Para ditados mais longos, divida o áudio em partes e use **➕ Acrescentar ao texto atual**.
 
 ## Minutos de transcrição
 

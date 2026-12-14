@@ -33,7 +33,7 @@ Para agendar una serie de citas de una vez, abra **🔁 Agendar citas periódica
 
 ## Invitación de Google Calendar
 
-- **Enviar invitación para que el colaborador agregue el evento a su propio calendario** (*Enviar convite para o colaborador adicionar o evento ao próprio calendário*): Google Calendar envía una invitación al correo del colaborador; al aceptarla, el evento entra en su calendario.
+- **Enviar invitación para que el colaborador agregue el evento a su propio calendario** (*Enviar convite para que o colaborador adicione o evento ao próprio calendário*): Google Calendar envía una invitación al correo del colaborador; al aceptarla, el evento entra en su calendario.
 - **Aviso de Google Calendar al colaborador invitado** (*Aviso do Google Agenda ao colaborador convidado*): Google Calendar avisa al colaborador invitado antes de la cita (10 min, 30 min o 1 hora).
 
 La invitación no es el recordatorio por correo de Beiwe. Los recordatorios a responsables y colaboradores se configuran en **Configuración → Recordatorios de citas** (*Parametrização → Lembretes de consulta*).

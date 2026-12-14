@@ -33,7 +33,7 @@ To book a series of appointments at once, open **🔁 Schedule recurring appoint
 
 ## Google Calendar invitation
 
-- **Send an invitation so the collaborator can add the event to their own calendar** (*Enviar convite para o colaborador adicionar o evento ao próprio calendário*): Google Calendar sends an invitation to the collaborator's email; once accepted, the event goes into their calendar.
+- **Send an invitation so the collaborator can add the event to their own calendar** (*Enviar convite para que o colaborador adicione o evento ao próprio calendário*): Google Calendar sends an invitation to the collaborator's email; once accepted, the event goes into their calendar.
 - **Google Calendar alert to the invited collaborator** (*Aviso do Google Agenda ao colaborador convidado*): Google Calendar alerts the invited collaborator before the appointment (10 min, 30 min or 1 hour).
 
 The invitation is not Beiwe's email reminder. Reminders to guardians and collaborators are set in **Settings → Appointment reminders** (*Parametrização → Lembretes de consulta*).

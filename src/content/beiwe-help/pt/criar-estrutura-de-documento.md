@@ -16,21 +16,21 @@ Na Beiwe, cada tipo de documento que a equipe escreve nos prontuários tem uma *
 | Para que serve | um documento completo, escrito de uma vez: relatório de sessão, avaliação, devolutiva | anotações curtas e frequentes, que se acumulam ao longo do tempo: diário de bordo, registro de evolução semana a semana |
 | Como é salvo | cada relatório vira um **PDF assinado**, guardado no prontuário na data em que foi escrito | cada anotação é uma **entrada** com data, somada às entradas anteriores do mesmo diário |
 | Seções | você escolhe todas; é preciso pelo menos uma | a seção **Data** é obrigatória e fixa 🔒; a seção **Análise** vem sugerida e pode ser removida; as demais você escolhe |
-| Onde consultar | Prontuários → Documentos Salvos, um PDF por data | Prontuários → Documentos Salvos, um diário 📔 com todas as entradas, que podem ser vistas, editadas e excluídas |
+| Onde consultar | Prontuários → Documentos salvos, um PDF por data | Prontuários → Documentos salvos, um diário 📔 com todas as entradas, que podem ser vistas, editadas e excluídas |
 
 Em resumo: use **relatório** quando cada documento se sustenta sozinho, e **diário** quando o valor está na sequência de anotações ao longo do tempo.
 
 ## Passo a passo
 
 1. Entre na Beiwe como **administrador** e abra **Parametrização**.
-2. Vá até **📋 Estruturas de Documentos**.
+2. Vá até **📋 Estruturas de documentos**.
 3. Em **Nome do tipo de documento**, escreva o nome (por exemplo, "Relatório de Sessão" ou "Avaliação de Terapia Ocupacional").
 4. Se for um diário, marque **O documento tem estrutura de diário**.
-5. Clique em **Próximo: Registrar Seções**.
-6. **Passo 2 de 2:** escreva o nome de cada seção e clique em **Adicionar Seção**. Por exemplo, para uma avaliação: "Processamento Tátil", "Processamento Proprioceptivo", "Indicações Terapêuticas".
-7. Quando a lista estiver pronta, clique em **Salvar Documento**.
+5. Clique em **Próximo: registrar seções**.
+6. **Passo 2 de 2:** escreva o nome de cada seção e clique em **Adicionar seção**. Por exemplo, para uma avaliação: "Processamento Tátil", "Processamento Proprioceptivo", "Indicações Terapêuticas".
+7. Quando a lista estiver pronta, clique em **Salvar documento**.
 
-O documento aparece em **Tipos de Documentos e Seções Cadastrados**, e a equipe já pode escolhê-lo ao escrever em **Prontuários → Relatórios de Evolução**.
+O documento aparece em **Tipos de documentos e seções cadastrados**, e a equipe já pode escolhê-lo ao escrever em **Prontuários → Relatórios de evolução**.
 
 ## Depois de criado
 

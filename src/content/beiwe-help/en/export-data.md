@@ -16,7 +16,8 @@ The export brings together all the **files** stored in Beiwe, organized in folde
 - **One folder per patient**, named with the patient's name and ID (for example, `pacientes/Maria Souza (P000012)/`). Inside it are:
   - the **evolution reports** created in Beiwe (signed PDFs), separated by service and by date;
   - the **diaries** (the entries are in a `diary_entries.csv` file, which opens in Excel or Google Sheets);
-  - the **files sent** through "Upload New Files" (*Upload de Novas Informações*): documents, test results, photos, videos and audio, separated by the folder they were saved in and by date.
+  - the **quantitative marker** scores (in a `marcadores_quantitativos.csv` file, in the folder of each patient who has scores);
+  - the **files sent** through "Upload new files" (*Upload de novas informações*): documents, test results, photos, videos and audio, separated by the folder they were saved in and by date.
 - **Other company folders**, such as `legal/` (the records of acceptance of the Terms of Use and other legal documents) and `images/` (the clinic's logo).
 
 The files come out **already decrypted** and with the names shown in Beiwe, ready to open on your computer.
@@ -24,7 +25,7 @@ The files come out **already decrypted** and with the names shown in Beiwe, read
 ## Step by step
 
 1. Sign in to Beiwe with an administrator account and open **My Account**.
-2. Go to **☁️ Storage Usage** and open **📂 Storage per Patient**.
+2. Go to **☁️ Storage usage** and open **📂 Storage per patient**.
 3. Tick the folders you want to download. To take everything, use the **Select all** box at the top of each table: the patients' table and the **Other company folders (download only)** table.
 4. Click **⬇️ Download**. You get a ZIP file named after the clinic and today's date.
 5. Unzip it and check that the files open.

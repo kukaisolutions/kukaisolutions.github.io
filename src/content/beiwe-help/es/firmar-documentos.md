@@ -32,7 +32,7 @@ Si el programa solo ofrece el formato **CAdES**, crea un archivo separado `.p7s`
 **Informe:**
 1. En **Expedientes** (*Prontuários*), elija el paciente y genere el informe con **📄 Generar PDF** (*Gerar PDF*).
 2. Haga clic en **☁️ Guardar en la nube** (*Salvar na nuvem*). Beiwe firma el PDF en ese momento.
-3. En **Documentos guardados** (*Documentos Salvos*), abra la fecha del informe y haga clic en **⬇️ Descargar** (*Baixar*).
+3. En **Documentos guardados** (*Documentos salvos*), abra la fecha del informe y haga clic en **⬇️ Descargar** (*Baixar*).
 
 El botón **⬇️ Descargar** que aparece justo después de **Generar PDF**, antes de guardar, descarga un borrador sin la firma de la plataforma. Para firmar, descargue siempre el informe guardado.
 
@@ -61,7 +61,7 @@ El validador cuenta la firma de Beiwe, pero muestra los detalles solo de la suya
 
 ### 4. Guarde el documento firmado
 
-El PDF firmado queda en su computadora. Si la clínica quiere guardarlo en el expediente, súbalo en **Expedientes → Subir nueva información** (*Prontuários → Upload de Novas Informações*), en una carpeta que acepte PDF.
+El PDF firmado queda en su computadora. Si la clínica quiere guardarlo en el expediente, súbalo en **Expedientes → Subir nueva información** (*Prontuários → Upload de novas informações*), en una carpeta que acepte PDF.
 
 ## Documento generado antes del 03/12/2026
 

@@ -12,11 +12,11 @@ Las ubicaciones indican **dónde** ocurre cada atención: una sala, una sede de 
 ## Paso a paso
 
 1. Entre en Beiwe como **administrador** y abra **Configuración**.
-2. Vaya a **📍 Ubicaciones de Atención**.
+2. Vaya a **📍 Ubicaciones de atención**.
 3. En **Nombre de la ubicación** (*Nome do Local*), escriba el nombre (por ejemplo, "Sala 1", "Sede Centro" o "En línea").
-4. Haga clic en **Agregar Ubicación**.
+4. Haga clic en **Agregar ubicación**.
 
-La ubicación aparece en la lista **Ubicaciones Registradas** y ya se puede elegir al agendar una cita en la Agenda.
+La ubicación aparece en la lista **Ubicaciones registradas** y ya se puede elegir al agendar una cita en la Agenda.
 
 ## Consejos
 

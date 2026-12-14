@@ -16,7 +16,8 @@ La exportación reúne todos los **archivos** guardados en Beiwe, organizados en
 - **Una carpeta por paciente**, con el nombre y el ID del paciente (por ejemplo, `pacientes/Maria Souza (P000012)/`). Dentro de ella están:
   - los **informes de evolución** creados en Beiwe (PDF firmados), separados por servicio y por fecha;
   - los **diarios** (las entradas están en un archivo `diary_entries.csv`, que se abre en Excel o en Google Sheets);
-  - los **archivos enviados** en "Cargar Nuevos Archivos" (*Upload de Novas Informações*): documentos, exámenes, fotos, videos y audios, separados por la carpeta en que se guardaron y por fecha.
+  - las puntuaciones de los **marcadores cuantitativos** (en un archivo `marcadores_quantitativos.csv`, en la carpeta de cada paciente que tenga puntuaciones);
+  - los **archivos enviados** en "Cargar nuevos archivos" (*Upload de novas informações*): documentos, exámenes, fotos, videos y audios, separados por la carpeta en que se guardaron y por fecha.
 - **Otras carpetas de la empresa**, como `legal/` (los comprobantes de aceptación de los Términos de Uso y demás documentos legales) e `images/` (el logo de la clínica).
 
 Los archivos salen **ya descifrados** y con los nombres que aparecen en Beiwe, listos para abrir en su computadora.
@@ -24,7 +25,7 @@ Los archivos salen **ya descifrados** y con los nombres que aparecen en Beiwe, l
 ## Paso a paso
 
 1. Entre en Beiwe con una cuenta de administrador y abra **Mi Cuenta**.
-2. Vaya a **☁️ Uso de Almacenamiento** y abra **📂 Almacenamiento por Paciente**.
+2. Vaya a **☁️ Uso de almacenamiento** y abra **📂 Almacenamiento por paciente**.
 3. Marque las carpetas que quiere descargar. Para llevarse todo, use la casilla **Seleccionar todas** en la parte superior de cada tabla: la de los pacientes y la de **Otras carpetas de la empresa (solo descarga)**.
 4. Haga clic en **⬇️ Descargar**. Recibe un archivo ZIP con el nombre de la clínica y la fecha de hoy.
 5. Descomprima el ZIP y verifique que los archivos se abran.

@@ -9,7 +9,7 @@ This guide shows what to set up before you start using Beiwe in your clinic's da
 
 🎬 Start with the video [Introducing Beiwe: the platform's guiding threads](https://www.youtube.com/watch?v=EGmpIjmh1Hw) (in Portuguese). It shows how the pieces fit together.
 
-Some Beiwe screens are still only in Portuguese. When a label on screen is in Portuguese, this guide shows it in brackets, like this: **Service name** (*Nome do Serviço*).
+Some Beiwe screens are still only in Portuguese. When a label on screen is in Portuguese, this guide shows it in brackets, like this: **Service name** (*Nome do serviço*).
 
 ## How the pieces fit together
 
@@ -23,9 +23,9 @@ Some Beiwe screens are still only in Portuguese. When a label on screen is in Po
 
 | Step | Where | Guide |
 |---|---|---|
-| 1. Add the service locations | Settings → Service Locations | [How to add a location](/products/beiwe/en/add-location/) |
-| 2. Create the document structures (reports and diaries) | Settings → Document Structures | [How to create a report structure](/products/beiwe/en/create-document-structure/) |
-| 3. Add the services and their statuses | Settings → Services Provided | [How to add a service and its statuses](/products/beiwe/en/add-service-and-statuses/) |
+| 1. Add the service locations | Settings → Service locations | [How to add a location](/products/beiwe/en/add-location/) |
+| 2. Create the document structures (reports and diaries) | Settings → Document structures | [How to create a report structure](/products/beiwe/en/create-document-structure/) |
+| 3. Add the services and their statuses | Settings → Services provided | [How to add a service and its statuses](/products/beiwe/en/add-service-and-statuses/) |
 | 4. Register the team | Registration → Collaborators | [How to register a collaborator](/products/beiwe/en/add-collaborator/) |
 | 5. Register the patients and their prices | Registration → Patients | [How to register a patient and their prices](/products/beiwe/en/add-patient-and-prices/) |
 | 6. Book the appointments | Schedule | [How to book an appointment](/products/beiwe/en/schedule-appointment/) |
@@ -48,11 +48,11 @@ While any essential setting is missing, the **Home** page shows notices with a l
 
 They don't stop you from using Beiwe, but they make it look like your clinic:
 
-- **Display name** (*Nome de Exibição na Beiwe*, in Settings → Company Information): the name shown at the top of the pages.
-- **Company logo** (Settings → Company Logo): shown in the menu and on documents, invoices and reports. JPG or PNG.
-- **Bank details and Pix** (*Dados Bancários*, in Settings → Company Information): used on the invoices and payment slips in Finance.
-- **Document storage folders** (*Pastas de armazenamento de documentos*, in Settings): where the files sent through "Upload New Files" (*Upload de Novas Informações*) in the patient records are kept, and who each folder is shared with. 🎬 Video: [How to create folders shared with collaborators and/or patients](https://www.youtube.com/watch?v=6qbVtDDDqx4) (in Portuguese)
-- **Access** (*Acessos*, in Settings): shows what each profile (administrator, collaborator, patient/guardian) sees in Beiwe. Extra access for a collaborator is granted in Registration → Collaborators → Edit Collaborator.
+- **Display name** (*Nome de exibição na Beiwe*, in Settings → Company information): the name shown at the top of the pages.
+- **Company logo** (Settings → Company logo): shown in the menu and on documents, invoices and reports. JPG or PNG.
+- **Bank details and Pix** (*Dados bancários*, in Settings → Company information): used on the invoices and payment slips in Finance.
+- **Document storage folders** (*Pastas de armazenamento de documentos*, in Settings): where the files sent through "Upload new files" (*Upload de novas informações*) in the patient records are kept, and who each folder is shared with. 🎬 Video: [How to create folders shared with collaborators and/or patients](https://www.youtube.com/watch?v=6qbVtDDDqx4) (in Portuguese)
+- **Access** (*Acessos*, in Settings): shows what each profile (administrator, collaborator, patient/guardian) sees in Beiwe. Extra access for a collaborator is granted in Registration → Collaborators → Edit collaborator.
 
 ## All the videos
 

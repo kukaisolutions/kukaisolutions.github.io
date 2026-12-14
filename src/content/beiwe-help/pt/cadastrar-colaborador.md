@@ -21,14 +21,14 @@ Se a conta ainda não existir, a Beiwe avisa: "O usuário não teve seu email re
 ## Passo a passo
 
 1. Entre na Beiwe como **administrador** e abra **Cadastro → Colaboradores**.
-2. Em **Cadastrar Novo Colaborador**, preencha:
+2. Em **Cadastrar novo colaborador**, preencha:
    - **Nome completo** e **Cargo** (Terapeuta Ocupacional, Fonoaudiólogo(a), Psicólogo(a), Fisioterapeuta, Pedagogo(a) ou Outro);
    - **Email**: o mesmo com que a pessoa criou a conta. Ele não pode ser alterado depois;
    - **Telefone**, **Nome do conselho regional** (por exemplo, CREFITO) e **Número no conselho**, se houver;
    - **Assinatura em relatórios**: o texto que vai no fim dos relatórios que a pessoa escrever;
    - **Acesso a ferramentas de IA**, se a pessoa puder usar a transcrição por IA (veja [Como fazer relatórios usando transcrição de voz por IA](/products/beiwe/pt/relatorio-com-transcricao-por-ia/)).
-3. Se quiser, registre as **certificações** da pessoa (nome, observações, datas de emissão e validade) e clique em **Adicionar Certificação**.
-4. Clique em **Cadastrar Colaborador**.
+3. Se quiser, registre as **certificações** da pessoa (nome, observações, datas de emissão e validade) e clique em **Adicionar certificação**.
+4. Clique em **Cadastrar colaborador**.
 
 Cada colaborador ocupa um **assento** do plano. Antes de confirmar, a tela mostra quanto será debitado dos créditos.
 
@@ -36,7 +36,7 @@ Cada colaborador ocupa um **assento** do plano. Antes de confirmar, a tela mostr
 
 O colaborador entra na Beiwe com o perfil **Colaborador**. Por padrão, ele vê apenas os pacientes com quem tem consultas, altera apenas as próprias consultas e escreve relatórios. Ele não acessa o Financeiro nem o cadastro de pacientes.
 
-Para liberar mais, depois de cadastrar a pessoa, escolha-a em **Editar Colaborador** e marque os **🔐 Acessos liberados**:
+Para liberar mais, depois de cadastrar a pessoa, escolha-a em **Editar colaborador** e marque os **🔐 Acessos liberados**:
 
 - **Todos os pacientes e agendas**;
 - **Cadastro de pacientes e responsáveis** (cadastrar, editar e inativar, mas não excluir);
@@ -47,7 +47,7 @@ As mudanças valem em até um minuto. A tabela completa do que cada perfil vê e
 
 ## Editar depois
 
-Em **Editar Colaborador**, escolha a pessoa para mudar nome, telefone, conselho, assinatura e certificações. É também aqui que o administrador completa o próprio cadastro no primeiro acesso, trocando o nome provisório "ADMIN" pelo seu nome.
+Em **Editar colaborador**, escolha a pessoa para mudar nome, telefone, conselho, assinatura e certificações. É também aqui que o administrador completa o próprio cadastro no primeiro acesso, trocando o nome provisório "ADMIN" pelo seu nome.
 
 🎬 Vídeo: [Primeiro acesso e cadastro de administradores](https://www.youtube.com/watch?v=qSQYy8WGFfI)
 

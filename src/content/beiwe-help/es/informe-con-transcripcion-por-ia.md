@@ -13,18 +13,19 @@ Con la transcripción por IA, el profesional **dicta** el informe en lugar de es
 
 - El administrador habilita la IA para cada persona marcando **Acceso a herramientas de IA** (*Acesso a ferramentas de IA*) en **Registro → Colaboradores** (vea [Cómo registrar a un colaborador](/products/beiwe/es/registrar-colaborador/)). Sin esa marca, el área de IA aparece bloqueada 🔒.
 - El documento necesita una estructura con secciones (vea [Cómo crear la estructura de un informe](/products/beiwe/es/crear-estructura-de-documento/)).
-- **No grabe las atenciones sin la autorización del paciente o del responsable.** La transcripción sirve para dictar el informe.
+- **Está prohibido usar la transcripción por IA para grabar o transcribir atenciones**, incluso con la autorización del paciente. Sirve para que el profesional dicte el informe.
 
 ## Paso a paso
 
-1. Abra **Expedientes** (*Prontuários*), elija al paciente y vaya a **✍️ Crear documentos → Informes de Evolución** (*Criar documentos → Relatórios de Evolução*).
+1. Abra **Expedientes** (*Prontuários*), elija al paciente y vaya a **✍️ Crear documentos → Informes de evolución** (*Criar documentos → Relatórios de evolução*).
 2. Complete la información básica del documento: servicio, estructura del documento, colaborador y fecha. El video [Cómo finalizar una cita y escribir un informe](https://www.youtube.com/watch?v=Vo3AN5XL-dg) (en portugués) muestra esta parte.
-3. Abra **🤖🎙️ Llenado del nuevo registro por voz (IA)** (*Preenchimento de Novo registro por voz (IA)*) y, en **Usar la transcripción de voz para completar los siguientes campos** (*Usar Transcrição de voz para preencher os seguintes campos*), marque las secciones que la IA debe completar.
+3. Abra **🤖🎙️ Llenado del nuevo registro por voz (IA)** (*Preenchimento de novo registro por voz (IA)*) y, en **Usar la transcripción de voz para completar los siguientes campos** (*Usar transcrição de voz para preencher os seguintes campos*), marque las secciones que la IA debe completar.
 4. Grabe el dictado con **🎙️ Grabar audio** (*Gravar áudio*) y deténgalo con **⏹️ Detener** (*Parar*), o envíe un archivo de audio.
-5. Haga clic en **🧠 Transcribir y completar** (*Transcrever e preencher*) y espere unos segundos.
-6. El texto en bruto aparece en el cuadro **📝 Transcripción en bruto del audio** (*Transcrição bruta do áudio*), y las secciones marcadas se completan.
-7. **Revise siempre** el texto de cada sección y corrija lo que haga falta.
-8. Haga clic en **📄 Generar PDF** (*Gerar PDF*).
+5. Marque la confirmación de que el audio es un dictado suyo, y no la grabación de una atención.
+6. Haga clic en **🧠 Transcribir y completar** (*Transcrever e preencher*) y espere unos segundos.
+7. El texto en bruto aparece en el cuadro **📝 Transcripción en bruto del audio** (*Transcrição bruta do áudio*), y las secciones marcadas se completan.
+8. **Revise siempre** el texto de cada sección y corrija lo que haga falta.
+9. Haga clic en **📄 Generar PDF** (*Gerar PDF*).
 
 La misma área de IA también aparece en los **diarios**.
 
@@ -57,7 +58,7 @@ La IA ajusta el texto para encajarlo en las secciones, por eso el texto de las s
 ## Audios aceptados
 
 - Formatos: MP3, M4A, WAV, OGG, FLAC, MP4 y MPGA, hasta 25 MB. El audio grabado en la propia página ya sale en un formato aceptado.
-- Duración: hasta unos 25 minutos por audio para grabaciones hechas en la página, audios de WhatsApp, MP3 común y M4A del celular. Los archivos WAV ocupan más espacio y solo caben unos pocos minutos. Para dictados más largos, divida el audio en partes y use **➕ Agregar al texto actual**.
+- Duración: hasta 10 minutos por audio. La grabación hecha en la página se detiene sola al llegar a ese tiempo, sin perder el audio. Los archivos WAV ocupan más espacio y solo caben unos pocos minutos. Para dictados más largos, divida el audio en partes y use **➕ Agregar al texto actual**.
 
 ## Minutos de transcripción
 

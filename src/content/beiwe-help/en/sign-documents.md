@@ -32,7 +32,7 @@ If the program only offers the **CAdES** format, it creates a separate `.p7s` fi
 **Report:**
 1. In **Patient Records** (*Prontuários*), choose the patient and generate the report with **📄 Generate PDF** (*Gerar PDF*).
 2. Click **☁️ Save to cloud** (*Salvar na nuvem*). Beiwe signs the PDF at this moment.
-3. In **Saved Documents** (*Documentos Salvos*), open the report's date and click **⬇️ Download** (*Baixar*).
+3. In **Saved documents** (*Documentos salvos*), open the report's date and click **⬇️ Download** (*Baixar*).
 
 The **⬇️ Download** button that appears right after **Generate PDF**, before saving, downloads a draft without the platform's signature. To sign, always download the saved report.
 
@@ -61,7 +61,7 @@ The validator counts Beiwe's signature but only shows the details of yours. This
 
 ### 4. Keep the signed document
 
-The signed PDF stays on your computer. If the clinic wants to keep it in the patient's record, upload it in **Patient Records → Upload New Information** (*Prontuários → Upload de Novas Informações*), in a folder that accepts PDF.
+The signed PDF stays on your computer. If the clinic wants to keep it in the patient's record, upload it in **Patient Records → Upload new information** (*Prontuários → Upload de novas informações*), in a folder that accepts PDF.
 
 ## Documents generated before 12/03/2026
 
@@ -76,7 +76,7 @@ Then follow the step by step above.
 
 In the diary PDF, each entry shows the name of the therapist who wrote it. The header shows who generated the document. Older entries without this record show "Therapist: not recorded" (*Terapeuta: não registrado*).
 
-To fill in the therapist for these entries, open the diary in **Patient Records → Saved Documents** and edit each entry. The administrator can also fill in all entries without a record at once, in **Therapist for entries without a record** (*Terapeuta das entradas sem registro*). Then generate the diary PDF again.
+To fill in the therapist for these entries, open the diary in **Patient Records → Saved documents** and edit each entry. The administrator can also fill in all entries without a record at once, in **Therapist for entries without a record** (*Terapeuta das entradas sem registro*). Then generate the diary PDF again.
 
 Back to [Getting started](/products/beiwe/en/getting-started/)
 

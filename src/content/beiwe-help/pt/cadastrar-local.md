@@ -12,11 +12,11 @@ Os locais dizem **onde** cada atendimento acontece: uma sala, uma unidade da cl�
 ## Passo a passo
 
 1. Entre na Beiwe como **administrador** e abra **Parametrização**.
-2. Vá até **📍 Locais de Atendimento**.
+2. Vá até **📍 Locais de atendimento**.
 3. Em **Nome do Local**, escreva o nome (por exemplo, "Sala 1", "Unidade Centro" ou "Online").
-4. Clique em **Adicionar Local**.
+4. Clique em **Adicionar local**.
 
-O local aparece na lista **Locais de Atendimento Cadastrados** e já pode ser escolhido ao marcar uma consulta na Agenda.
+O local aparece na lista **Locais de atendimento cadastrados** e já pode ser escolhido ao marcar uma consulta na Agenda.
 
 ## Dicas
 

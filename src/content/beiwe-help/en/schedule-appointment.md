@@ -20,7 +20,7 @@ First, register at least one location, one service with statuses, one collaborat
 3. **Title** (*Título*): for appointments, we recommend leaving it **blank**. That way Google Calendar shows a title that doesn't identify the patient (for example, "Psychotherapy · Room 2 · Beiwe"), while Beiwe shows the patient's and the collaborator's names. Avoid typing the patient's name in the title.
 4. Enter the **Date** (*Data*, YYYY-MM-DD), the **Start** (*Início*) and the **End** (*Fim*) times (HH:MM).
 5. Choose the **Patient** (*Paciente*), the **Collaborator** (*Colaborador*), the **Service** (*Serviço*), the **Status** (usually the scheduled one) and the **Location** (*Local*).
-6. Under **Send invitation to guardians** (*Enviar convite aos responsáveis*), tick who should get the invitation. Only guardians with "Receive progress updates and appointment invitations" turned on in the patient's registration appear here.
+6. Under **Send invitation to guardians** (*Enviar convite do Google Agenda aos responsáveis*), tick who should get the invitation. Only guardians with "Receive progress updates and appointment invitations" turned on in the patient's registration appear here.
 7. Write **Notes** (*Notas*), if you want.
 8. Click **➕ Create event** (*Criar evento*).
 
@@ -31,10 +31,12 @@ To book a series of appointments at once, open **🔁 Schedule recurring appoint
 - **By time span** (*Por intervalo de tempo*): repeats every so many **weeks**, for a number of **months** (up to 6), starting on the appointment date;
 - **By end date** (*Por data final*): repeats every so many weeks, from the appointment date **until** the date you choose.
 
-## Notifications and invitations
+## Google Calendar invitation
 
-- **Send invitation to collaborator** (*Enviar convite ao colaborador*): sends a calendar invitation to the collaborator's email.
-- **Google Calendar notification** (*Notificação no Google Calendar*): a reminder before the appointment (10 min, 30 min or 1 hour), for the invited collaborator.
+- **Send an invitation so the collaborator can add the event to their own calendar** (*Enviar convite para que o colaborador adicione o evento ao próprio calendário*): Google Calendar sends an invitation to the collaborator's email; once accepted, the event goes into their calendar.
+- **Google Calendar alert to the invited collaborator** (*Aviso do Google Agenda ao colaborador convidado*): Google Calendar alerts the invited collaborator before the appointment (10 min, 30 min or 1 hour).
+
+The invitation is not Beiwe's email reminder. Reminders to guardians and collaborators are set in **Settings → Appointment reminders** (*Parametrização → Lembretes de consulta*).
 
 ## After the appointment
 

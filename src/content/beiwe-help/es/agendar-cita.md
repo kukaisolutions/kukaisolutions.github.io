@@ -20,7 +20,7 @@ Antes, registre al menos una ubicación, un servicio con estados, un colaborador
 3. **Título** (*Título*): para las atenciones, recomendamos dejarlo **en blanco**. Así Google Calendar muestra un título que no identifica al paciente (por ejemplo, "Psicoterapia · Sala 2 · Beiwe"), mientras Beiwe muestra el nombre del paciente y del colaborador. Evite escribir el nombre del paciente en el título.
 4. Indique la **Fecha** (*Data*, AAAA-MM-DD), el **Inicio** (*Início*) y el **Fin** (*Fim*) (HH:MM).
 5. Elija el **Paciente** (*Paciente*), el **Colaborador** (*Colaborador*), el **Servicio** (*Serviço*), el **Estado** (*Status*, normalmente "Agendado") y la **Ubicación** (*Local*).
-6. En **Enviar invitación a los responsables** (*Enviar convite aos responsáveis*), marque quién debe recibir la invitación. Solo aparecen los responsables con "Recibir comunicados" activo en el registro del paciente.
+6. En **Enviar invitación a los responsables** (*Enviar convite do Google Agenda aos responsáveis*), marque quién debe recibir la invitación. Solo aparecen los responsables con "Recibir comunicados" activo en el registro del paciente.
 7. Escriba **Notas** (*Notas*), si quiere.
 8. Haga clic en **➕ Crear evento** (*Criar evento*).
 
@@ -31,10 +31,12 @@ Para agendar una serie de citas de una vez, abra **🔁 Agendar citas periódica
 - **Por intervalo de tiempo** (*Por intervalo de tempo*): repite cada tantas **semanas**, durante un número de **meses** (hasta 6), a partir de la fecha de la cita;
 - **Por fecha final** (*Por data final*): repite cada tantas semanas, desde la fecha de la cita **hasta** la fecha que usted elija.
 
-## Notificaciones e invitaciones
+## Invitación de Google Calendar
 
-- **Enviar invitación al colaborador** (*Enviar convite ao colaborador*): envía una invitación de calendario al correo del colaborador.
-- **Notificación en Google Calendar** (*Notificação no Google Calendar*): un recordatorio antes de la cita (10 min, 30 min o 1 hora), para el colaborador invitado.
+- **Enviar invitación para que el colaborador agregue el evento a su propio calendario** (*Enviar convite para que o colaborador adicione o evento ao próprio calendário*): Google Calendar envía una invitación al correo del colaborador; al aceptarla, el evento entra en su calendario.
+- **Aviso de Google Calendar al colaborador invitado** (*Aviso do Google Agenda ao colaborador convidado*): Google Calendar avisa al colaborador invitado antes de la cita (10 min, 30 min o 1 hora).
+
+La invitación no es el recordatorio por correo de Beiwe. Los recordatorios a responsables y colaboradores se configuran en **Configuración → Recordatorios de citas** (*Parametrização → Lembretes de consulta*).
 
 ## Después de la cita
 

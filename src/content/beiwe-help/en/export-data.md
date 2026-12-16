@@ -40,7 +40,7 @@ To download a single patient's record, open **Patient Records**, choose the pati
 
 ## What the files don't include
 
-The clinic's **registrations and records** are kept in Beiwe's database, not in the folders: patient and guardian registration, the schedule and appointment notes, financial data, the team and the settings. They are not part of the ZIP.
+The clinic's **registrations and records** are kept in Beiwe's database, not in the folders: patient and guardian registration, the schedule and appointment notes, financial and tax data, the team and the settings. They are not part of the ZIP.
 
 If you need a copy of these records, ask contato@kukaisolutions.com **within the export period**.
 

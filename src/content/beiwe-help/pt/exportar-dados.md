@@ -40,7 +40,7 @@ Para baixar o prontuário de um único paciente, abra **Prontuários**, escolha 
 
 ## O que não vem nos arquivos
 
-Os **cadastros e registros** da clínica ficam no banco de dados da Beiwe, e não nas pastas: cadastro de pacientes e responsáveis, agenda e notas das consultas, dados financeiros, equipe e configurações. Eles não fazem parte do ZIP.
+Os **cadastros e registros** da clínica ficam no banco de dados da Beiwe, e não nas pastas: cadastro de pacientes e responsáveis, agenda e notas das consultas, dados financeiros e fiscais, equipe e configurações. Eles não fazem parte do ZIP.
 
 Se você precisar de uma cópia desses registros, peça para contato@kukaisolutions.com **dentro do prazo de exportação**.
 

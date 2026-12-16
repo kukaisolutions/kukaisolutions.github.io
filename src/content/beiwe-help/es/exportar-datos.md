@@ -40,7 +40,7 @@ Para descargar el expediente de un único paciente, abra **Expedientes de Pacien
 
 ## Lo que no viene en los archivos
 
-Los **registros** de la clínica están en la base de datos de Beiwe, y no en las carpetas: registro de pacientes y responsables, agenda y notas de las citas, datos financieros, equipo y configuraciones. No forman parte del ZIP.
+Los **registros** de la clínica están en la base de datos de Beiwe, y no en las carpetas: registro de pacientes y responsables, agenda y notas de las citas, datos financieros y fiscales, equipo y configuraciones. No forman parte del ZIP.
 
 Si necesita una copia de esos registros, pídala a contato@kukaisolutions.com **dentro del plazo de exportación**.
 

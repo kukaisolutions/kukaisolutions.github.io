@@ -112,7 +112,7 @@ export const ui = {
       'Turn raw data into actionable insights. We help organizations build a data culture and make evidence-based decisions with confidence.',
 
     // About
-    'about.title': 'About us',
+    'about.title': 'About Us',
     'about.p1':
       'Kukai Solutions is a specialized consulting firm that combines deep mathematical and computational expertise with practical industry experience.',
     'about.p2':
@@ -198,7 +198,7 @@ export const ui = {
     'plans.pricing.disclaimer': 'Prices may vary depending on software complexity and the number of developers involved. In general, our projects follow one of these two plans.',
 
     // Contact
-    'contact.title': 'Get in touch',
+    'contact.title': 'Get in Touch',
     'contact.subtitle': 'Ready to start a conversation?',
     'contact.button': 'Say hello!',
 
@@ -311,7 +311,7 @@ export const ui = {
       'Transforme dados brutos em insights acionáveis. Ajudamos organizações a construir uma cultura de dados e tomar decisões baseadas em evidências.',
 
     // About
-    'about.title': 'Sobre nós',
+    'about.title': 'Sobre Nós',
     'about.p1':
       'A Kukai Solutions é uma consultoria especializada que combina profunda expertise matemática e computacional com experiência prática na indústria.',
     'about.p2':
@@ -397,7 +397,7 @@ export const ui = {
     'plans.pricing.disclaimer': 'Os preços podem variar dependendo da complexidade do software e do número de desenvolvedores envolvidos. Em geral, nossos projetos seguem um destes dois planos.',
 
     // Contact
-    'contact.title': 'Entre em contato',
+    'contact.title': 'Entre em Contato',
     'contact.subtitle': 'Pronto para iniciar uma conversa?',
     'contact.button': 'Diga olá!',
 
@@ -510,7 +510,7 @@ export const ui = {
       'Convierta datos brutos en insights accionables. Ayudamos a las organizaciones a construir una cultura de datos y tomar decisiones basadas en evidencia.',
 
     // About
-    'about.title': 'Sobre nosotros',
+    'about.title': 'Sobre Nosotros',
     'about.p1':
       'Kukai Solutions es una consultora especializada que combina profunda experiencia matemática y computacional con experiencia práctica en la industria.',
     'about.p2':

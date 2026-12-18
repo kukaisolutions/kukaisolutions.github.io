@@ -91,17 +91,17 @@ const pricingHref = {
   <span class="mb-6 mt-2 h-1 w-10 bg-red"></span>
 
   <div class="w-full max-w-4xl">
-    <div class="rounded-2xl border border-gray-200 dark:border-gray-700 p-6 text-left transition-shadow hover:shadow-lg dark:hover:shadow-orange/10">
+    <div class="rounded-2xl border border-gray-200 dark:border-gray-700 p-6 text-left transition-shadow hover:shadow-lg dark:hover:shadow-red-soft/10">
       {/* The logo spans the title and the intro beside it: it fills the column's height
           (object-contain), so its top and bottom line up with the text. On phones and tablets the
           intro is too long for that, and a small logo sits by the title instead. */}
       <div class="mb-4 flex gap-5">
         <div class="relative hidden w-[104px] flex-none lg:block">
-          <img src="/beiwe/beiwe.png" alt="" width="558" height="600" class="absolute inset-0 h-full w-full object-contain object-left dark:invert" />
+          <img src="/beiwe/beiwe.png" alt="" width="660" height="800" class="absolute inset-0 h-full w-full object-contain object-left dark:invert" />
         </div>
         <div>
           <h3 class="mb-3 flex items-center gap-3 text-xl font-bold text-black dark:text-white">
-            <img src="/beiwe/beiwe.png" alt="" width="558" height="600" class="h-10 w-auto lg:hidden dark:invert" />
+            <img src="/beiwe/beiwe.png" alt="" width="660" height="800" class="h-10 w-auto lg:hidden dark:invert" />
             <span
               class="cursor-help border-b border-dotted border-current opacity-90"
               title={t('products.beiwe.origin')}
@@ -142,11 +142,8 @@ const pricingHref = {
         <p class="opacity-80">
           <span aria-hidden="true">📩</span>{' '}
           {t('products.beiwe.cta.prefix')}{' '}
-          <a href="mailto:contato@kukaisolutions.com" class="font-semibold text-orange transition-colors hover:text-red hover:underline">contato@kukaisolutions.com</a>{' '}
+          <a href="mailto:contato@kukaisolutions.com" class="font-semibold text-red-soft transition-colors hover:text-red hover:underline">contato@kukaisolutions.com</a>{' '}
           {t('products.beiwe.cta.suffix')}
-        </p>
-        <p>
-          <a href={`/products/beiwe/${lang}/`} class="font-semibold text-orange transition-colors hover:text-red hover:underline">📖 {t('help.link')} →</a>
         </p>
       </div>
     </div>
@@ -174,7 +171,7 @@ const pricingHref = {
       {
         pricingPlans.map((plan) => (
           <div class="rounded-2xl border border-gray-200 dark:border-gray-700 p-6 text-left">
-            <h4 class="mb-4 text-base font-bold text-orange">{plan.title}</h4>
+            <h4 class="mb-4 text-base font-bold text-red-soft">{plan.title}</h4>
             {plan.body && <p class="-mt-3 mb-4 text-sm text-black dark:text-white opacity-70">{plan.body}</p>}
 
             {plan.userCost && (
@@ -247,7 +244,7 @@ const pricingHref = {
       <p class="text-center text-sm text-black dark:text-white opacity-80">
         {t('products.beiwe.pricing.note')}
         <br />
-        <a href={pricingHref} class="font-semibold text-orange transition-colors hover:text-red hover:underline">{t('products.beiwe.pricing.details')} →</a>
+        <a href={pricingHref} class="font-semibold text-red-soft transition-colors hover:text-red hover:underline">{t('products.beiwe.pricing.details')} →</a>
       </p>
     </div>
   </details>

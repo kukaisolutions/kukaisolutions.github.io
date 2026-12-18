@@ -49,12 +49,12 @@ const label = /^\/(pt|es)\//.test(Astro.url.pathname) ? 'Nota' : 'Note';
     type="button"
     aria-describedby={id}
     aria-label={`${label} ${n}`}
-    class="cursor-help align-super text-xs font-semibold leading-none text-orange transition-colors hover:text-red focus:outline-none focus-visible:underline"
+    class="cursor-help align-super text-xs font-semibold leading-none text-red-soft transition-colors hover:text-red focus:outline-none focus-visible:underline"
   >[{n}]</button>
   <span
     id={id}
     role="tooltip"
-    class="tip invisible absolute bottom-full left-1/2 z-30 mb-2 max-h-[70vh] w-80 -translate-x-1/2 overflow-y-auto rounded-md border border-orange bg-white p-4 text-left text-sm font-normal not-italic leading-relaxed text-black opacity-0 shadow-lg transition-opacity duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100 dark:bg-gray-900 dark:text-white max-sm:fixed max-sm:bottom-4 max-sm:left-4 max-sm:right-4 max-sm:mb-0 max-sm:w-auto max-sm:translate-x-0"
+    class="tip invisible absolute bottom-full left-1/2 z-30 mb-2 max-h-[70vh] w-80 -translate-x-1/2 overflow-y-auto rounded-md border border-red-soft bg-white p-4 text-left text-sm font-normal not-italic leading-relaxed text-black opacity-0 shadow-lg transition-opacity duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100 dark:bg-gray-900 dark:text-white max-sm:fixed max-sm:bottom-4 max-sm:left-4 max-sm:right-4 max-sm:mb-0 max-sm:w-auto max-sm:translate-x-0"
   >
     <slot />
   </span>

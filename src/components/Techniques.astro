@@ -54,7 +54,7 @@ const bullets = [
       <p>{t('about.p1')}</p>
       <p>{t('about.p2')}</p>
       <p>{t('about.p3')}</p>
-      <ul class="mt-4 list-disc pl-6 space-y-1 text-orange">
+      <ul class="mt-4 list-disc pl-6 space-y-1 text-red-soft">
         {bullets.map((b) => (
           <li><span class="text-black dark:text-white">{b}</span></li>
         ))}
@@ -66,8 +66,8 @@ const bullets = [
   <div class="grid grid-cols-1 gap-8 md:grid-cols-2 max-w-4xl mx-auto w-full">
     {
       cards.map((card) => (
-        <div class="rounded-2xl border border-gray-200 dark:border-gray-700 p-6 transition-shadow hover:shadow-lg dark:hover:shadow-orange/10">
-          <Icon name={card.icon} class="mb-4 h-10 w-10 text-orange" />
+        <div class="rounded-2xl border border-gray-200 dark:border-gray-700 p-6 transition-shadow hover:shadow-lg dark:hover:shadow-red-soft/10">
+          <Icon name={card.icon} class="mb-4 h-10 w-10 text-red-soft" />
           <h3 class="mb-2 text-lg font-bold text-black dark:text-white">{card.title}</h3>
           <p class="text-sm text-black dark:text-white opacity-70 leading-relaxed">
             {card.description}

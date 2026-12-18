@@ -33,7 +33,6 @@ export const ui = {
     'help.setup': 'Setting up your clinic',
     'help.account': 'Plans and account',
     'help.back': '← Beiwe help',
-    'help.link': 'Help and guides',
 
     // Hero
     'hero.tagline': 'Software for small businesses and their unique complexities',
@@ -255,7 +254,6 @@ export const ui = {
     'help.setup': 'Configurando a sua clínica',
     'help.account': 'Planos e conta',
     'help.back': '← Ajuda da Beiwe',
-    'help.link': 'Ajuda e guias',
 
     // Hero
     'hero.tagline': 'Software para pequenas empresas e suas complexidades únicas',
@@ -477,7 +475,6 @@ export const ui = {
     'help.setup': 'Configurando su clínica',
     'help.account': 'Planes y cuenta',
     'help.back': '← Ayuda de Beiwe',
-    'help.link': 'Ayuda y guías',
 
     // Hero
     'hero.tagline': 'Software para pequeñas empresas y sus complejidades únicas',

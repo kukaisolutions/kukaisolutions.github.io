@@ -15,8 +15,10 @@ module.exports = {
 		colors: {
 			black: '#000',
 			white: '#fff',
-			orange: '#E06330', // highlights inside the text
-			red: '#b50000', // titles and hover; same red as kukaisolutions.com/beiwe/
+			red: {
+				DEFAULT: '#b50000', // titles and hover; same red as kukaisolutions.com/beiwe/
+				soft: '#c74a4a', // highlights inside the text
+			},
 			gray: {
 				100: '#f3f4f6',
 				200: '#e5e7eb',

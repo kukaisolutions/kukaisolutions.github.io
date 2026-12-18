@@ -11,45 +11,48 @@ const t = useTranslations(lang);
 ---
 
 <!-- Centred on the page: the animated logo, and under it the tagline and
-     subtitle. Odd days show one animation, even days the other. -->
+     subtitle, lined up on the left with the logo. Odd days show one animation, even days the other. -->
 <section
   data-testid="hero"
-  class="flex min-h-[calc(100svh-6rem)] flex-col items-center justify-center gap-10 py-16"
+  class="flex min-h-[calc(100svh-6rem)] flex-col items-center justify-center py-16"
 >
-  <div class="flex-none">
-    <img
-      id="logo-odd"
-      src="/kukaisolutions_website_black.gif"
-      alt="Kukai Solutions"
-      class="h-32 w-auto md:h-48 lg:h-56"
-      loading="eager"
-    />
-    <img
-      id="logo-even"
-      src="/animation_black_pacman_black.gif"
-      alt="Kukai Solutions"
-      class="hidden h-32 w-auto md:h-48 lg:h-56"
-      loading="eager"
-    />
-  </div>
+  <div class="flex max-w-full flex-col gap-10">
+    <div class="flex-none">
+      <img
+        id="logo-odd"
+        src="/kukaisolutions_website_black.gif"
+        alt="Kukai Solutions"
+        class="h-32 w-auto md:h-48 lg:h-56"
+        loading="eager"
+      />
+      <img
+        id="logo-even"
+        src="/animation_black_pacman_black.gif"
+        alt="Kukai Solutions"
+        class="hidden h-32 w-auto md:h-48 lg:h-56"
+        loading="eager"
+      />
+    </div>
 
-  <script>
-    if (new Date().getDate() % 2 === 0) {
-      document.getElementById('logo-odd')?.classList.add('hidden');
-      document.getElementById('logo-even')?.classList.remove('hidden');
-    }
-  </script>
+    <script>
+      if (new Date().getDate() % 2 === 0) {
+        document.getElementById('logo-odd')?.classList.add('hidden');
+        document.getElementById('logo-even')?.classList.remove('hidden');
+      }
+    </script>
 
-  <div class="flex max-w-xl flex-col items-center text-center">
-    <!-- Tagline -->
-    <h1 class="mb-4 text-3xl text-black [text-wrap:balance] lg:text-[2.5rem] lg:leading-tight">
-      <span class="text-red">{t('hero.tagline')}</span>
-    </h1>
+    <!-- The side padding is the blank margin inside the logo pictures; w-0 + min-w-full
+         keeps the text from making this block wider than the logo. -->
+    <div class="w-0 min-w-full px-[7.75%] text-left">
+      <!-- Tagline -->
+      <h1 class="mb-4 text-3xl text-black [text-wrap:balance] lg:text-[2.5rem] lg:leading-tight">
+        <span class="text-red">{t('hero.tagline')}</span>
+      </h1>
 
-    <!-- Subtitle -->
-    <p class="text-base text-black opacity-80 lg:text-lg">
-      {t('hero.subtitle')}
-    </p>
-
+      <!-- Subtitle -->
+      <p class="text-base text-black opacity-80 lg:text-lg">
+        {t('hero.subtitle')}
+      </p>
+    </div>
   </div>
 </section>

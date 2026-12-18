@@ -29,11 +29,11 @@ const t = useTranslations(lang);
             >
               <p class="mb-2 text-xs uppercase tracking-wide opacity-60">
                 {a.date[lang]} · {a.author}
-                {articleLang(a, lang) === 'pt' && lang !== 'pt' && <span class="ml-2 rounded bg-orange px-1.5 py-0.5 normal-case text-white">{t('articles.ptOnly')}</span>}
+                {articleLang(a, lang) === 'pt' && lang !== 'pt' && <span class="ml-2 rounded bg-red-soft px-1.5 py-0.5 normal-case text-white">{t('articles.ptOnly')}</span>}
               </p>
               <h2 class="mb-3 text-lg leading-snug group-hover:text-red">{articleVersion(a, lang).title}</h2>
               <p class="mb-4 text-sm leading-relaxed opacity-80" lang={lang}>{a.summary[lang]}</p>
-              <span class="text-sm font-semibold text-orange transition-colors group-hover:text-red" lang={lang}>{t('articles.read')} →</span>
+              <span class="text-sm font-semibold text-red-soft transition-colors group-hover:text-red" lang={lang}>{t('articles.read')} →</span>
             </a>
           </li>
         ))

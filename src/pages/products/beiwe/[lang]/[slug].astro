@@ -41,16 +41,16 @@ const others = (Object.keys(languages) as Lang[]).filter((l) => translations[l])
     <div class="mb-4">
       <a
         href={helpIndexHref(lang)}
-        class="text-sm text-black dark:text-white opacity-50 hover:opacity-100 hover:text-orange transition-colors"
+        class="text-sm text-black dark:text-white opacity-50 hover:opacity-100 hover:text-red transition-colors"
       >
         {t('help.back')}
       </a>
     </div>
 
     <article class="article markdown mx-auto max-w-3xl py-10">
-      <header class="mb-10">
-        <h1 class="font-monospace text-2xl font-bold leading-tight text-orange lg:text-4xl">{entry.data.title}</h1>
-        <span class="mb-4 mt-4 block h-1 w-10 bg-orange"></span>
+      <header class="mb-10 text-center">
+        <h1 class="text-2xl font-bold leading-tight text-red lg:text-4xl">{entry.data.title}</h1>
+        <span class="mx-auto mb-4 mt-4 block h-1 w-10 bg-red"></span>
         {
           others.length > 0 && (
             <p class="text-sm opacity-70">

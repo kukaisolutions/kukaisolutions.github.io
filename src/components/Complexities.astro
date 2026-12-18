@@ -23,9 +23,9 @@ const items = [
 <!-- Centred title; the seven complexities in a carousel that drifts slowly to
      the left by itself (and loops), with arrows to move one card at a time. -->
 <section id="complexities" class="flex flex-col items-center py-20 text-black">
-  <h2 class="text-center font-monospace text-2xl text-orange lg:text-4xl">{t('complexities.title')}</h2>
-  <span class="mb-6 mt-2 h-1 w-10 bg-orange"></span>
-  <p class="mb-10 max-w-2xl text-left leading-relaxed text-orange">{t('complexities.intro')}</p>
+  <h2 class="text-center text-2xl text-red lg:text-4xl">{t('complexities.title')}</h2>
+  <span class="mb-6 mt-2 h-1 w-10 bg-red"></span>
+  <p class="mb-10 max-w-2xl text-left leading-relaxed">{t('complexities.intro')}</p>
 
   <div class="carousel w-full" data-carousel>
     <ol class="track">
@@ -93,11 +93,11 @@ const items = [
     transition: background-color 0.2s, color 0.2s;
   }
   .arrow:hover {
-    background: #e06330;
+    background: #b50000;
     color: #fff;
   }
   .arrow:focus-visible {
-    outline: 3px solid #e06330;
+    outline: 3px solid #b50000;
     outline-offset: 2px;
   }
 </style>

@@ -44,7 +44,7 @@ const { title, body, id, titleClass = '' } = Astro.props;
     text-align: left;
   }
   button:focus-visible {
-    outline: 3px solid #e06330;
+    outline: 3px solid #b50000;
     outline-offset: -3px;
     border-radius: 16px;
   }
@@ -60,7 +60,7 @@ const { title, body, id, titleClass = '' } = Astro.props;
     height: 28px;
     border-radius: 999px;
     background: #fff;
-    transition: transform 0.3s;
+    transition: transform 0.3s, background-color 0.2s;
   }
   .plus::before,
   .plus::after {
@@ -71,8 +71,15 @@ const { title, body, id, titleClass = '' } = Astro.props;
     width: 12px;
     height: 2px;
     border-radius: 2px;
-    background: #e06330;
+    background: #c74a4a;
     transform: translate(-50%, -50%);
+  }
+  button:hover .plus {
+    background: #b50000;
+  }
+  button:hover .plus::before,
+  button:hover .plus::after {
+    background: #fff;
   }
   .plus::after {
     transform: translate(-50%, -50%) rotate(90deg);

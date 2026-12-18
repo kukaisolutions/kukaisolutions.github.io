@@ -1,0 +1,115 @@
+/* Shared by /beiwe/ and /beiwe/sobre/ */
+:root{--red:#b50000;--deep:#8c0000;--ink:#111;--soft:#555;--line:#e2e2e2;--tile:#f3f3f3;--tile-hover:#ebebeb;--tile-on:#fbe4e4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "Schibsted Grotesk",Helvetica,Arial,sans-serif;overflow-x:clip}
+a{color:inherit}h1,h2,h3,p,ul{margin:0}ul{list-style:none;padding:0}
+h1{font-size:clamp(36px,4.6vw,60px);line-height:1.05;letter-spacing:-.025em;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(30px,3.6vw,46px);line-height:1.08;letter-spacing:-.02em;font-weight:700;text-wrap:balance}
+h3{font-size:21px;line-height:1.3;font-weight:600}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.in{max-width:1200px;margin:auto;padding-inline:max(5vw,20px)}
+.band{padding-block:clamp(64px,9vw,120px)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:600;white-space:nowrap}
+.btn:hover{background:var(--deep)}.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.logo{display:block;height:auto}
+.white{filter:invert(1)} /* the logo is black on transparent: white on red and black areas */
+
+/* menu */
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:8px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:21px;text-decoration:none;margin-right:auto}
+.brand .logo{width:30px}
+.bar button,.bar nav>a{font:inherit;font-size:16px;background:none;border:0;color:inherit;text-decoration:none;padding:0 13px;min-height:44px;display:inline-flex;align-items:center;cursor:pointer;white-space:nowrap}
+.bar nav{display:flex;margin-right:auto}
+.bar nav>*:hover,.bar button[aria-expanded=true]{color:var(--red)}
+.bar .btn{min-height:40px;padding:0 16px;font-size:16px}
+#panel{position:absolute;left:0;right:0;top:100%;background:#fff;height:0;overflow:hidden;visibility:hidden;transition:height .32s cubic-bezier(.4,0,.2,1),visibility 0s .32s}
+#panel.open{visibility:visible;transition:height .32s cubic-bezier(.4,0,.2,1);box-shadow:0 1px 0 var(--line)}
+#panel section{display:none;grid-template-columns:2fr 1fr;gap:48px;padding-block:36px 48px}
+#panel section.on{display:grid;animation:f .3s}
+@keyframes f{from{opacity:0;transform:translateY(-8px)}}
+#panel small{display:block;font-size:14px;color:var(--soft);margin-bottom:12px}
+#panel .big{columns:2;column-gap:32px}
+#panel .big a{display:block;font-size:24px;font-weight:600;line-height:1.25;text-decoration:none;padding-block:6px;break-inside:avoid}
+#panel .side a{display:block;text-decoration:none;padding-block:5px}
+#panel a:hover{color:var(--red)}
+#veil{position:fixed;inset:0;background:#0007;opacity:0;pointer-events:none;transition:opacity .3s;z-index:9}
+#veil.open{opacity:1}
+#burger,#mob{display:none}
+
+/* opening */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:min(640px,calc(100svh - 60px))}
+.hero>div:first-child{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:24px;padding:56px 5vw 56px max(5vw,20px,calc((100vw - 1200px)/2 + 5vw))}
+.hero p{font-size:20px;color:#333;max-width:30em}
+.hero .art{background:#fff;display:grid;place-items:center;padding:48px}
+.hero .art .logo{width:min(340px,38vw)}
+
+/* problems: tiles in the style of todoist.com ("Create a lightweight system…") */
+.probs{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:48px;align-items:start}
+.tiles{display:flex;flex-direction:column;gap:8px}
+.tile{position:relative;overflow:hidden;border-radius:16px;background:var(--tile);transition:background-color .2s}
+.tile:hover{background:var(--tile-hover)}
+.tile.on{background:var(--tile-on)}
+.tile.on::before{content:"";position:absolute;left:0;top:0;width:4px;height:var(--p,100%);background:var(--red)}
+.tile button{all:unset;box-sizing:border-box;display:flex;gap:16px;align-items:flex-start;width:100%;padding:18px 24px;cursor:pointer;font-size:19px;line-height:1.35;font-weight:600}
+.tile button:focus-visible{outline:3px solid var(--red);outline-offset:-3px;border-radius:16px}
+.tile svg{flex:none;width:22px;height:22px;margin-top:2px;fill:none;stroke:var(--soft);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tile.on svg{stroke:var(--red)}
+.ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s cubic-bezier(.4,0,.2,1)}
+.tile.on .ans{grid-template-rows:1fr}
+.ans>div{overflow:hidden}
+.ans p{padding:0 24px 20px 62px;color:#333}.ans p+p{margin-top:-8px}
+.view{position:sticky;top:96px;aspect-ratio:590/541;border-radius:16px;background:var(--tile);display:grid;place-items:center}
+.view .logo{width:34%;transition:opacity .3s}
+
+/* what we offer */
+.offer{background:#f3f3f3}.offer ul{display:grid;grid-template-columns:repeat(4,1fr);gap:40px 32px;margin-top:48px}.offer li p{font-size:16px}
+.offer li{border-top:2px solid var(--ink);padding-top:18px}.offer p{margin-top:8px;color:#333}
+
+/* security, story */
+.sec{background:var(--red);color:#fff}
+.sec ul{display:grid;grid-template-columns:repeat(4,1fr);gap:40px 32px;margin-top:48px}.sec h3{font-size:19px}.sec li p{font-size:16px}
+.sec h2{max-width:22em}.sec li{border-top:1.5px solid #fff;padding-top:18px}.sec p{margin-top:8px}
+.story{background:#0d0d0d;color:#fff;overflow:hidden}
+.story .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.story p{color:#d6d6d6;margin-top:20px}.story a:hover{color:#fff}
+.story .art{background:#1c1c1c;border-radius:16px;aspect-ratio:6/5;display:grid;place-items:center}
+.story .art .logo{width:38%}
+
+/* text sections, prices */
+.top{padding-block:clamp(56px,8vw,104px) 0}
+.duo .in{display:grid;grid-template-columns:5fr 6fr;gap:clamp(24px,6vw,96px)}
+.duo p{color:#333}.duo.lead p{font-size:24px;line-height:1.45;color:var(--ink)}.duo.gray{background:#f3f3f3}
+.duo li{padding-block:16px;border-top:1px solid #d5d5d5;font-size:21px;font-weight:600}.duo li:first-child{margin-top:28px;border-top:2px solid var(--ink)}
+.price{background:#f3f3f3}
+.price dl{margin:44px 0 28px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.price dt{font-weight:600;border-top:2px solid var(--ink);padding-top:16px}
+.price dd{margin:0}.price .n{font-size:40px;font-weight:700;letter-spacing:-.02em;line-height:1.3}.price dd:last-child{color:var(--soft);font-size:16px}
+.end{text-align:center}.acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
+footer{border-top:1px solid #333;background:#0d0d0d;color:#fff;font-size:16px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px;padding-block:56px}
+footer h3{font-size:15px;color:#aaa;font-weight:500;margin-bottom:8px}
+footer li a{display:inline-block;padding-block:5px;text-decoration:none}footer a:hover{text-decoration:underline}
+footer .brand{margin-bottom:12px}
+.legal{border-top:1px solid #333;padding-block:28px;display:flex;align-items:center;justify-content:space-between;gap:24px;text-align:center;color:#aaa;font-size:14px}
+.legal .seal img{display:block;height:40px;width:auto}.legal p+p{margin-top:8px}.legal i{color:#ddd}.legal b{color:#E06330;font-weight:600}
+.legal .soc{display:flex;gap:20px}.legal .soc a{color:#fff}.legal .soc a:hover{color:#E06330}.legal .soc svg{display:block;width:28px;height:28px;fill:currentColor}
+
+@media(max-width:1100px){.sec ul,.offer ul{grid-template-columns:1fr 1fr}}
+@media(max-width:1020px){
+ .bar nav{display:none}#burger{display:inline-flex;padding:0 4px 0 12px}
+ #mob.open{display:block;position:absolute;left:0;right:0;top:100%;background:#fff;max-height:calc(100svh - 60px);overflow:auto;padding:8px 20px 28px;border-bottom:1px solid var(--line)}
+ #mob summary,#mob>a{display:block;font-size:22px;font-weight:600;padding-block:12px;text-decoration:none;cursor:pointer;border-bottom:1px solid var(--line)}
+ #mob details a{display:block;padding:10px 0 10px 16px;text-decoration:none}
+}
+@media(max-width:860px){
+ .hero,.probs,.story .in,.duo .in{grid-template-columns:1fr}
+ .hero .art{order:-1;padding:32px}.hero .art .logo{width:150px}.hero>div:first-child{padding:36px 20px 48px}
+ .view{display:none}
+ .tile button{padding:16px 18px;font-size:18px}.ans p{padding:0 18px 18px 56px}
+ .sec ul,.offer ul,.price dl{grid-template-columns:1fr;gap:28px}footer .cols{grid-template-columns:1fr 1fr}footer .cols>div:first-child{grid-column:1/-1}
+ .legal{flex-direction:column}
+}
+@media(max-width:480px){.bar .btn{padding:0 12px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}

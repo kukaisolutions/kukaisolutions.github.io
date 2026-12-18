@@ -19,20 +19,16 @@ const bullets = [
 
 <section
   id="about"
-  class="flex flex-col py-20 lg:items-start lg:gap-16 lg:flex-row"
+  class="flex flex-col items-center py-20 text-black"
 >
-  <!-- Heading column -->
-  <div class="mb-8 flex flex-col items-start lg:mb-0 lg:w-[38%] lg:flex-none">
-    <h2 class="font-monospace text-2xl text-orange lg:text-4xl">{t('about.title')}</h2>
-    <span class="mb-6 mt-2 h-1 w-10 bg-orange"></span>
-  </div>
+  <h2 class="text-center text-2xl text-red lg:text-4xl">{t('about.title')}</h2>
+  <span class="mb-6 mt-2 h-1 w-10 bg-red"></span>
 
-  <!-- Body column -->
-  <div class="w-full max-w-2xl text-black lg:flex-1">
+  <div class="w-full max-w-2xl leading-relaxed">
     <p class="mb-4">{t('about.p1')}</p>
     <p class="mb-4">{t('about.p2')}</p>
     <p class="mb-4">{t('about.p3')}</p>
-    <ul class="mb-4 list-disc pl-6 text-orange">
+    <ul class="mb-4 list-disc pl-6 text-red-soft">
       {bullets.map((b) => <li>{b}</li>)}
     </ul>
   </div>

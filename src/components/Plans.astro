@@ -33,14 +33,14 @@ const pricing = [
 ];
 ---
 
-<!-- Same layout as the other sections: heading on the left, text on the right. -->
+<!-- Same layout as the other sections: centred title, black intro under it. -->
 <section id="plans" class="flex flex-col gap-20 py-20">
 
   <!-- How We Work: centred, the three steps as cards side by side that open on a click. -->
   <div class="mx-auto flex w-full max-w-4xl flex-col items-center text-black">
-    <h2 class="text-center font-monospace text-2xl text-orange lg:text-4xl">{t('plans.howwework.title')}</h2>
-    <span class="mb-6 mt-2 h-1 w-10 bg-orange"></span>
-    <p class="mb-10 max-w-2xl text-left leading-relaxed text-orange">{t('plans.howwework.subtitle')}</p>
+    <h2 class="text-center text-2xl text-red lg:text-4xl">{t('plans.howwework.title')}</h2>
+    <span class="mb-6 mt-2 h-1 w-10 bg-red"></span>
+    <p class="mb-10 max-w-2xl text-left leading-relaxed">{t('plans.howwework.subtitle')}</p>
 
     <div class="grid w-full items-start gap-4 md:grid-cols-3">
       {steps.map((item, i) => <ExpanderCard id={`step-${i}`} title={item.label} body={item.body} />)}
@@ -50,9 +50,9 @@ const pricing = [
   <!-- Collaboration models: centred; the note on prices as the intro, then the two
        plans side by side and the comparison table. -->
   <div class="mx-auto flex w-full max-w-4xl flex-col items-center text-black">
-    <h2 class="font-monospace text-2xl text-orange lg:text-4xl">{t('plans.collab.title')}</h2>
-    <span class="mb-6 mt-2 h-1 w-10 bg-orange"></span>
-    <p class="mb-10 max-w-2xl text-left leading-relaxed text-orange">{t('plans.pricing.disclaimer')}</p>
+    <h2 class="text-center text-2xl text-red lg:text-4xl">{t('plans.collab.title')}</h2>
+    <span class="mb-6 mt-2 h-1 w-10 bg-red"></span>
+    <p class="mb-10 max-w-2xl text-left leading-relaxed">{t('plans.pricing.disclaimer')}</p>
 
     <div class="mb-10 grid w-full items-start gap-4 md:grid-cols-2">
       <ExpanderCard
@@ -72,8 +72,8 @@ const pricing = [
         <thead>
           <tr class="border-b border-gray-300">
             <th class="w-1/4 py-3 pr-4 text-left font-medium opacity-50"></th>
-            <th class="px-4 py-3 text-left font-semibold text-orange">{t('plans.table.header.plana')}</th>
-            <th class="px-4 py-3 text-left font-semibold text-orange">{t('plans.table.header.planb')}</th>
+            <th class="px-4 py-3 text-left font-semibold text-red-soft">{t('plans.table.header.plana')}</th>
+            <th class="px-4 py-3 text-left font-semibold text-red-soft">{t('plans.table.header.planb')}</th>
           </tr>
         </thead>
         <tbody class="divide-y divide-gray-100">

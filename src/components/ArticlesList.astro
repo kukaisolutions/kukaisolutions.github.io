@@ -11,15 +11,13 @@ const { lang } = Astro.props;
 const t = useTranslations(lang);
 ---
 
-<!-- Same layout as "Our Ethos and Values": title and intro on the left, the list on the right. -->
-<section id="articles" class="flex flex-col py-10 lg:flex-row lg:items-start lg:gap-16">
-  <div class="mb-8 flex flex-col items-start lg:mb-0 lg:w-[38%] lg:flex-none">
-    <h1 class="font-monospace text-2xl font-bold tracking-wide text-orange lg:text-4xl">{t('articles.title')}</h1>
-    <span class="mb-6 mt-2 h-1 w-10 bg-orange"></span>
-    <p class="max-w-md leading-relaxed text-orange">{t('articles.intro')}</p>
-  </div>
+<!-- Same layout as the home sections: centred title, the intro and the list under it. -->
+<section id="articles" class="flex flex-col items-center py-10 text-black">
+  <h1 class="text-center text-2xl font-bold tracking-wide text-red lg:text-4xl">{t('articles.title')}</h1>
+  <span class="mb-6 mt-2 h-1 w-10 bg-red"></span>
+  <p class="mb-10 w-full max-w-2xl leading-relaxed">{t('articles.intro')}</p>
 
-  <div class="w-full max-w-2xl text-black lg:flex-1">
+  <div class="w-full max-w-2xl">
     <ul class="space-y-6">
       {
         articles.map((a) => (
@@ -27,15 +25,15 @@ const t = useTranslations(lang);
             <a
               href={articleHref(a, lang)}
               lang={articleLang(a, lang)}
-              class="group block rounded-lg border border-gray-200 bg-white/60 p-6 transition-colors hover:border-orange"
+              class="group block rounded-lg border border-gray-200 bg-white/60 p-6 transition-colors hover:border-red"
             >
               <p class="mb-2 text-xs uppercase tracking-wide opacity-60">
                 {a.date[lang]} · {a.author}
-                {articleLang(a, lang) === 'pt' && lang !== 'pt' && <span class="ml-2 rounded bg-orange px-1.5 py-0.5 normal-case text-white">{t('articles.ptOnly')}</span>}
+                {articleLang(a, lang) === 'pt' && lang !== 'pt' && <span class="ml-2 rounded bg-red-soft px-1.5 py-0.5 normal-case text-white">{t('articles.ptOnly')}</span>}
               </p>
-              <h2 class="mb-3 text-lg leading-snug group-hover:text-orange">{articleVersion(a, lang).title}</h2>
+              <h2 class="mb-3 text-lg leading-snug group-hover:text-red">{articleVersion(a, lang).title}</h2>
               <p class="mb-4 text-sm leading-relaxed opacity-80" lang={lang}>{a.summary[lang]}</p>
-              <span class="text-sm font-semibold text-orange" lang={lang}>{t('articles.read')} →</span>
+              <span class="text-sm font-semibold text-red-soft transition-colors group-hover:text-red" lang={lang}>{t('articles.read')} →</span>
             </a>
           </li>
         ))

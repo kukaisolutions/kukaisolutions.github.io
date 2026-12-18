@@ -7,143 +7,32 @@
 <title>Beiwe</title>
 <link rel="icon" href="beiwe.png">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--red:#b50000;--deep:#8c0000;--ink:#111;--soft:#555;--line:#e2e2e2;--tile:#f3f3f3;--tile-hover:#ebebeb;--tile-on:#fbe4e4}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "Schibsted Grotesk",Helvetica,Arial,sans-serif;overflow-x:clip}
-a{color:inherit}h1,h2,h3,p,ul{margin:0}ul{list-style:none;padding:0}
-h1{font-size:clamp(36px,4.6vw,60px);line-height:1.05;letter-spacing:-.025em;font-weight:700;text-wrap:balance}
-h2{font-size:clamp(30px,3.6vw,46px);line-height:1.08;letter-spacing:-.02em;font-weight:700;text-wrap:balance}
-h3{font-size:21px;line-height:1.3;font-weight:600}
-:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-.in{max-width:1200px;margin:auto;padding-inline:max(5vw,20px)}
-.band{padding-block:clamp(64px,9vw,120px)}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:600;white-space:nowrap}
-.btn:hover{background:var(--deep)}.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
-.logo{display:block;height:auto}
-.white{filter:invert(1)} /* the logo is black on transparent: white on red and black areas */
-
-/* menu */
-header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;gap:8px;height:60px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:21px;text-decoration:none;margin-right:auto}
-.brand .logo{width:30px}
-.bar button,.bar nav>a{font:inherit;font-size:16px;background:none;border:0;color:inherit;text-decoration:none;padding:0 13px;min-height:44px;display:inline-flex;align-items:center;cursor:pointer;white-space:nowrap}
-.bar nav{display:flex;margin-right:auto}
-.bar nav>*:hover,.bar button[aria-expanded=true]{color:var(--red)}
-.bar .btn{min-height:40px;padding:0 16px;font-size:16px}
-#panel{position:absolute;left:0;right:0;top:100%;background:#fff;height:0;overflow:hidden;visibility:hidden;transition:height .32s cubic-bezier(.4,0,.2,1),visibility 0s .32s}
-#panel.open{visibility:visible;transition:height .32s cubic-bezier(.4,0,.2,1);box-shadow:0 1px 0 var(--line)}
-#panel section{display:none;grid-template-columns:2fr 1fr;gap:48px;padding-block:36px 48px}
-#panel section.on{display:grid;animation:f .3s}
-@keyframes f{from{opacity:0;transform:translateY(-8px)}}
-#panel small{display:block;font-size:14px;color:var(--soft);margin-bottom:12px}
-#panel .big{columns:2;column-gap:32px}
-#panel .big a{display:block;font-size:24px;font-weight:600;line-height:1.25;text-decoration:none;padding-block:6px;break-inside:avoid}
-#panel .side a{display:block;text-decoration:none;padding-block:5px}
-#panel a:hover{color:var(--red)}
-#veil{position:fixed;inset:0;background:#0007;opacity:0;pointer-events:none;transition:opacity .3s;z-index:9}
-#veil.open{opacity:1}
-#burger,#mob{display:none}
-
-/* opening */
-.hero{display:grid;grid-template-columns:1fr 1fr;min-height:min(640px,calc(100svh - 60px))}
-.hero>div:first-child{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:24px;padding:56px 5vw 56px max(5vw,20px,calc((100vw - 1200px)/2 + 5vw))}
-.hero p{font-size:20px;color:#333;max-width:30em}
-.hero .art{background:#fff;display:grid;place-items:center;padding:48px}
-.hero .art .logo{width:min(340px,38vw)}
-
-/* problems: tiles in the style of todoist.com ("Create a lightweight system…") */
-.probs{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:48px;align-items:start}
-.tiles{display:flex;flex-direction:column;gap:8px}
-.tile{position:relative;overflow:hidden;border-radius:16px;background:var(--tile);transition:background-color .2s}
-.tile:hover{background:var(--tile-hover)}
-.tile.on{background:var(--tile-on)}
-.tile.on::before{content:"";position:absolute;left:0;top:0;width:4px;height:var(--p,100%);background:var(--red)}
-.tile button{all:unset;box-sizing:border-box;display:flex;gap:16px;align-items:flex-start;width:100%;padding:18px 24px;cursor:pointer;font-size:19px;line-height:1.35;font-weight:600}
-.tile button:focus-visible{outline:3px solid var(--red);outline-offset:-3px;border-radius:16px}
-.tile svg{flex:none;width:22px;height:22px;margin-top:2px;fill:none;stroke:var(--soft);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.tile.on svg{stroke:var(--red)}
-.ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s cubic-bezier(.4,0,.2,1)}
-.tile.on .ans{grid-template-rows:1fr}
-.ans>div{overflow:hidden}
-.ans p{padding:0 24px 20px 62px;color:#333}
-.view{position:sticky;top:96px;aspect-ratio:590/541;border-radius:16px;background:var(--tile);display:grid;place-items:center}
-.view .logo{width:34%;transition:opacity .3s}
-
-/* security, story */
-.sec{background:var(--red);color:#fff}
-.sec ul{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
-.sec li{border-top:1.5px solid #fff;padding-top:18px}.sec p{margin-top:8px}
-.story{background:#0d0d0d;color:#fff;overflow:hidden}
-.story .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center}
-.story p{color:#d6d6d6;margin-top:20px}.story .first{color:#fff;font-size:20px}
-.story .art{background:#1c1c1c;border-radius:16px;aspect-ratio:6/5;display:grid;place-items:center}
-.story .art .logo{width:38%}
-
-/* improvements, prices */
-.imp .in{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,6vw,96px)}
-.imp .lead{font-size:20px;margin-top:22px}.imp .lead+p{margin-top:16px;color:#333}
-.imp li{padding-block:22px;border-top:1px solid var(--line)}.imp li:first-child{border-top:2px solid var(--ink)}
-.imp time{font-size:15px;color:var(--red);font-weight:600}.imp li p{color:#333;margin-top:4px}
-.price{background:#f3f3f3}
-.price dl{margin:44px 0 28px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
-.price dt{font-weight:600;border-top:2px solid var(--ink);padding-top:16px}
-.price dd{margin:0}.price .n{font-size:40px;font-weight:700;letter-spacing:-.02em;line-height:1.3}.price dd:last-child{color:var(--soft);font-size:16px}
-.end{text-align:center}.acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
-footer{background:#0d0d0d;color:#fff;font-size:16px}
-footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px;padding-block:56px}
-footer h3{font-size:15px;color:#aaa;font-weight:500;margin-bottom:8px}
-footer li a{display:inline-block;padding-block:5px;text-decoration:none}footer a:hover{text-decoration:underline}
-footer .brand{margin-bottom:12px}
-.legal{border-top:1px solid #333;padding-block:28px;display:flex;align-items:center;justify-content:space-between;gap:24px;text-align:center;color:#aaa;font-size:14px}
-.legal .seal img{display:block;height:40px;width:auto}.legal p+p{margin-top:8px}.legal i{color:#ddd}.legal b{color:#E06330;font-weight:600}
-.legal .soc{display:flex;gap:20px}.legal .soc a{color:#fff}.legal .soc a:hover{color:#E06330}.legal .soc svg{display:block;width:28px;height:28px;fill:currentColor}
-
-@media(max-width:1020px){
- .bar nav{display:none}#burger{display:inline-flex;padding:0 4px 0 12px}
- #mob.open{display:block;position:absolute;left:0;right:0;top:100%;background:#fff;max-height:calc(100svh - 60px);overflow:auto;padding:8px 20px 28px;border-bottom:1px solid var(--line)}
- #mob summary,#mob>a{display:block;font-size:22px;font-weight:600;padding-block:12px;text-decoration:none;cursor:pointer;border-bottom:1px solid var(--line)}
- #mob details a{display:block;padding:10px 0 10px 16px;text-decoration:none}
-}
-@media(max-width:860px){
- .hero,.probs,.story .in,.imp .in{grid-template-columns:1fr}
- .hero .art{order:-1;padding:32px}.hero .art .logo{width:150px}.hero>div:first-child{padding:36px 20px 48px}
- .view{display:none}
- .tile button{padding:16px 18px;font-size:18px}.ans p{padding:0 18px 18px 56px}
- .sec ul,.price dl{grid-template-columns:1fr;gap:28px}footer .cols{grid-template-columns:1fr 1fr}footer .cols>div:first-child{grid-column:1/-1}
- .legal{flex-direction:column}
-}
-@media(max-width:480px){.bar .btn{padding:0 12px;font-size:15px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
-</style>
+<link rel="stylesheet" href="/beiwe/beiwe.css">
 </head>
 <body>
 
 <header>
  <div class="bar in">
-  <a class="brand" href="#top"><img class="logo" src="beiwe.png" alt="" width="558" height="600">Beiwe</a>
+  <a class="brand" href="#top"><img class="logo" src="beiwe.png" alt="" width="660" height="800">Beiwe</a>
   <nav aria-label="Principal">
    <button type="button" data-p="rec" aria-expanded="false">Recursos</button>
    <button type="button" data-p="quem" aria-expanded="false">Para quem</button>
-   <button type="button" data-p="sobre" aria-expanded="false">Sobre a Beiwe e seus princípios</button>
+   <button type="button" data-p="sobre" aria-expanded="false">Sobre a Beiwe</button>
    <a href="#precos">Preços</a>
-   <a href="https://www.kukaisolutions.com/products/beiwe/pt/">Ajuda</a>
   </nav>
   <a class="btn" href="https://www.beiwe.kukaisolutions.com/">Entrar / Criar conta</a>
   <button type="button" id="burger" aria-expanded="false" aria-controls="mob">Menu</button>
  </div>
  <div id="panel">
-  <section id="rec" class="in"><div><small>Conheça os recursos</small><div class="big"><a href="#relatorios">Relatórios por voz</a><a href="#prontuarios">Prontuários</a><a href="#financeiro">Financeiro</a><a href="#receita">Receita Saúde</a><a href="#lembretes">Agenda</a><a href="#problemas">Portal do paciente</a></div></div><div class="side"><small>Saiba mais</small><a href="#seguranca">Segurança</a></div></section>
+  <section id="rec" class="in"><div><small>Conheça os recursos</small><div class="big"><a href="#relatorios">Relatórios por voz</a><a href="#prontuarios">Prontuários</a><a href="#financeiro">Financeiro</a><a href="#receita">Receita Saúde</a><a href="#lembretes">Agenda</a><a href="#problemas">Portal do paciente</a></div></div><div class="side"><small>Saiba mais</small><a href="https://www.kukaisolutions.com/products/beiwe/pt/">Como usar a Beiwe</a><a href="#seguranca">Segurança</a></div></section>
   <section id="quem" class="in"><div><small>A Beiwe para</small><div class="big" style="columns:1"><a href="#problemas">Psicólogos</a><a href="#problemas">Terapeutas ocupacionais</a><a href="#problemas">Clínicas</a></div></div><div class="side"><small>Comece aqui</small><a href="https://www.kukaisolutions.com/products/beiwe/pt/primeiros-passos/">Primeiros passos</a><a href="#precos">Preços</a></div></section>
-  <section id="sobre" class="in"><div><small>Sobre a Beiwe e seus princípios</small><div class="big" style="columns:1"><a href="#seguranca">Segurança</a><a href="https://www.kukaisolutions.com/pt/">Kukai Solutions</a><a href="mailto:contato@kukaisolutions.com">Contato</a></div></div></section>
+  <section id="sobre" class="in"><div><small>Sobre a Beiwe</small><div class="big" style="columns:1"><a href="/beiwe/sobre/#significado">O que significa Beiwe?</a><a href="/beiwe/sobre/#principios">Os princípios que a Beiwe segue</a><a href="/beiwe/sobre/#historia">Como a Beiwe foi construída</a><a href="/beiwe/sobre/#logo">O logo da Beiwe</a></div></div><div class="side"><small>Saiba mais</small><a href="#seguranca">Segurança</a><a href="https://www.kukaisolutions.com/pt/">Kukai Solutions</a><a href="mailto:contato@kukaisolutions.com">Contato</a></div></section>
  </div>
  <div id="mob">
-  <details><summary>Recursos</summary><a href="#relatorios">Relatórios por voz</a><a href="#prontuarios">Prontuários</a><a href="#financeiro">Financeiro</a><a href="#receita">Receita Saúde</a><a href="#lembretes">Agenda</a><a href="#problemas">Portal do paciente</a></details>
+  <details><summary>Recursos</summary><a href="#relatorios">Relatórios por voz</a><a href="#prontuarios">Prontuários</a><a href="#financeiro">Financeiro</a><a href="#receita">Receita Saúde</a><a href="#lembretes">Agenda</a><a href="#problemas">Portal do paciente</a><a href="https://www.kukaisolutions.com/products/beiwe/pt/">Como usar a Beiwe</a></details>
   <details><summary>Para quem</summary><a href="#problemas">Psicólogos</a><a href="#problemas">Terapeutas ocupacionais</a><a href="#problemas">Clínicas</a></details>
-  <details><summary>Sobre a Beiwe e seus princípios</summary><a href="#seguranca">Segurança</a><a href="https://www.kukaisolutions.com/pt/">Kukai Solutions</a><a href="mailto:contato@kukaisolutions.com">Contato</a></details>
-  <a href="#precos">Preços</a><a href="https://www.kukaisolutions.com/products/beiwe/pt/">Ajuda</a>
+  <details><summary>Sobre a Beiwe</summary><a href="/beiwe/sobre/#significado">O que significa Beiwe?</a><a href="/beiwe/sobre/#principios">Os princípios que a Beiwe segue</a><a href="/beiwe/sobre/#historia">Como a Beiwe foi construída</a><a href="/beiwe/sobre/#logo">O logo da Beiwe</a><a href="#seguranca">Segurança</a><a href="https://www.kukaisolutions.com/pt/">Kukai Solutions</a><a href="mailto:contato@kukaisolutions.com">Contato</a></details>
+  <a href="#precos">Preços</a>
  </div>
 </header>
 <div id="veil"></div>
@@ -151,9 +40,21 @@ footer .brand{margin-bottom:12px}
 <main id="top">
 <div class="hero">
  <div><h1>Você mais presente para os seus pacientes.</h1>
- <p>A Beiwe é uma plataforma de gestão para psicólogos, terapeutas ocupacionais e clínicas. Agenda, prontuários, relatórios e pagamentos em um só lugar, com lembretes das consultas por <span style="white-space:nowrap">e-mail</span> (WhatsApp em breve).</p></div>
- <div class="art"><img class="logo" src="beiwe.png" alt="Símbolo da Beiwe" width="558" height="600"></div>
+ <p>A Beiwe é uma plataforma de gestão para psicólogos, terapeutas ocupacionais e clínicas.</p></div>
+ <div class="art"><img class="logo" src="beiwe.png" alt="Símbolo da Beiwe" width="660" height="800"></div>
 </div>
+
+<section class="band offer" id="oferecemos"><div class="in">
+ <h2>O que oferecemos</h2>
+ <ul><li><h3>Agenda</h3><p>Consultas de toda a equipe em um só lugar, sincronizadas com o Google Agenda.</p></li>
+ <li><h3>Lembretes de agendamento</h3><p>Lembretes de agendamento podem ser enviados automaticamente por e-mail, ajudando todos a chegarem na hora.</p></li>
+ <li><h3>Prontuários</h3><p>Dados, documentos e histórico de cada paciente reunidos, incluindo as informações dos responsáveis.</p></li>
+ <li><h3>Relatórios por voz</h3><p>Você dita, e a IA organiza o texto nas seções que você mesmo define.</p></li>
+ <li><h3>Documentos assinados</h3><p>Modelos consistentes e assinatura digital, prontos para enviar a escolas, médicos e convênios.</p></li>
+ <li><h3>Financeiro</h3><p>O que entrou, o que falta receber e o arquivo do Receita Saúde, integrados à agenda.</p></li>
+ <li><h3>Nada de papelada</h3><p>Seus documentos e relatórios ficam todos armazenados de maneira segura e protegida na nuvem. E você pode acessar de casa, do celular, da praia, de qualquer lugar que precise.</p></li>
+ <li><h3>Pastas compartilhadas</h3><p>Você compartilha documentos com a equipe ou com os pacientes quando quiser e tem controle integral sobre a extensão desses acessos.</p></li></ul>
+</div></section>
 
 <section class="band" id="problemas"><div class="in">
  <h2>Quais problemas resolvemos</h2>
@@ -165,39 +66,28 @@ footer .brand{margin-bottom:12px}
     <div class="ans" id="a2"><div><p>Documentos, diários e relatórios ficam no prontuário do paciente, disponíveis no computador, tablet ou celular para quem tem acesso.</p></div></div></li>
    <li class="tile" id="financeiro"><button type="button" aria-expanded="false" aria-controls="a3"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2"/></svg>Não sei quem já pagou.</button>
     <div class="ans" id="a3"><div><p>Cada consulta mostra se foi paga. Em Financeiro, você vê o que entrou e o que falta receber.</p></div></div></li>
-   <li class="tile" id="receita"><button type="button" aria-expanded="false" aria-controls="a4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg>O Receita Saúde me toma horas.</button>
-    <div class="ans" id="a4"><div><p>A Beiwe prepara o arquivo com os pagamentos recebidos. Você confere e envia no Carnê-Leão Web.</p></div></div></li>
+   <li class="tile" id="receita"><button type="button" aria-expanded="false" aria-controls="a4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg>A emissão de recibos no Receita Saúde me toma horas e horas todo mês.</button>
+    <div class="ans" id="a4"><div><p>A Beiwe prepara o arquivo do Receita Saúde com os pagamentos recebidos. Você confere e envia no Carnê-Leão Web. Por meio de uma agenda integrada com o financeiro, a contabilidade da sua clínica fica mais fácil e transparente.</p><p>As notas fiscais podem ser guardadas em uma pasta compartilhada com o paciente: assim que você as coloca lá, elas ficam disponíveis para ele. Na época do imposto de renda, você não precisa correr para responder a mil mensagens com pedidos de notas.</p></div></div></li>
    <li class="tile" id="lembretes"><button type="button" aria-expanded="false" aria-controls="a5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0"/></svg>Meus pacientes faltam, e eu esqueço de mandar lembretes.</button>
-    <div class="ans" id="a5"><div><p>A Beiwe envia lembretes das consultas por e-mail, e o paciente confirma a presença pelo próprio lembrete. Lembretes por WhatsApp chegam em breve.</p></div></div></li>
+    <div class="ans" id="a5"><div><p>A Beiwe envia lembretes das consultas por e-mail, e o paciente confirma a presença pelo próprio lembrete.</p></div></div></li>
+   <li class="tile" id="arquivos"><button type="button" aria-expanded="false" aria-controls="a6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a4.5 4.5 0 0 1-.5-9A6 6 0 0 1 18 10.5a3.8 3.8 0 0 1-.5 7.5zM12 16v-5M9.8 13l2.2-2.2 2.2 2.2"/></svg>Minhas pastas estão desorganizadas. Já até perdi relatórios por descuido.</button>
+    <div class="ans" id="a6"><div><p>A Beiwe oferece armazenamento em nuvem, estruturado e consistente, garantindo a organização dos seus dados, sejam eles relatórios, gravações de vídeo, notas fiscais, ou áudios que pacientes enviam a você. A Beiwe oferece bastante espaço em nuvem para que tudo possa ser armazenado de maneira organizada, protegida e segura, garantindo acessibilidade de qualquer lugar.</p></div></div></li>
+   <li class="tile" id="equipe"><button type="button" aria-expanded="false" aria-controls="a7"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M15.5 4.8a3.5 3.5 0 0 1 0 6.4M18 14.2a6.5 6.5 0 0 1 3.5 5.8"/></svg>Não tenho acesso aos relatórios dos meus colaboradores, então não consigo me inteirar facilmente de outros casos, nem mesmo acompanhá-los.</button>
+    <div class="ans" id="a7"><div><p>Os administradores de conta na Beiwe têm todo o controle de como os prontuários de pacientes são acessados por colaboradores podendo, se for o caso, liberá-los para acesso a outros membros do time.</p></div></div></li>
   </ul>
-  <div class="view" aria-hidden="true"><img class="logo" src="beiwe.png" alt="" width="558" height="600"></div>
+  <div class="view" aria-hidden="true"><img class="logo" src="beiwe.png" alt="" width="660" height="800"></div>
  </div>
 </div></section>
 
 <section class="band sec" id="seguranca"><div class="in">
- <h2>Os dados dos seus pacientes, protegidos</h2>
- <ul><li><h3>Uma chave para cada clínica</h3><p>Os arquivos da sua clínica são criptografados com uma chave só dela.</p></li>
- <li><h3>Banco de dados também protegido</h3><p>Dados pessoais dos pacientes são criptografados dentro do próprio banco de dados.</p></li>
- <li><h3>Acesso por perfil</h3><p>Cada pessoa da equipe vê só o que o perfil dela permite.</p></li></ul>
+ <h2>A privacidade da sua prática é protegida; os dados dos seus pacientes estão seguros com a gente</h2>
+ <ul><li><h3>Banco de dados protegido; armazenamento de arquivos normalizado e criptografado</h3><p>Dados pessoais dos pacientes são criptografados dentro do próprio banco de dados. Os arquivos da sua clínica são criptografados com uma chave única criada para cada clínica. O mesmo cuidado se estende aos nomes de arquivos, que são criptografados para que você sempre tenha a privacidade que precisa e não tenha que se preocupar com nomes de pacientes que eventualmente os nomeiem.</p></li>
+ <li><h3>Acesso por perfil, com camadas de visibilidade variáveis</h3><p>O administrador de uma conta tem todo o controle para dar acessos com níveis distintos de visibilidade aos dados de pacientes a diferentes colaboradores. A clínica fica segura de que cada pessoa da equipe vê e modifica somente o que o perfil dela permite.</p></li>
+ <li><h3>Seus documentos são seus, e dos seus pacientes também</h3><p>Compartilhe com seus pacientes o que quiser: vídeos de sessões, desenhos, notas fiscais. Eles podem acessar e baixar tudo o que você disponibilizar. E, se quiser levar seus documentos para outro lugar, você pode baixar todos os que guardou na Beiwe, de maneira fácil e rápida.</p></li>
+ <li><h3>IA só na transcrição, com remoção de nomes de pacientes</h3><p>A Beiwe só usa IA se você usar a transcrição por voz. A gravação é enviada à OpenAI como foi feita, inclusive com os nomes ditos nela. Depois, por padrão, os nomes de pacientes que o sistema identifica são removidos do texto antes que ele seja enviado a um modelo de linguagem, que o separa nas seções que você mesmo define.</p></li></ul>
 </div></section>
 
-<!-- Hidden until the text exists (2026-12-17): "Como a Beiwe foi construída" and "Melhorias contínuas".
-<section class="band story" id="historia"><div class="in">
- <div><h2>Como a Beiwe foi construída</h2>
- <p class="first">Para o povo sámi, do norte da Europa, Beiwe é a deusa do sol, que cuida da saúde mental das pessoas nos meses de escuridão.</p>
- <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
- <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.</p></div>
- <div class="art"><img class="logo white" src="beiwe.png" alt="Símbolo da Beiwe" width="558" height="600"></div>
-</div></section>
-
-<section class="band imp" id="melhorias"><div class="in">
- <div><h2>Melhorias contínuas</h2><p class="lead">A Beiwe cresce com quem a usa. Não criamos recursos só por criar: cada novidade começa com uma dificuldade real de quem atende.</p>
- <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p></div>
- <ul><li><time>Mês e ano</time><h3>Lorem ipsum dolor</h3><p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</p></li>
- <li><time>Mês e ano</time><h3>Consectetur adipiscing</h3><p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur.</p></li>
- <li><time>Mês e ano</time><h3>Tempor incididunt</h3><p>Ut enim ad minima veniam, quis nostrum exercitationem.</p></li></ul>
-</div></section>
--->
+<section class="band duo" id="melhorias"><div class="in"><h2>Melhorias contínuas</h2><div><p>A Beiwe cresce com quem a usa. Não criamos recursos só por criar: cada novidade começa com uma dificuldade real de quem atende. Para nós, todo usuário da plataforma é um parceiro, e suas ideias são sempre bem recebidas para que repensemos como vamos entregar um produto ainda melhor pra vocês.</p></div></div></section>
 
 <section class="band price" id="precos"><div class="in"><h2>Experimente grátis por 1 mês</h2>
  <dl><div><dt>Administrador</dt><dd class="n">R$ 49,90</dd><dd>por pessoa, por mês</dd></div><div><dt>Colaborador</dt><dd class="n">R$ 16,90</dd><dd>por pessoa, por mês</dd></div><div><dt>Paciente ou responsável</dt><dd class="n">Gratuito</dd><dd>sem limite de acessos</dd></div></dl>
@@ -207,8 +97,8 @@ footer .brand{margin-bottom:12px}
 </main>
 
 <footer><div class="in"><div class="cols">
- <div><a class="brand" href="#top"><img class="logo white" src="beiwe.png" alt="" width="558" height="600">Beiwe</a><p>Um produto da Kukai Solutions.</p></div>
- <div><h3>Beiwe</h3><ul><li><a href="#problemas">Recursos</a></li><li><a href="#precos">Preços</a></li><li><a href="https://www.kukaisolutions.com/products/beiwe/pt/">Ajuda</a></li></ul></div>
+ <div><a class="brand" href="#top"><img class="logo white" src="beiwe.png" alt="" width="660" height="800">Beiwe</a><p>Um produto da Kukai Solutions.</p></div>
+ <div><h3>Beiwe</h3><ul><li><a href="#problemas">Recursos</a></li><li><a href="#precos">Preços</a></li><li><a href="/beiwe/sobre/">Sobre a Beiwe</a></li><li><a href="https://www.kukaisolutions.com/products/beiwe/pt/">Como usar a Beiwe</a></li></ul></div>
  <div><h3>Kukai</h3><ul><li><a href="https://www.kukaisolutions.com/pt/">Site da Kukai</a></li><li><a href="mailto:contato@kukaisolutions.com">Contato</a></li></ul></div>
 </div><div class="legal">
  <a class="seal" href="https://www.kukaisolutions.com/pt/" aria-label="Kukai Solutions"><img src="/logo_kukaisolutions.png" alt="" width="927" height="719"></a>
@@ -220,51 +110,5 @@ footer .brand{margin-bottom:12px}
  </div>
 </div></div></footer>
 
-<script>{
-document.getElementById('yr').textContent=new Date().getFullYear();
-const $=s=>document.querySelector(s),panel=$('#panel'),veil=$('#veil'),head=$('header'),mob=$('#mob'),burger=$('#burger');
-
-/* menu */
-const btns=[...document.querySelectorAll('[data-p]')];let timer,hoverAt=0;
-const show=id=>{clearTimeout(timer);
- btns.forEach(b=>b.setAttribute('aria-expanded',b.dataset.p===id));
- panel.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===id));
- panel.style.height=id?panel.querySelector('.on').offsetHeight+'px':0;
- panel.classList.toggle('open',!!id);veil.classList.toggle('open',!!id)};
-const menu=o=>{mob.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);burger.textContent=o?'Fechar':'Menu'};
-btns.forEach(b=>{
- b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){clearTimeout(timer);timer=setTimeout(()=>{hoverAt=Date.now();show(b.dataset.p)},90)}});
- b.addEventListener('click',()=>{if(Date.now()-hoverAt<500)return;show(b.getAttribute('aria-expanded')==='true'?null:b.dataset.p)})});
-document.querySelectorAll('.bar nav>a,.bar .btn,.bar .brand').forEach(a=>a.addEventListener('pointerenter',()=>show(null)));
-head.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){clearTimeout(timer);timer=setTimeout(()=>show(null),180)}});
-panel.addEventListener('pointerenter',()=>clearTimeout(timer));
-panel.addEventListener('click',e=>{if(e.target.closest('a'))show(null)});
-mob.addEventListener('click',e=>{if(e.target.closest('a'))menu(false)});
-burger.addEventListener('click',()=>menu(!mob.classList.contains('open')));
-veil.addEventListener('click',()=>show(null));
-addEventListener('keydown',e=>{if(e.key==='Escape'){show(null);menu(false)}});
-
-/* problem tiles: one open at a time; the open one moves on by itself every 8 s while the
-   section is on screen and the mouse is not over it, until the visitor picks one */
-const tiles=[...document.querySelectorAll('.tile')],box=$('.probs'),STEP=8000;
-const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let cur=0,auto=!still,inView=false,hover=false,t0=null,left=STEP;
-const open=i=>{cur=i;tiles.forEach((t,k)=>{t.classList.toggle('on',k===i);t.querySelector('button').setAttribute('aria-expanded',k===i);t.style.removeProperty('--p')})};
-const stop=()=>{auto=false;tiles[cur].style.removeProperty('--p')};
-tiles.forEach((t,i)=>t.querySelector('button').addEventListener('click',()=>{stop();open(i)}));
-box.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')hover=true});
-box.addEventListener('pointerleave',()=>hover=false);
-new IntersectionObserver(([e])=>inView=e.isIntersecting,{threshold:.4}).observe(box);
-const tick=now=>{
- if(auto&&inView&&!hover&&!document.hidden){
-  if(t0!==null)left-=now-t0;
-  if(left<=0){left=STEP;open((cur+1)%tiles.length)}
-  tiles[cur].style.setProperty('--p',(100*(1-left/STEP)).toFixed(2)+'%');
- }
- t0=now;if(auto)requestAnimationFrame(tick)};
-if(auto)requestAnimationFrame(tick);
-/* a menu link to one problem (#relatorios, #lembretes…) opens that tile */
-const fromHash=()=>{const i=tiles.findIndex(t=>'#'+t.id===location.hash);if(i>=0){stop();open(i)}};
-addEventListener('hashchange',fromHash);fromHash();
-}</script>
+<script src="/beiwe/beiwe.js"></script>
 </body></html>

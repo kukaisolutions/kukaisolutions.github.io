@@ -1,6 +1,5 @@
 ---
 import LanguageSelector from '@components/ui/LanguageSelector.astro';
-import ToggleTheme from '@components/ui/ToggleTheme.astro';
 import { Astronav, MenuIcon, MenuItems } from 'astro-navbar';
 import { useTranslations } from '@i18n/ui';
 import type { Lang } from '@i18n/ui';
@@ -22,8 +21,14 @@ const menuitems = [
   { title: t('nav.articles'),   path: articlesHref },
   { title: t('nav.plans'),      path: `${homeHref}#plans` },
   { title: t('nav.contact'),    path: `${homeHref}#contact` },
-  { title: t('nav.products'),   path: productsHref },
+  { title: t('nav.products'),   path: productsHref, panel: 'products' },
   // Temporarily hidden while under construction: { title: t('nav.techniques'), path: `/techniques/` },
+];
+
+// Products shown in the panel that drops from "Our Products" (desktop).
+// Beiwe links to the products page until kukaisolutions.com/beiwe/ is final.
+const products = [
+  { name: 'Beiwe', href: productsHref, logo: '/beiwe/beiwe.png', summary: t('nav.products.beiwe') },
 ];
 ---
 
@@ -38,7 +43,9 @@ const menuitems = [
           menuitems.map((item) => (
             <a
               href={item.path}
-              class="py-2 text-black hover:text-orange dark:text-white dark:hover:text-orange transition-colors"
+              data-panel={item.panel}
+              aria-expanded={item.panel ? 'false' : undefined}
+              class="py-2 text-black hover:text-orange transition-colors aria-expanded:text-orange"
             >
               {item.title}
             </a>
@@ -48,27 +55,26 @@ const menuitems = [
 
       <!-- Desktop controls + mobile hamburger -->
       <div class="flex items-center justify-end gap-4">
-        <!-- Desktop: language selector + theme toggle -->
+        <!-- Desktop: language selector -->
         <div class="hidden lg:flex items-center gap-4">
           <LanguageSelector lang={lang} />
-          <ToggleTheme />
         </div>
         <!-- Mobile: hamburger -->
         <div class="block lg:hidden">
-          <MenuIcon class="h-6 w-6 text-black dark:text-white" />
+          <MenuIcon class="h-6 w-6 text-black" />
         </div>
       </div>
     </div>
 
     <!-- Mobile dropdown (hidden by default, shown by MenuIcon) -->
-    <MenuItems class="mt-3 hidden w-full border-t border-gray-200 dark:border-gray-700 lg:hidden">
+    <MenuItems class="mt-3 hidden w-full border-t border-gray-200 lg:hidden">
       <ul class="flex flex-col gap-4 py-4">
         {
           menuitems.map((item) => (
             <li>
               <a
                 href={item.path}
-                class="block py-1 text-black hover:text-orange dark:text-white dark:hover:text-orange transition-colors"
+                class="block py-1 text-black hover:text-orange transition-colors"
               >
                 {item.title}
               </a>
@@ -77,9 +83,145 @@ const menuitems = [
         }
         <li class="flex items-center gap-4 pt-2">
           <LanguageSelector lang={lang} />
-          <ToggleTheme />
         </li>
       </ul>
     </MenuItems>
   </Astronav>
+
+  <!-- Products panel (desktop): drops under the header, as on kukaisolutions.com/beiwe/ -->
+  <div id="products-panel" class="nav-panel hidden lg:block" aria-label={t('nav.products')}>
+    <div class="mx-auto flex max-w-screen-xl items-start justify-between gap-12 px-5 pb-12 pt-8">
+      <ul class="flex flex-wrap gap-10">
+        {
+          products.map((p) => (
+            <li>
+              <a href={p.href} class="product group flex w-56 flex-col items-start gap-3">
+                <img src={p.logo} alt="" width="558" height="600" class="h-20 w-auto" />
+                <span class="text-2xl font-semibold transition-colors group-hover:text-orange">{p.name}</span>
+                <span class="text-sm leading-snug opacity-70">{p.summary}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <a href={productsHref} class="whitespace-nowrap text-sm hover:text-orange">{t('nav.products.all')} →</a>
+    </div>
+  </div>
 </header>
+<div id="nav-veil" class="nav-veil" aria-hidden="true"></div>
+
+<style>
+  /* The panel spans the whole window, under the header. */
+  .nav-panel {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    z-index: 20;
+    width: 100vw;
+    transform: translateX(-50%);
+    margin-top: 12px;
+    background: #fff;
+    box-shadow: 0 1px 0 #e5e7eb;
+    height: 0;
+    overflow: hidden;
+    visibility: hidden;
+    transition:
+      height 0.32s cubic-bezier(0.4, 0, 0.2, 1),
+      visibility 0s 0.32s;
+  }
+  .nav-panel.open {
+    visibility: visible;
+    transition: height 0.32s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .nav-panel.open > div {
+    animation: drop 0.3s;
+  }
+  @keyframes drop {
+    from {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+  }
+  .nav-veil {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    background: #0007;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+  }
+  .nav-veil.open {
+    opacity: 1;
+  }
+  header {
+    z-index: 30;
+  }
+  /* White behind the menu row, the whole window wide, so the veil darkens
+     only the page under the panel. */
+  header::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    top: -20px;
+    bottom: -12px;
+    left: 50%;
+    width: 100vw;
+    transform: translateX(-50%);
+    background: #fff;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .nav-panel,
+    .nav-veil {
+      transition: none;
+    }
+    .nav-panel.open > div {
+      animation: none;
+    }
+  }
+</style>
+
+<script>
+  const header = document.querySelector('header');
+  const panel = document.getElementById('products-panel');
+  const veil = document.getElementById('nav-veil');
+  const trigger = document.querySelector<HTMLAnchorElement>('nav [data-panel="products"]');
+  let timer: number | undefined;
+
+  const show = (open: boolean) => {
+    clearTimeout(timer);
+    if (!panel || !veil || !trigger) return;
+    trigger.setAttribute('aria-expanded', String(open));
+    panel.style.height = open ? `${(panel.firstElementChild as HTMLElement).offsetHeight}px` : '0';
+    panel.classList.toggle('open', open);
+    veil.classList.toggle('open', open);
+  };
+
+  if (header && panel && veil && trigger) {
+    trigger.addEventListener('pointerenter', (e) => {
+      if (e.pointerType !== 'mouse') return;
+      clearTimeout(timer);
+      timer = window.setTimeout(() => show(true), 90);
+    });
+    trigger.addEventListener('focus', () => show(true));
+    document.querySelectorAll('nav a:not([data-panel])').forEach((a) =>
+      a.addEventListener('pointerenter', () => show(false)),
+    );
+    header.addEventListener('pointerleave', (e) => {
+      if (e.pointerType !== 'mouse') return;
+      clearTimeout(timer);
+      timer = window.setTimeout(() => show(false), 180);
+    });
+    header.addEventListener('pointerenter', () => {
+      if (panel.classList.contains('open')) clearTimeout(timer);
+    });
+    // Leaving the panel by keyboard closes it.
+    header.addEventListener('focusout', (e) => {
+      if (!header.contains(e.relatedTarget as Node)) show(false);
+    });
+    veil.addEventListener('click', () => show(false));
+    addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') show(false);
+    });
+  }
+</script>

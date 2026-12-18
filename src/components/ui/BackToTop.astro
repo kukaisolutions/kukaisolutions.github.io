@@ -21,13 +21,20 @@
 <script>
   const btn = document.getElementById('btn-back-to-top') as HTMLButtonElement;
 
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 20) {
-      btn.style.display = 'block';
-    } else {
-      btn.style.display = 'none';
-    }
-  });
+  // Shown once the page has scrolled, hidden again while the footer is on screen
+  // (it would cover the footer's LinkedIn and Instagram icons).
+  let footerVisible = false;
+  const update = () => {
+    btn.style.display = window.scrollY > 20 && !footerVisible ? 'block' : 'none';
+  };
+  const footer = document.querySelector('footer');
+  if (footer) {
+    new IntersectionObserver(([e]) => {
+      footerVisible = e.isIntersecting;
+      update();
+    }).observe(footer);
+  }
+  window.addEventListener('scroll', update);
 
   btn?.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });

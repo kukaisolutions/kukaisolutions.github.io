@@ -1,4 +1,5 @@
 ---
+import Expanders from '@components/ui/Expanders.astro';
 import { useTranslations } from '@i18n/ui';
 import type { Lang } from '@i18n/ui';
 
@@ -22,29 +23,15 @@ const values = [
 
 <section
   id="ethos-and-values"
-  class="flex flex-col items-center py-20 lg:flex-row lg:gap-12"
+  class="flex flex-col py-20 lg:items-start lg:gap-16 lg:flex-row"
 >
-  <div class="mb-8 flex flex-col items-center lg:mb-0 lg:w-1/4 lg:items-start">
+  <div class="mb-8 flex flex-col items-start lg:mb-0 lg:w-[38%] lg:flex-none">
     <h2 class="font-monospace text-2xl text-orange lg:text-4xl">{t('ethos.title')}</h2>
     <span class="mb-6 mt-2 h-1 w-10 bg-orange"></span>
+    <p class="max-w-md leading-relaxed text-orange">{t('ethos.intro')}</p>
   </div>
 
-  <div class="w-full max-w-2xl text-black dark:text-white lg:w-3/5">
-    <p class="mb-6 text-justify opacity-80">
-      {t('ethos.intro')}
-    </p>
-    <ul class="space-y-5">
-      {
-        values.map((v) => (
-          <li class="flex gap-4">
-            <span class="mt-1 h-2 w-2 flex-shrink-0 rounded-full bg-orange" />
-            <p class="text-sm leading-relaxed opacity-80">
-              <span class="font-semibold text-orange opacity-100">{v.label}:</span>{' '}
-              <span set:html={v.body} />
-            </p>
-          </li>
-        ))
-      }
-    </ul>
+  <div class="w-full max-w-2xl text-black lg:flex-1">
+    <Expanders id="value" items={values} />
   </div>
 </section>

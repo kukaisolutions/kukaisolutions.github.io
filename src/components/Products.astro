@@ -92,17 +92,28 @@ const pricingHref = {
 
   <div class="w-full max-w-4xl">
     <div class="rounded-2xl border border-gray-200 dark:border-gray-700 p-6 text-left transition-shadow hover:shadow-lg dark:hover:shadow-orange/10">
-      <h3 class="mb-3 text-xl font-bold text-black dark:text-white">
-        <span
-          class="cursor-help border-b border-dotted border-current opacity-90"
-          title={t('products.beiwe.origin')}
-        >
-          {t('products.beiwe.name')}
-        </span>
-      </h3>
-      <p class="mb-4 text-sm text-black dark:text-white opacity-80 leading-relaxed">
-        {t('products.beiwe.intro')}
-      </p>
+      {/* The logo spans the title and the intro beside it: it fills the column's height
+          (object-contain), so its top and bottom line up with the text. On phones and tablets the
+          intro is too long for that, and a small logo sits by the title instead. */}
+      <div class="mb-4 flex gap-5">
+        <div class="relative hidden w-[104px] flex-none lg:block">
+          <img src="/beiwe/beiwe.png" alt="" width="558" height="600" class="absolute inset-0 h-full w-full object-contain object-left dark:invert" />
+        </div>
+        <div>
+          <h3 class="mb-3 flex items-center gap-3 text-xl font-bold text-black dark:text-white">
+            <img src="/beiwe/beiwe.png" alt="" width="558" height="600" class="h-10 w-auto lg:hidden dark:invert" />
+            <span
+              class="cursor-help border-b border-dotted border-current opacity-90"
+              title={t('products.beiwe.origin')}
+            >
+              {t('products.beiwe.name')}
+            </span>
+          </h3>
+          <p class="text-sm text-black dark:text-white opacity-80 leading-relaxed">
+            {t('products.beiwe.intro')}
+          </p>
+        </div>
+      </div>
       <ul class="space-y-3">
         {
           beiweFeatures.map((feature) => (

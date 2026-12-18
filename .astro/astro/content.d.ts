@@ -211,6 +211,13 @@ declare module 'astro:content' {
   collection: "beiwe-help";
   data: InferEntrySchema<"beiwe-help">
 } & { render(): Render[".md"] };
+"en/receita-saude.md": {
+	id: "en/receita-saude.md";
+  slug: "en/receita-saude";
+  body: string;
+  collection: "beiwe-help";
+  data: InferEntrySchema<"beiwe-help">
+} & { render(): Render[".md"] };
 "en/report-with-ai-transcription.md": {
 	id: "en/report-with-ai-transcription.md";
   slug: "en/report-with-ai-transcription";
@@ -291,6 +298,13 @@ declare module 'astro:content' {
 "es/primeros-pasos.md": {
 	id: "es/primeros-pasos.md";
   slug: "es/primeros-pasos";
+  body: string;
+  collection: "beiwe-help";
+  data: InferEntrySchema<"beiwe-help">
+} & { render(): Render[".md"] };
+"es/receita-saude.md": {
+	id: "es/receita-saude.md";
+  slug: "es/receita-saude";
   body: string;
   collection: "beiwe-help";
   data: InferEntrySchema<"beiwe-help">
@@ -396,6 +410,13 @@ declare module 'astro:content' {
 "pt/primeiros-passos.md": {
 	id: "pt/primeiros-passos.md";
   slug: "pt/primeiros-passos";
+  body: string;
+  collection: "beiwe-help";
+  data: InferEntrySchema<"beiwe-help">
+} & { render(): Render[".md"] };
+"pt/receita-saude.md": {
+	id: "pt/receita-saude.md";
+  slug: "pt/receita-saude";
   body: string;
   collection: "beiwe-help";
   data: InferEntrySchema<"beiwe-help">

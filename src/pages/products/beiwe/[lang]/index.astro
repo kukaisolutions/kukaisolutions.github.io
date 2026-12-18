@@ -25,15 +25,15 @@ const productsHref = lang === 'en' ? '/products/' : `/${lang}/products/`;
     <div class="mb-4">
       <a
         href={productsHref}
-        class="text-sm text-black dark:text-white opacity-50 hover:opacity-100 hover:text-orange transition-colors"
+        class="text-sm text-black dark:text-white opacity-50 hover:opacity-100 hover:text-red transition-colors"
       >
         ← Beiwe
       </a>
     </div>
 
     <section class="mx-auto max-w-3xl py-10 text-black dark:text-white">
-      <h1 class="font-monospace text-2xl font-bold tracking-wide text-orange lg:text-4xl">{t('help.title')}</h1>
-      <span class="mb-6 mt-2 block h-1 w-10 bg-orange"></span>
+      <h1 class="text-center text-2xl font-bold tracking-wide text-red lg:text-4xl">{t('help.title')}</h1>
+      <span class="mx-auto mb-6 mt-2 block h-1 w-10 bg-red"></span>
       <p class="mb-10 opacity-80">{t('help.intro')}</p>
 
       {
@@ -45,9 +45,9 @@ const productsHref = lang === 'en' ? '/products/' : `/${lang}/products/`;
                 <li>
                   <a
                     href={helpHref(entry)}
-                    class="group block rounded-lg border border-gray-200 bg-white/60 p-5 transition-colors hover:border-orange dark:border-gray-700 dark:bg-black/40 dark:hover:border-orange"
+                    class="group block rounded-lg border border-gray-200 bg-white/60 p-5 transition-colors hover:border-red dark:border-gray-700 dark:bg-black/40 dark:hover:border-red"
                   >
-                    <h3 class="mb-1 font-semibold leading-snug group-hover:text-orange">{entry.data.title}</h3>
+                    <h3 class="mb-1 font-semibold leading-snug group-hover:text-red">{entry.data.title}</h3>
                     <p class="text-sm leading-relaxed opacity-75">{helpSummary(entry, 160)}</p>
                   </a>
                 </li>

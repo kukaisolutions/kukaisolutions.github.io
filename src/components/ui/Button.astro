@@ -16,14 +16,14 @@ const sizes = {
 };
 
 const styles = {
-  primary: 'bg-black text-white hover:bg-orange border-2 border-transparent dark:bg-white dark:text-black dark:hover:bg-orange dark:hover:text-white',
+  primary: 'bg-black text-white hover:bg-red border-2 border-transparent dark:bg-white dark:text-black dark:hover:bg-red dark:hover:text-white',
 };
 ---
 
 <button
   {...rest}
   class:list={[
-    'rounded-xl text-center transition focus-visible:ring-2 ring-offset-2 ring-orange cursor-pointer',
+    'rounded-xl text-center transition focus-visible:ring-2 ring-offset-2 ring-red cursor-pointer',
     block && 'w-full',
     sizes[size],
     styles[style],

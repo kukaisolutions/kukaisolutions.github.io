@@ -45,7 +45,7 @@ const products = [
               href={item.path}
               data-panel={item.panel}
               aria-expanded={item.panel ? 'false' : undefined}
-              class="py-2 text-black hover:text-orange transition-colors aria-expanded:text-orange"
+              class="py-2 text-black hover:text-red transition-colors aria-expanded:text-red"
             >
               {item.title}
             </a>
@@ -74,7 +74,7 @@ const products = [
             <li>
               <a
                 href={item.path}
-                class="block py-1 text-black hover:text-orange transition-colors"
+                class="block py-1 text-black hover:text-red transition-colors"
               >
                 {item.title}
               </a>
@@ -97,14 +97,14 @@ const products = [
             <li>
               <a href={p.href} class="product group flex w-56 flex-col items-start gap-3">
                 <img src={p.logo} alt="" width="558" height="600" class="h-20 w-auto" />
-                <span class="text-2xl font-semibold transition-colors group-hover:text-orange">{p.name}</span>
+                <span class="text-2xl font-semibold transition-colors group-hover:text-red">{p.name}</span>
                 <span class="text-sm leading-snug opacity-70">{p.summary}</span>
               </a>
             </li>
           ))
         }
       </ul>
-      <a href={productsHref} class="whitespace-nowrap text-sm hover:text-orange">{t('nav.products.all')} →</a>
+      <a href={productsHref} class="whitespace-nowrap text-sm hover:text-red">{t('nav.products.all')} →</a>
     </div>
   </div>
 </header>

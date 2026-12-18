@@ -15,7 +15,8 @@ module.exports = {
 		colors: {
 			black: '#000',
 			white: '#fff',
-			orange: '#E06330',
+			orange: '#E06330', // highlights inside the text
+			red: '#b50000', // titles and hover; same red as kukaisolutions.com/beiwe/
 			gray: {
 				100: '#f3f4f6',
 				200: '#e5e7eb',
@@ -29,8 +30,8 @@ module.exports = {
 			},
 		},
 		fontFamily: {
-			sans: ['Inter', 'sans-serif'],
-			monospace: ['Inconsolata', 'monospace'],
+			// Same font as kukaisolutions.com/beiwe/; loaded in src/layouts/Layout.astro.
+			sans: ['"Schibsted Grotesk"', 'Helvetica', 'Arial', 'sans-serif'],
 		},
 		fontSize: {
 			xs: '.75rem',

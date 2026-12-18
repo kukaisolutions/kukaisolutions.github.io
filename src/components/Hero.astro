@@ -10,8 +10,8 @@ const { lang } = Astro.props;
 const t = useTranslations(lang);
 ---
 
-<!-- Centred on the page: the animated logo, and under it the text, whose lines
-     start on the left. Odd days show one animation, even days the other. -->
+<!-- Centred on the page: the animated logo, and under it the tagline and
+     subtitle. Odd days show one animation, even days the other. -->
 <section
   data-testid="hero"
   class="flex min-h-[calc(100svh-6rem)] flex-col items-center justify-center gap-10 py-16"
@@ -40,10 +40,10 @@ const t = useTranslations(lang);
     }
   </script>
 
-  <div class="flex max-w-xl flex-col items-start text-left">
+  <div class="flex max-w-xl flex-col items-center text-center">
     <!-- Tagline -->
-    <h1 class="mb-4 font-monospace text-3xl text-black [text-wrap:balance] lg:text-[2.5rem] lg:leading-tight">
-      <span class="text-orange">{t('hero.tagline')}</span>
+    <h1 class="mb-4 text-3xl text-black [text-wrap:balance] lg:text-[2.5rem] lg:leading-tight">
+      <span class="text-red">{t('hero.tagline')}</span>
     </h1>
 
     <!-- Subtitle -->

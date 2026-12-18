@@ -16,6 +16,10 @@ export const ui = {
     'nav.techniques': 'Our Techniques',
     'nav.products': 'Our Products',
     'nav.articles': 'Articles',
+    'nav.products.beiwe': 'Management for psychologists, occupational therapists and clinics',
+    'nav.products.all': 'See all products',
+    'carousel.prev': 'Previous',
+    'carousel.next': 'Next',
 
     // Articles
     'articles.title': 'Articles',
@@ -224,7 +228,7 @@ export const ui = {
     'plans.pricing.item2.unit': 'per development month',
     'plans.pricing.item3.label': 'Plan A – Subscription',
     'plans.pricing.item3.unit': 'per month',
-    'plans.pricing.disclaimer': 'Prices may vary depending on software complexity and the number of developers involved.',
+    'plans.pricing.disclaimer': 'Prices may vary depending on software complexity and the number of developers involved. In general, our projects follow one of these two plans.',
 
     // Contact
     'contact.title': 'Get in touch',
@@ -244,6 +248,10 @@ export const ui = {
     'nav.techniques': 'Nossas Técnicas',
     'nav.products': 'Nossos Produtos',
     'nav.articles': 'Artigos',
+    'nav.products.beiwe': 'Gestão para psicólogos, terapeutas ocupacionais e clínicas',
+    'nav.products.all': 'Ver todos os produtos',
+    'carousel.prev': 'Anterior',
+    'carousel.next': 'Próximo',
 
     // Articles
     'articles.title': 'Artigos',
@@ -452,7 +460,7 @@ export const ui = {
     'plans.pricing.item2.unit': 'por mês de desenvolvimento',
     'plans.pricing.item3.label': 'Plano A – Assinatura',
     'plans.pricing.item3.unit': 'por mês',
-    'plans.pricing.disclaimer': 'Os preços podem variar dependendo da complexidade do software e do número de desenvolvedores envolvidos.',
+    'plans.pricing.disclaimer': 'Os preços podem variar dependendo da complexidade do software e do número de desenvolvedores envolvidos. Em geral, nossos projetos seguem um destes dois planos.',
 
     // Contact
     'contact.title': 'Entre em contato',
@@ -472,6 +480,10 @@ export const ui = {
     'nav.techniques': 'Nuestras Técnicas',
     'nav.products': 'Nuestros Productos',
     'nav.articles': 'Artículos',
+    'nav.products.beiwe': 'Gestión para psicólogos, terapeutas ocupacionales y clínicas',
+    'nav.products.all': 'Ver todos los productos',
+    'carousel.prev': 'Anterior',
+    'carousel.next': 'Siguiente',
 
     // Articles
     'articles.title': 'Artículos',
@@ -680,7 +692,7 @@ export const ui = {
     'plans.pricing.item2.unit': 'por mes de desarrollo',
     'plans.pricing.item3.label': 'Plan A – Suscripción',
     'plans.pricing.item3.unit': 'por mes',
-    'plans.pricing.disclaimer': 'Los precios pueden variar según la complejidad del software y el número de desarrolladores involucrados.',
+    'plans.pricing.disclaimer': 'Los precios pueden variar según la complejidad del software y el número de desarrolladores involucrados. En general, nuestros proyectos siguen uno de estos dos planes.',
 
     // Contact
     'contact.title': 'Contáctenos',

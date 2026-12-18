@@ -1,0 +1,116 @@
+---
+// A card that shows only its title with a "+" on the right; a click opens the
+// text under it (the "+" turns into "×"). Each card opens on its own.
+// Used by "How We Work" and "Collaboration Models".
+interface Props {
+  title: string;
+  body: string; // may hold <strong>…</strong>, from src/i18n/ui.ts
+  id: string;
+  titleClass?: string;
+}
+
+const { title, body, id, titleClass = '' } = Astro.props;
+---
+
+<div class="xcard" data-xcard>
+  <button type="button" aria-expanded="false" aria-controls={id}>
+    <span class:list={['title', titleClass]}>{title}</span>
+    <span class="plus" aria-hidden="true"></span>
+  </button>
+  <div class="body" id={id}>
+    <div><p set:html={body} /></div>
+  </div>
+</div>
+
+<style>
+  .xcard {
+    border-radius: 16px;
+    background: #f3f4f6;
+    transition: background-color 0.2s;
+  }
+  .xcard:hover {
+    background: #eceef1;
+  }
+  button {
+    all: unset;
+    box-sizing: border-box;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 20px 24px;
+    cursor: pointer;
+    text-align: left;
+  }
+  button:focus-visible {
+    outline: 3px solid #e06330;
+    outline-offset: -3px;
+    border-radius: 16px;
+  }
+  .title {
+    font-weight: 600;
+    line-height: 1.35;
+  }
+  /* "+" drawn with two bars, so it turns smoothly into "×" */
+  .plus {
+    position: relative;
+    flex: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 999px;
+    background: #fff;
+    transition: transform 0.3s;
+  }
+  .plus::before,
+  .plus::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 12px;
+    height: 2px;
+    border-radius: 2px;
+    background: #e06330;
+    transform: translate(-50%, -50%);
+  }
+  .plus::after {
+    transform: translate(-50%, -50%) rotate(90deg);
+  }
+  .xcard.open .plus {
+    transform: rotate(45deg);
+  }
+  .body {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .xcard.open .body {
+    grid-template-rows: 1fr;
+  }
+  .body > div {
+    overflow: hidden;
+  }
+  .body p {
+    padding: 0 24px 20px;
+    font-size: 0.875rem;
+    line-height: 1.6;
+    opacity: 0.85;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .plus,
+    .body {
+      transition: none;
+    }
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-xcard]').forEach((card) => {
+    const button = card.querySelector('button');
+    button?.addEventListener('click', () => {
+      const open = card.classList.toggle('open');
+      button.setAttribute('aria-expanded', String(open));
+    });
+  });
+</script>

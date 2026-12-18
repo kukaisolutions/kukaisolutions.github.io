@@ -1,5 +1,4 @@
 ---
-import Button from '@components/ui/Button.astro';
 import { useTranslations } from '@i18n/ui';
 import type { Lang } from '@i18n/ui';
 
@@ -9,83 +8,48 @@ interface Props {
 
 const { lang } = Astro.props;
 const t = useTranslations(lang);
-
-const homeHref = lang === 'en' ? '/' : `/${lang}/`;
 ---
 
+<!-- Centred on the page: the animated logo, and under it the text, whose lines
+     start on the left. Odd days show one animation, even days the other. -->
 <section
   data-testid="hero"
-  class="flex h-screen flex-col items-center justify-center text-center px-4"
+  class="flex min-h-[calc(100svh-6rem)] flex-col items-center justify-center gap-10 py-16"
 >
-  <!-- Animation centered -->
-  <div class="mb-8">
-    <!-- Odd-day logos (default / no-JS fallback) -->
+  <div class="flex-none">
     <img
-      id="logo-odd-light"
+      id="logo-odd"
       src="/kukaisolutions_website_black.gif"
       alt="Kukai Solutions"
-      class="mx-auto h-40 w-auto md:h-56 block dark:hidden"
+      class="h-32 w-auto md:h-48 lg:h-56"
       loading="eager"
     />
     <img
-      id="logo-odd-dark"
-      src="/kukaisolutions_website_white.gif"
-      alt="Kukai Solutions"
-      class="mx-auto h-40 w-auto md:h-56 hidden dark:block"
-      loading="eager"
-    />
-    <!-- Even-day logos (shown by script on even calendar days) -->
-    <img
-      id="logo-even-light"
+      id="logo-even"
       src="/animation_black_pacman_black.gif"
       alt="Kukai Solutions"
-      class="mx-auto h-40 w-auto md:h-56 hidden"
-      loading="eager"
-    />
-    <img
-      id="logo-even-dark"
-      src="/animation_black_pacman_white.gif"
-      alt="Kukai Solutions"
-      class="mx-auto h-40 w-auto md:h-56 hidden"
+      class="hidden h-32 w-auto md:h-48 lg:h-56"
       loading="eager"
     />
   </div>
 
   <script>
-    (function () {
-      const isEvenDay = new Date().getDate() % 2 === 0;
-      if (!isEvenDay) return;
-
-      const oddLight  = document.getElementById('logo-odd-light')  as HTMLElement | null;
-      const oddDark   = document.getElementById('logo-odd-dark')   as HTMLElement | null;
-      const evenLight = document.getElementById('logo-even-light') as HTMLElement | null;
-      const evenDark  = document.getElementById('logo-even-dark')  as HTMLElement | null;
-
-      function apply() {
-        const dark = document.documentElement.classList.contains('dark');
-        if (oddLight)  oddLight.style.display  = 'none';
-        if (oddDark)   oddDark.style.display   = 'none';
-        if (evenLight) evenLight.style.display = dark ? 'none' : 'block';
-        if (evenDark)  evenDark.style.display  = dark ? 'block' : 'none';
-      }
-
-      apply();
-      new MutationObserver(apply).observe(document.documentElement, { attributeFilter: ['class'] });
-    })();
+    if (new Date().getDate() % 2 === 0) {
+      document.getElementById('logo-odd')?.classList.add('hidden');
+      document.getElementById('logo-even')?.classList.remove('hidden');
+    }
   </script>
 
-  <!-- Tagline -->
-  <h1 class="mb-4 font-monospace text-3xl text-black dark:text-white lg:text-5xl max-w-2xl">
-    <span class="text-orange">{t('hero.tagline')}</span>
-  </h1>
+  <div class="flex max-w-xl flex-col items-start text-left">
+    <!-- Tagline -->
+    <h1 class="mb-4 font-monospace text-3xl text-black [text-wrap:balance] lg:text-[2.5rem] lg:leading-tight">
+      <span class="text-orange">{t('hero.tagline')}</span>
+    </h1>
 
-  <!-- Subtitle -->
-  <p class="mb-10 text-base text-black dark:text-white lg:text-lg max-w-xl opacity-80">
-    {t('hero.subtitle')}
-  </p>
+    <!-- Subtitle -->
+    <p class="text-base text-black opacity-80 lg:text-lg">
+      {t('hero.subtitle')}
+    </p>
 
-  <!-- CTA -->
-  <a href={`${homeHref}#about`}>
-    <Button style="primary" size="lg">{t('hero.cta')}</Button>
-  </a>
+  </div>
 </section>

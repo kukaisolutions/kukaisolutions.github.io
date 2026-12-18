@@ -38,7 +38,7 @@ const {
     <title>{title}</title>
   </head>
   <body
-    class="mx-auto max-w-screen-xl text-black dark:text-white px-5 font-sans xs:text-[16px] md:text-[18px] flex flex-col min-h-screen"
+    class="mx-auto max-w-screen-xl text-black px-5 font-sans xs:text-[16px] md:text-[18px] flex flex-col min-h-screen"
   >
     <Navbar lang={lang} />
     <slot />
@@ -49,45 +49,13 @@ const {
         content-visibility: auto;
       }
 
-      :root {
-        --penrose-light-overlay: 0.85; /* 0 = full pattern, 1 = pure white */
-        --penrose-dark-overlay: 0.83;  /* 0 = full pattern, 1 = pure black */
-      }
-
+      /* 2026-12-18: plain white page, no Penrose background and no dark mode
+         (the Penrose pictures stay in images/ for later use). */
       html {
-        background-image:
-          linear-gradient(
-            rgba(255, 255, 255, var(--penrose-light-overlay)),
-            rgba(255, 255, 255, var(--penrose-light-overlay))
-          ),
-          url('/images/penrose_tiling.svg');
-        background-repeat: repeat; /* repeat | repeat-x | repeat-y | no-repeat | space | round */
-        background-size: 400px; /* cover | contain | auto | <length> | <percentage> */
-        background-position: center; /* center | top | bottom | left | right | <length> | <percentage> */
-        background-attachment: scroll; /* fixed | scroll | local */
+        background: #fff;
+        overflow-x: clip; /* the full-width products panel must not add a sideways scroll */
       }
-
-      html.dark {
-        background-image:
-          linear-gradient(
-            rgba(0, 0, 0, var(--penrose-dark-overlay)),
-            rgba(0, 0, 0, var(--penrose-dark-overlay))
-          ),
-          url('/images/penrose_tiling.svg');
-      }
-
     </style>
 
-    <script>
-      declare global { interface Window { toggleTheme: () => void; } }
-
-      const html = document.documentElement;
-      html.classList.remove('dark');
-
-      window.toggleTheme = () => {
-        html.classList.toggle('dark');
-        localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
-      };
-    </script>
   </body>
 </html>

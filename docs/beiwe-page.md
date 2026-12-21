@@ -131,8 +131,8 @@ A Beiwe cresce com quem a usa. Não criamos recursos só por criar: cada novidad
 
 | Perfil | Preço | Detalhe |
 | --- | --- | --- |
-| Administrador | R$ 49,90 | por pessoa, por mês |
-| Colaborador | R$ 16,90 | por pessoa, por mês |
+| Administrador | R$ 68,90 | por pessoa, por mês |
+| Colaborador | R$ 19,90 | por pessoa, por mês |
 | Paciente ou responsável | Gratuito | sem limite de acessos |
 
 [Ver todos os detalhes dos preços](https://www.kukaisolutions.com/products/beiwe/pt/precos/)

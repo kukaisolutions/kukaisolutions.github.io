@@ -54,6 +54,7 @@ Você compartilha documentos com a equipe ou com os pacientes quando quiser e te
 ## Quais problemas resolvemos
 
 <!-- Each ### is a box that opens on a click. The menu "Recursos" links to these boxes. -->
+<!-- video: public/beiwe/videos/demo.mp4, one video above the boxes, playing on a loop; the boxes sit in a row under it -->
 
 ### Passo a noite escrevendo relatórios.
 
@@ -185,7 +186,7 @@ Botão: [Entrar / Criar conta](https://www.beiwe.kukaisolutions.com/)
 
 **Saiba mais**
 
-- [Como usar a Beiwe](https://www.kukaisolutions.com/products/beiwe/pt/)
+- [Guia sobre como usar a Beiwe](https://www.kukaisolutions.com/products/beiwe/pt/)
 - [Segurança](#seguranca)
 
 ## Para quem
@@ -227,7 +228,7 @@ Um produto da Kukai Solutions.
 - [Recursos](#problemas)
 - [Preços](#precos)
 - [Sobre a Beiwe](/beiwe/sobre/)
-- [Como usar a Beiwe](https://www.kukaisolutions.com/products/beiwe/pt/)
+- [Guia sobre como usar a Beiwe](https://www.kukaisolutions.com/products/beiwe/pt/)
 
 **Kukai**
 

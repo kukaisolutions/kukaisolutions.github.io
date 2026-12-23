@@ -165,9 +165,9 @@ A Beiwe nasceu dos desafios e dificuldades no dia a dia de terapeutas ocupaciona
 
 ## O que é o logo da Beiwe?
 
-O logo da Beiwe é uma reelaboração da [representação do sol utilizada pelos sámi](https://en.wikipedia.org/wiki/Beaivi). Ele foi repensado dentro da estética do [wabisabi](https://en.wikipedia.org/wiki/Wabi-sabi) japonês, que enfatiza a aceitação e apreciação da beleza em tudo aquilo que é imperfeito e transiente. Diversos dos princípios e valores dessa estética se alinham com os valores da Beiwe que você viu ali acima.
+O logo da Beiwe é uma reelaboração da [representação do sol utilizada pelos sámi](https://en.wikipedia.org/wiki/Beaivi). Ele foi repensado dentro da estética do [wabisabi](https://en.wikipedia.org/wiki/Wabi-sabi) japonês, que enfatiza a aceitação e apreciação da beleza em tudo aquilo que é imperfeito e transiente. Diversos dos valores dessa estética se alinham com os princípios da Beiwe que você viu ali acima.
 
-O logo recriado remete bastante à ideia de uma célula e seu núcleo, nos lembrando que uma célula sozinha não é nada sem um núcleo que dê ordem e sentido à mesma. Curiosamente, a artista convidada para fazê-lo - a Lívia Vargas Ferreira - possui não apenas um enorme talento, mas também um doutorado em Biologia; hoje em dia ela trabalha com ilustrações botânicas. Você pode encontrá-la no [LinkedIn](https://www.linkedin.com/in/l%C3%ADvia-ferreira/).
+A artista convidada para fazê-lo - a Lívia Vargas Ferreira - é PhD em Biologia e trabalha com ilustrações botânicas. Você pode encontrá-la no [LinkedIn](https://www.linkedin.com/in/l%C3%ADvia-ferreira/).
 
 # Menu do topo
 

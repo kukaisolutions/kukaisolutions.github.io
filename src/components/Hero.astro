@@ -11,12 +11,12 @@ const t = useTranslations(lang);
 ---
 
 <!-- Centred on the page: the animated logo, and under it the tagline and
-     subtitle, lined up on the left with the logo. Odd days show one animation, even days the other. -->
+     subtitle, centred under the logo. Odd days show one animation, even days the other. -->
 <section
   data-testid="hero"
   class="flex min-h-[calc(100svh-6rem)] flex-col items-center justify-center py-16"
 >
-  <div class="flex max-w-full flex-col gap-10">
+  <div class="flex max-w-full flex-col gap-3">
     <div class="flex-none">
       <img
         id="logo-odd"
@@ -41,18 +41,57 @@ const t = useTranslations(lang);
       }
     </script>
 
-    <!-- The side padding is the blank margin inside the logo pictures; w-0 + min-w-full
-         keeps the text from making this block wider than the logo. -->
-    <div class="w-0 min-w-full px-[7.75%] text-left">
-      <!-- Tagline -->
-      <h1 class="mb-4 text-2xl font-bold leading-tight tracking-[-0.025em] text-black [text-wrap:balance] lg:text-[2rem]">
-        <span class="text-red">{t('hero.tagline')}</span>
+    <!-- The side padding is the blank margin inside the logo pictures (a bit wider on the right),
+         so the text is centred under the visible logo; w-0 + min-w-full keeps the text from
+         making this block wider than the logo. -->
+    <div class="w-0 min-w-full pl-[7.8%] pr-[11%] text-center">
+      <!-- Tagline: two rows, the wider one as wide as the logo (see the script below). -->
+      <h1
+        id="hero-tagline"
+        class="mb-4 text-lg font-bold leading-tight tracking-[-0.025em] text-red [text-wrap:balance] md:text-3xl lg:text-4xl"
+      >
+        <span>{t('hero.tagline')}</span>
       </h1>
 
       <!-- Subtitle -->
-      <p class="text-base text-black opacity-80 lg:text-lg">
+      <p class="text-base italic text-black opacity-80 [text-wrap:balance] lg:text-lg">
         {t('hero.subtitle')}
       </p>
     </div>
+
+    <script>
+      // Splits the tagline into two rows of similar width and sets its font size so that
+      // the wider row is as wide as the logo, whatever the language.
+      const tagline = document.getElementById('hero-tagline');
+      const text = tagline?.querySelector('span');
+
+      if (tagline && text) {
+        const words = (text.textContent ?? '').trim().split(/\s+/);
+        const splits = words.slice(1).map((_, i) => [
+          words.slice(0, i + 1).join(' '),
+          words.slice(i + 1).join(' '),
+        ]);
+        const widthOf = (rows: string[]) => {
+          text.innerText = rows.join('\n');
+          return text.getBoundingClientRect().width;
+        };
+
+        const fit = () => {
+          // No width yet: the logo has not loaded. The observer calls again when it does.
+          if (!tagline.clientWidth) return;
+          tagline.style.fontSize = '';
+          tagline.style.whiteSpace = 'nowrap';
+          const widths = splits.map(widthOf);
+          const narrowest = Math.min(...widths);
+          widthOf(splits[widths.indexOf(narrowest)]);
+          const size = parseFloat(getComputedStyle(tagline).fontSize);
+          tagline.style.fontSize = `${(size * tagline.clientWidth) / narrowest}px`;
+        };
+        // Runs at the start, and when the logo loads or the window changes size.
+        new ResizeObserver(fit).observe(tagline);
+        document.fonts.ready.then(fit);
+        document.fonts.addEventListener('loadingdone', fit);
+      }
+    </script>
   </div>
 </section>
